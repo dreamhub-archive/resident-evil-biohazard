@@ -1,0 +1,89 @@
+"a" = (/obj/Zombie_Spawn,/turf/Ground/Carpet{tag = "icon-water"; icon_state = "water"},/area/Block_Zone)
+"b" = (/turf/Ground/Carpet{tag = "icon-water"; icon_state = "water"},/area/Block_Zone)
+"c" = (/turf/Ground/Sand,/area/Block_Zone)
+"d" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Sand,/area/Block_Zone)
+"e" = (/turf/Ground/Floor_4,/area/Block_Zone)
+"f" = (/turf/Ground/Floor_4,/turf/Ground/Withe_Line4,/area/Block_Zone)
+"g" = (/obj/Zombie_Spawn,/turf/Ground/Carpet{tag = "icon-water"; icon_state = "water"},/area)
+"h" = (/turf/Ground/Carpet{tag = "icon-water"; icon_state = "water"},/area)
+"i" = (/turf/Ground/Sand,/area)
+"j" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Sand,/area)
+"k" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Sand,/area)
+"l" = (/turf/Ground/Floor_4,/area)
+"m" = (/turf/Ground/Floor_4,/turf/Ground/Withe_Line4,/area)
+"n" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Sand,/area)
+"o" = (/turf/Ground/Floor_4,/turf/Ground/Withe_Line,/area)
+"p" = (/turf/Ground/Sand,/turf/Ground/Grass/Grass_Edges/Edge_2,/area)
+"q" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Ground/Sand,/area)
+"r" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/obj_spawners/weapon,/turf/Ground/Sand,/area)
+"s" = (/turf/Ground/Sand,/turf/Blood/Gore5,/area)
+"t" = (/turf/Ground/Sand,/turf/Locations/Mayham_Start,/area)
+"u" = (/turf/Ground/Sand,/turf/Locations/Blue,/area)
+"v" = (/turf/Walls/W_Density_Opacity/Wall,/area)
+"w" = (/turf/Walls/W_Density_Opacity/Wall,/area/Block_Zone)
+"x" = (/turf/Walls/W_Density_Opacity/Wall_18,/area)
+"y" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Ground/Sand,/area)
+"z" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Ground/Sand,/area)
+"A" = (/turf/Ground/Cement_Floor2,/turf/Objects/Toilet,/area)
+"B" = (/turf/Ground/Sand,/turf/Ground/Grass/Grass_Edges/Edge_4,/area)
+"C" = (/turf/Ground/Cement_Floor2,/area)
+"D" = (/turf/Ground/Sand,/turf/Objects/Table/Table,/area)
+"E" = (/turf/Ground/Sand,/turf/Objects/Table/Table_2,/area)
+"F" = (/turf/Ground/Sand,/turf/Objects/Table/Table_3,/area)
+"G" = (/turf/Ground/Sand,/turf/Objects/Table/Table_4,/area)
+"H" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Floor_4,/area)
+"I" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Floor2,/area)
+"J" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Ground/Sand,/area)
+"K" = (/obj/Vehicle/tl,/turf/Ground/Floor_4,/area)
+"L" = (/obj/Door/Door1/Horizontal,/turf/Ground/Cement_Floor2,/area)
+"M" = (/turf/Ground/Sand,/turf/Objects/Benchs/Bench_2,/area)
+"N" = (/turf/Ground/Sand,/turf/Objects/Benchs/Bench_1,/area)
+"O" = (/turf/Ground/Sand,/turf/Ground/Grass/Grass_Edges/Edge_1,/area)
+"P" = (/obj/Pushable_Obj/Destroyable/Barricade,/obj/obj_spawners/item,/turf/Ground/Sand,/area)
+"Q" = (/turf/Ground/Sand,/turf/Locations/Red,/area)
+"R" = (/turf/Ground/Sand,/turf/Blood/Gore12,/area)
+"S" = (/turf/Ground/Sand,/turf/Blood/BloodE,/area)
+"T" = (/turf/Ground/Sand,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Blood/BloodE,/area)
+"U" = (/turf/Ground/Sand,/turf/Blood/Gore,/area)
+"V" = (/turf/Walls/W_Density_Opacity/Wall_18,/area/Block_Zone)
+"W" = (/turf/Ground/Floor_4,/turf/Ground/Withe_Line,/area/Block_Zone)
+
+(1,1,1) = {"
+abbbbbbbbbbbbbbbcddccccccccccceeeeeeeeeefeeee
+ghhhhhhhhhhhhhbhijjiiiikkkiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiiiniiiiiolllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiipiiiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiillllllllllmllle
+ghhhhhhhhhhhhhbihjjiiiiqkriiiillllllllllmllle
+ghhhhhhhhhhhhhbshjjiiiiiniiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiitiuiiiiiolllllllllvvvvw
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiillllllllllvxxxw
+ghhhhhhhhhhhhhbhhjjiiiiykziiiillllllllllvAAAw
+ghhhhhhhhhhhhhbhijjiiBiiiiiiiillllllllllvCCCw
+ghhhhhhhhhhhhhbhijjiiiiDEiiiiillllllllllvCCCw
+ghhhhhhhhhhhhhbihjjiiiiFGiiiiiollllllllHvICCw
+ghhhhhhhhhhhhhbhijjiiiiJkriiiiKlllllllllLICCw
+ghhhhhhhhhhhhhbhijjiiiiiniiiiillllllllllLICCw
+ghhhhhhhhhhhhhbhhjjiiiiiiiiiiilllllllllHvICCw
+ghhhhhhhhhhhhhbhijjiiiiitiiMiillllllllllvCCCw
+ghhhhhhhhhhhhhbhijjiiiiiiiiNiiolllllllllvvvvw
+ghhhhhhhhhhhhhbiijjiiiirkriiiiKlllllllllvxxxw
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiillllllllllvAAAw
+ghhhhhhhhhhhhhbihjjiiiiiiiiOiilllllllllHvICCw
+ghhhhhhhhhhhhhbiijjiiiiiiiiiiillllllllllLICCw
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiiolllllllllLICCw
+ghhhhhhhhhhhhhbihjjiiiiPkkiQiilllllllllHvICCw
+ghhhhhhhhhhhhhbhijjiBiiitiiiiillllllllllvCCCw
+ghhhhhhhhhhhhhbhijjiiiiDEiiiiillllllllllvCCCw
+ghhhhhhhhhhhhhbihjjiiiiFGiiiiillllllllllvCCCw
+ghhhhhhhhhhhhhbhijjiiiRkkPiiiiolllllllllvCCCw
+ghhhhhhhhhhhhhbhSTTSUiiiniiiiillllllllllvvvvw
+ghhhhhhhhhhhhhbihjjiiiiiiiiiiillllllllllxxxxV
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiikkkiiiiolllllllllmllle
+ghhhhhhhhhhhhhbihjjiiiiiniiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiiiiiiiiillllllllllmllle
+ghhhhhhhhhhhhhbhijjiiiipiiiiiillllllllllmllle
+abbbbbbbbbbbbbbbcddcccccccccccWeeeeeeeeefeeee
+"}

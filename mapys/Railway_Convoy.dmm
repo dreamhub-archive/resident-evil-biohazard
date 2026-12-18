@@ -1,0 +1,102 @@
+"a" = (/turf/Walls/W_Density_Opacity/Wall_10,/area)
+"b" = (/obj/Zombie_Spawn{layer = 1},/turf/Walls/W_Density_Opacity/Wall_10,/area)
+"c" = (/turf/Ground/Cement_Floor,/area)
+"d" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"e" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Floor_7,/area)
+"f" = (/turf/Ground/New_Turf51,/area)
+"g" = (/turf/Ground/New_Turf44,/area/Block_Blockades)
+"h" = (/obj/Zombie_Spawn{layer = 1},/turf/Ground/Cement_Floor,/area)
+"i" = (/turf/Ground/Cement_Floor,/turf/Ground/Withe_Line5,/area)
+"j" = (/turf/Ground/Floor_7,/area)
+"k" = (/turf/Ground/Cement_Floor,/obj/Vehicle/tl,/turf/Ground/Withe_Line4,/area)
+"l" = (/turf/Ground/Cement_Floor,/turf/Ground/Withe_Line4,/area)
+"m" = (/turf/Ground/Cement_Floor,/turf/Ground/Withe_Line4,/turf/Ground/Withe_Line5,/area)
+"n" = (/turf/Ground/Cement_Floor,/turf/Ground/Withe_Line5,/turf/Ground/Withe_Line4,/area)
+"o" = (/turf/Ground/Floor_7,/turf/Locations/Mayham_Start,/area)
+"p" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"q" = (/turf/Ground/Floor_7,/turf/Locations/Blue,/area)
+"r" = (/turf/Walls/Wall_Over_Layer/Wall_5,/area/Block_Zone)
+"s" = (/turf/Ground/Floor_7,/turf/Locations/Red,/area)
+"t" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"u" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"v" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Cement_Floor,/area)
+"w" = (/turf/Walls/W_Density_Opacity/Wall_10,/turf/Ground/Withe_Line5,/area)
+"x" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"y" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Floor_7,/area)
+"z" = (/obj/Pushable_Obj/Destroyable/DeskChair,/turf/Ground/Floor_7,/area)
+"A" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Floor_7,/area)
+"B" = (/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"C" = (/turf/Walls/W_Density_Opacity/Wall_10,/area/Block_Blockades)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaabaaaabaaabaaaaaaaaaaaaaaaaaaaaa
+aacccccccccccccadeeeeeeeeeeeeefghhcaaaaaaaaaaaaaaa
+aacciiiiiiiiiiiadjjjjjjjjjjjjjfgklcaimmiiiiiiiinna
+aacciiiiiiiiiiiadjojjjjjjjjjjjfgllcaimmiiiiiiiinna
+aallcaaaaaaaalladjjjjjjjjjjjjjfgklcacllaaaaaaaclla
+aallcaaaaaaaallapjqjjjjjjqjjjjfgllcacllaaaaaaaclla
+aallcaaaaaiiillapjojjjjjjjjjjjfgklcrcllaaaaaaaclla
+aallcaaaaaiiillapjjjjjjjjjjjjjfgllcacllaaaaaaaclla
+aallcaaaaallcccapjsjjjjjjsjjjjfgklcacllaaaaaaaclla
+aallcaaaaallcaaatjojjjjjjjjjjjfgllcacllaaaaaaaclla
+aallcaaaaallcaaaujjjjjjjjjjjjjfgklcacllaaaaaaaclla
+aallcaaaaallcaaaujjjjjjjjjjjjjfgllcacllaaaaaaaclla
+aallcaaaaallcaaaujjjjjjjjjjjjjfgklcacllaaaaaaaclla
+aallcaaaaallcaaaueeeeeeeeeeeeefgllcacllaaaaaaaclla
+aallcaaaaallcaaaaaabaaaaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaallcaaaaaaaaaaaaaaaaaaallaacllaaaaaaaclla
+aallcrrrrrllcaaaaaaaaaaaaaaaaaaallaavllaaaaaaaclla
+aallcrrrrrllcaaaaaaaaaaaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaallcaaaaaaaaaaaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaallcaaaaaaaaaaaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaallcaaaaaaaaaaaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaalliiiiiiiiiicaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaalliiiiiiiiiicaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaaccccccccccllcaaaaaaaaallaacllaaaaaaaclla
+aallcaaaaaaaaaaaaaaallccccccccccllaacllaaaaaaavlla
+aallcaaaaaaaaaaaaaaacciiiiiiiiiiccaacllaaaaaaaclla
+aallcaaaaaaaaaaaaaaacciiiiiiiiiiccaacllaaaaaaaclla
+aallccccccccccccccaraaaaaaaaaaaraaaacllaaaaaaaclla
+aammiiiiiiiiiiiinnraaaaaaaaaaaaraaaacllaaaaaaaclla
+aammiiiiiiiiiiiinnaaaaaaaaaaaarraaaacllaaaaaaaclla
+aaaaraaaaaaaaaacllaaaaaaaaaaaarraaaacllaaaaaaaclla
+aaaaraaaaaaaaaacllaaaaaaaaaaaarraaaacllaaaaaaaclla
+aaaaraaaaaaaaaacllcccccccccccccccccccllaaaaaaaclla
+aaaaraaaaaaaaaacmmiiiiiiiiiiiiiiiiiiinnaaaaaaaclla
+aaaaraaaaaaaaaacmmiiiiiiiiiiiiiiiiiiinnaaaaaaaclla
+aaaaraaaaaaaaaraaaaaaarraaaaaaaaaaaaaarraaaaaaclla
+aaaaraaaaaaaaraaaaaaaarraaaaaaaaaaaaaaarraaaaaclla
+aaaaraaaaaaaraaaaaaaaarraaaaaaaaaaaaaaaarraaaaclla
+aaaaraaaaaaaraaaaaaaaarraaaaaaaaaaaaaaaaarraaavlla
+aaannniiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiimma
+aaannniiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiimma
+aaannniiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiimma
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaalllaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaclla
+aaammmiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiinniiiiiimmw
+aaammmiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiinniiiiiimmw
+aaaaaaacccccccccccccccccccccccccccccccvllcvcccclla
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaallcaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaallaallcaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaallaallcaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaallccllcaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaalliimmcaaaaaaaa
+aaaaaaaaaaaaaaaaaaaxjjeeejjyyjzAjfglliimmcaaaaaaaa
+aaaaaaaaaaaaaaaaaaaxjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaxjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaxjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaxjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaxjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaBjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaBjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaBjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaBjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaBjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaBjjeeejjyyjzAjfgllrrcccaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaCaarrcccaaaaaaaa
+"}

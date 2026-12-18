@@ -1,0 +1,391 @@
+"aa" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/darkest)
+"ab" = (/turf/Ground/Grass,/obj/Zombie_Spawn{icon_state = ""},/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/darkest)
+"ac" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"ad" = (/turf/Ground/Grass,/obj/Zombie_Spawn{icon_state = ""},/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/darkest)
+"ae" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_3,/area/Lights_Darkness/darkest)
+"af" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_4,/area/Lights_Darkness/darkest)
+"ag" = (/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"ah" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/darkest)
+"ai" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_1,/area/Lights_Darkness/darkest)
+"aj" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_2,/area/Lights_Darkness/darkest)
+"ak" = (/turf/Ground/Grass,/turf/Locations/Blue,/area/Lights_Darkness/darkest)
+"al" = (/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"am" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_3,/area/Lights_Darkness/darker)
+"an" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_4,/area/Lights_Darkness/darker)
+"ao" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/darker)
+"ap" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/darker)
+"aq" = (/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"ar" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_1,/area/Lights_Darkness/dark)
+"as" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_2,/area/Lights_Darkness/dark)
+"at" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_3,/area/Lights_Darkness/dark)
+"au" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_4,/area/Lights_Darkness/dark)
+"av" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_2,/area/Lights_Darkness/darker)
+"aw" = (/turf/Ground/Grass,/area)
+"ax" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_1,/area)
+"ay" = (/turf/Ground/Grass,/turf/Objects/Street_Poles/Street_Pole_6,/area)
+"az" = (/turf/Ground/Grass,/turf/Objects/Street_Poles/Street_Pole_7,/area)
+"aA" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"aB" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"aC" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"aD" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"aE" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass,/area)
+"aF" = (/turf/Ground/Grass,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Objects/Street_Poles/Street_Pole_5,/area)
+"aG" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"aH" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/turf/Ground/Grass/Grass_Edges/Edge_3,/area/Lights_Darkness/darkest)
+"aI" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_3,/area/Lights_Darkness/darkest)
+"aJ" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_3,/area/Lights_Darkness/darker)
+"aK" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_3,/area/Lights_Darkness/dark)
+"aL" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_3,/area)
+"aM" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_5,/turf/Ground/Grass/Grass_Edges/Edge_3,/area)
+"aN" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_3,/turf/Ground/Grass/Grass_Edges/Edge_2,/area/Lights_Darkness/darkest)
+"aO" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/area/Lights_Darkness/darkest)
+"aP" = (/turf/Ground/Dirt,/area/Lights_Darkness/darkest)
+"aQ" = (/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"aR" = (/turf/Ground/Dirt,/area/Lights_Darkness/dark)
+"aS" = (/turf/Ground/Dirt,/area)
+"aT" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_4,/area)
+"aU" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_2,/area/Lights_Darkness/darkest)
+"aV" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"aW" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/area/Lights_Darkness/darker)
+"aX" = (/turf/Walls/Wall_Over_Layer/Wall{opacity = 0},/area/Lights_Darkness/dark)
+"aY" = (/turf/Walls/Wall_Over_Layer/Wall{opacity = 0},/area)
+"aZ" = (/turf/Walls/Wall_Over_Layer/Wall,/area)
+"ba" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_2,/area/Lights_Darkness/darker)
+"bb" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"bc" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"bd" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/area/Lights_Darkness/dark)
+"be" = (/turf/Walls/W_Density_Opacity/Wall_3,/area)
+"bf" = (/turf/Walls/W_Density_Opacity/Wall_3,/area/Block_Blockades)
+"bg" = (/turf/Ground/Dirt,/obj/Windows/Window3,/turf/Ground/DRoad,/area/Block_Blockades)
+"bh" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Block_Blockades)
+"bi" = (/turf/Ground/Dirt,/obj/Door/Door2,/turf/Ground/DRoad,/area/Block_Blockades)
+"bj" = (/obj/Pickup/Items/Herbs/Herb_B,/turf/Ground/Dirt,/area)
+"bk" = (/obj/Pickup/Items/Herbs/Herb_G,/turf/Ground/Dirt,/area/Lights_Darkness/dark)
+"bl" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_2,/area/Lights_Darkness/dark)
+"bm" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"bn" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/dark)
+"bo" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_5,/area)
+"bp" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Grass,/area)
+"bq" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/area)
+"br" = (/turf/Ground/Dirt,/obj/Pickup/Items/Herbs/Herb_B,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"bs" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/New_Turf74,/area)
+"bt" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf74,/area)
+"bu" = (/obj/Pushable_Obj/Pushable/GarbageBox,/obj/Pickup/Items/Herbs/Herb_G,/turf/Ground/New_Turf74,/area)
+"bv" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_2,/area)
+"bw" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_4,/area)
+"bx" = (/turf/Ground/Dirt,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"by" = (/obj/obj_spawners/melee,/turf/Ground/New_Turf74,/area/Block_Blockades)
+"bz" = (/turf/Ground/New_Turf74,/area/Block_Blockades)
+"bA" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/TCure,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"bB" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_1,/area/Lights_Darkness/darker)
+"bC" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_2,/area)
+"bD" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_8,/area)
+"bE" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_9,/area)
+"bF" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/area)
+"bG" = (/turf/Ground/New_Turf74,/area)
+"bH" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"bI" = (/obj/Pickup/Items/Herbs/Herb_R,/turf/Ground/New_Turf74,/area/Block_Blockades)
+"bJ" = (/turf/Ground/Dirt,/turf/Ground/DRoad,/area)
+"bK" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/New_Turf74,/area)
+"bL" = (/turf/Ground/Dirt,/obj/Pickup/Items/Herbs/Herb_R,/turf/Ground/DRoad,/area)
+"bM" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_11,/area)
+"bN" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker_5,/turf/Objects/School/Lockers/Locker_10,/area/Block_Blockades)
+"bO" = (/mob/player/NPC/Mob/UCM,/turf/Ground/New_Turf74,/area/Block_Blockades)
+"bP" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"bQ" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_1,/area)
+"bR" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Clock,/area)
+"bS" = (/turf/Objects/School/Lockers/Locker_3,/area/Block_Blockades)
+"bT" = (/turf/Objects/School/Lockers/Locker_4,/area/Block_Blockades)
+"bU" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker_5,/area/Block_Blockades)
+"bV" = (/turf/Objects/House_Props/Fan,/area/Block_Blockades)
+"bW" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Block_Blockades)
+"bX" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"bY" = (/turf/Ground/Dirt,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/DRoad,/area)
+"bZ" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_10,/area)
+"ca" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/turf/Locations/Mayham_Start,/area)
+"cb" = (/turf/Ground/New_Turf74,/turf/Blood/Blood2,/obj/Pickup/Items/Ammo_Sniper,/turf/Blood/Blood3,/area)
+"cc" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/Herbs/Herb_B,/turf/Objects/Junk/Paper,/area)
+"cd" = (/turf/Ground/New_Turf74,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"ce" = (/obj/Pickup/Items/Herbs/Herb_G,/turf/Ground/New_Turf74,/area)
+"cf" = (/turf/Ground/New_Turf74,/mob/player/NPC/Mob/UCM,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"cg" = (/obj/Pickup/Items/Gas_Tank,/turf/Ground/New_Turf74,/area/Block_Blockades)
+"ch" = (/turf/Ground/New_Turf74,/obj/obj_spawners/melee,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"ci" = (/turf/Ground/New_Turf74,/mob/player/NPC/Mob/UCM,/turf/Blood/Gore10,/area/Block_Blockades)
+"cj" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"ck" = (/obj/Pushable_Obj/Destroyable/Barricade2,/obj/Pickup/Items/Herbs/Herb_R,/turf/Ground/New_Turf74,/area)
+"cl" = (/turf/Ground/Dirt,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/DRoad,/area/Lights_Darkness/dark)
+"cm" = (/turf/Ground/New_Turf74,/turf/Blood/Blood2,/turf/Blood/Blood3,/area)
+"cn" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/Ammo_Sniper,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"co" = (/turf/Ground/New_Turf74,/turf/Locations/Mayham_Start,/area)
+"cp" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"cq" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/BloodF,/turf/Blood/BloodD,/area/Block_Blockades)
+"cr" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"cs" = (/obj/Pickup/Guns/Sawnoff,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf74,/area)
+"ct" = (/obj/Windows/Window,/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (WEST)"; dir = 8; switch_number = 1},/turf/Ground/New_Turf74,/area/Block_Blockades)
+"cu" = (/turf/Ground/Dirt,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/DRoad,/area/Lights_Darkness/darker)
+"cv" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_8,/turf/Objects/School/Lockers/Locker_10,/area)
+"cw" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/Blood2,/turf/Blood/Blood3,/area)
+"cx" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_6,/area)
+"cy" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_7,/area)
+"cz" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_8,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"cA" = (/turf/Ground/New_Turf74,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"cB" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_14,/area/Block_Blockades)
+"cC" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/turf/Blood/BloodD,/area)
+"cD" = (/mob/player/NPC/Mob/UCM,/turf/Ground/New_Turf74,/area)
+"cE" = (/turf/Ground/New_Turf74,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Junk/Paper,/area)
+"cF" = (/obj/Secured_Stuff/Switch{switch_number = 667},/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"cG" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Picture,/area)
+"cH" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"cI" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"cJ" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_14,/area)
+"cK" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"cL" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/BloodF,/turf/Blood/BloodD,/area)
+"cM" = (/obj/Pickup/Items/Spray,/turf/Ground/New_Turf74,/area)
+"cN" = (/turf/Walls/W_Density_Opacity/Wall_3,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"cO" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (EAST)"; dir = 4; switch_number = 667},/turf/Ground/New_Turf74,/area/Block_Blockades)
+"cP" = (/obj/Pickup/Guns/MosinNagant,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf74,/area)
+"cQ" = (/obj/Pickup/Items/Herbs/Herb_G,/turf/Ground/New_Turf74,/area/Block_Blockades)
+"cR" = (/turf/Ground/New_Turf74,/turf/Blood/Gore2,/area)
+"cS" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/area)
+"cT" = (/turf/Ground/New_Turf74,/turf/Objects/Table/Table_3,/area)
+"cU" = (/turf/Ground/New_Turf74,/turf/Objects/Table/Table_4,/area)
+"cV" = (/turf/Ground/New_Turf74,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"cW" = (/obj/Pickup/Guns/G3SG1,/turf/Ground/New_Turf74,/area)
+"cX" = (/turf/Ground/New_Turf39,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"cY" = (/turf/Ground/New_Turf38,/turf/Blood/Blood2,/area)
+"cZ" = (/turf/Ground/New_Turf38,/area)
+"da" = (/turf/Ground/New_Turf38,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"db" = (/turf/Ground/New_Turf35,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"dc" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/turf/Ground/Grass/Grass_Edges/Edge_4,/area/Lights_Darkness/darker)
+"dd" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_4,/area/Lights_Darkness/darker)
+"de" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"df" = (/turf/Ground/New_Turf39,/area)
+"dg" = (/turf/Ground/New_Turf38,/turf/Objects/Junk/Paper2,/area)
+"dh" = (/turf/Ground/New_Turf38,/turf/Objects/Junk/Paper,/area)
+"di" = (/turf/Ground/New_Turf35,/area)
+"dj" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_9,/area)
+"dk" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_13,/area)
+"dl" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Plants/Plant/Plant_2,/turf/Objects/School/Lockers/Locker_16,/area)
+"dm" = (/turf/Ground/New_Turf40,/turf/Blood/Blood4,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"dn" = (/turf/Ground/New_Turf41,/turf/Blood/Blood2,/turf/Blood/Blood4,/area)
+"do" = (/turf/Ground/New_Turf41,/turf/Blood/Blood4,/area)
+"dp" = (/turf/Ground/New_Turf41,/turf/Blood/Blood4,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"dq" = (/turf/Ground/New_Turf34,/turf/Blood/Blood4,/area)
+"dr" = (/turf/Ground/Grass,/turf/Ground/DRoad,/area/Lights_Darkness/dark)
+"ds" = (/turf/Ground/Grass,/turf/Ground/DRoad,/area/Lights_Darkness/darker)
+"dt" = (/turf/Ground/New_Turf74,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"du" = (/turf/Ground/New_Turf40,/area)
+"dv" = (/turf/Ground/New_Turf41,/area)
+"dw" = (/turf/Ground/New_Turf41,/turf/Blood/BloodC,/area)
+"dx" = (/turf/Ground/New_Turf34,/turf/Objects/Junk/Paper,/area)
+"dy" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/turf/Blood/BloodD,/turf/Objects/Junk/Garbage_Can,/area)
+"dz" = (/obj/Pickup/Items/Grenade,/turf/Ground/New_Turf74,/area)
+"dA" = (/turf/Ground/New_Turf74,/turf/Objects/House_Props/Plants/Plant/Plant,/turf/Objects/School/Lockers/Locker_16,/area)
+"dB" = (/turf/Ground/New_Turf40,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"dC" = (/turf/Ground/New_Turf41,/turf/Objects/Junk/Paper,/turf/Blood/Blood2,/area)
+"dD" = (/turf/Ground/New_Turf41,/turf/Objects/Street_Poles/Street_Pole_10,/turf/Objects/Broken_Stuff/Windows/broken_2,/area/Block_Blockades)
+"dE" = (/turf/Ground/New_Turf34,/area/Block_Blockades)
+"dF" = (/obj/Pickup/Items/Herbs/Herb_B,/turf/Ground/Dirt,/area/Lights_Darkness/darkest)
+"dG" = (/turf/Ground/Grass,/turf/Ground/DRoad,/area)
+"dH" = (/turf/Ground/New_Turf41,/turf/Objects/Junk/Paper,/area)
+"dI" = (/turf/Ground/New_Turf34,/turf/Blood/BloodC,/area)
+"dJ" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/turf/Blood/BloodD,/turf/Blood/BloodA,/turf/Objects/Junk/Garbage_Can,/area)
+"dK" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_16,/area)
+"dL" = (/turf/Ground/New_Turf41,/turf/Blood/Blood2,/area)
+"dM" = (/turf/Ground/New_Turf41,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"dN" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf34,/area)
+"dO" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Dirt,/area/Lights_Darkness/darkest)
+"dP" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/turf/Ground/Grass/Grass_Edges/Edge_3,/area)
+"dQ" = (/turf/Ground/New_Turf37,/area)
+"dR" = (/turf/Ground/New_Turf36,/area)
+"dS" = (/turf/Ground/New_Turf41,/turf/Locations/Mayham_Start,/area)
+"dT" = (/turf/Ground/New_Turf34,/area)
+"dU" = (/turf/Ground/New_Turf74,/turf/Blood/BloodH,/area)
+"dV" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Objects/School/Lockers/Locker_14,/area)
+"dW" = (/turf/Ground/New_Turf41,/mob/player/NPC/Mob/RPD/Officer/Male,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"dX" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_6,/area)
+"dY" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_8,/turf/Ground/Grass/Grass_Edges/Edge_1,/area)
+"dZ" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/New_Turf74,/area)
+"ea" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/Herbs/Herb_B,/turf/Objects/Desks/Desk3,/area)
+"eb" = (/turf/Ground/New_Turf74,/turf/Blood/BloodC,/area)
+"ec" = (/mob/player/NPC/Mob/UCM{tag = "icon-normal (WEST)"; dir = 4},/turf/Ground/New_Turf41,/area)
+"ed" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_3,/area)
+"ee" = (/obj/Pickup/Items/Ammo_Heavy_Machinegun,/obj/Pickup/Items/Ammo_Sniper,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"ef" = (/obj/Pickup/Items/Gas_Tank,/turf/Ground/New_Turf74,/area)
+"eg" = (/turf/Ground/New_Turf40,/mob/player/NPC/Mob/UCM,/turf/Objects/Junk/Paper2,/area/Block_Blockades)
+"eh" = (/turf/Ground/New_Turf41,/area/Block_Blockades)
+"ei" = (/turf/Ground/New_Turf41,/turf/Blood/BloodC,/area/Block_Blockades)
+"ej" = (/mob/player/NPC/Mob/UCM,/turf/Ground/New_Turf34,/area/Block_Blockades)
+"ek" = (/turf/Ground/New_Turf74,/turf/Objects/Desks/Desk4,/area)
+"el" = (/turf/Ground/New_Turf74,/turf/Objects/Desks/Desk3,/area)
+"em" = (/turf/Ground/New_Turf41,/mob/player/NPC/Obj/sentry_turret,/turf/Blood/Blood2,/area)
+"en" = (/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/turf/Ground/New_Turf74,/area)
+"eo" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf37,/area)
+"ep" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf36,/area)
+"eq" = (/turf/Ground/New_Turf36,/area/Block_Blockades)
+"er" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf33,/area)
+"es" = (/turf/Ground/New_Turf74,/turf/Objects/Desks/Desk4,/area/Block_Blockades)
+"et" = (/turf/Ground/New_Turf40,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"eu" = (/turf/Ground/New_Turf34,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Junk/Paper,/area)
+"ev" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Dirt,/area/Lights_Darkness/dark)
+"ew" = (/obj/Pickup/Guns/M4_Carbine,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"ex" = (/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/turf/Ground/New_Turf74,/area)
+"ey" = (/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/turf/Ground/New_Turf74,/area)
+"ez" = (/obj/Pickup/Items/Herbs/Herb_R,/obj/Pickup/Items/Herbs/Herb_B,/turf/Ground/New_Turf74,/area/Block_Blockades)
+"eA" = (/turf/Ground/New_Turf74,/turf/Blood/Blood4,/turf/Blood/Blood2,/area/Block_Blockades)
+"eB" = (/turf/Ground/New_Turf74,/turf/Blood/Blood3,/turf/Blood/Blood4,/turf/Blood/Blood2,/area/Block_Blockades)
+"eC" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/Blood3,/turf/Blood/Blood4,/turf/Blood/Blood2,/area/Block_Blockades)
+"eD" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; dir = 4},/turf/Ground/New_Turf74,/area/Block_Blockades)
+"eE" = (/turf/Ground/New_Turf37,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"eF" = (/turf/Ground/New_Turf36,/turf/Blood/Blood2,/area)
+"eG" = (/mob/player/NPC/Mob/UCM{tag = "icon-normal (WEST)"; dir = 4},/turf/Ground/New_Turf36,/area)
+"eH" = (/turf/Ground/New_Turf36,/mob/player/NPC/Mob/RPD/Officer/Male,/turf/Objects/Street_Poles/Street_Pole_10,/area/Block_Blockades)
+"eI" = (/obj/Pickup/Items/Ammo_Light_Machinegun,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"eJ" = (/obj/Pickup/Items/Ammo_Light_Handgun,/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"eK" = (/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"eL" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/Herbs/Herb_G,/turf/Objects/Junk/Paper,/area)
+"eM" = (/obj/Pickup/Items/Ammo_Sniper2,/turf/Ground/New_Turf74,/area)
+"eN" = (/turf/Ground/New_Turf74,/mob/player/NPC/Obj/sentry_turret,/turf/Blood/Blood2,/area)
+"eO" = (/turf/Ground/New_Turf74,/turf/Objects/Broken_Stuff/Windows/broken_2,/area)
+"eP" = (/turf/Ground/Dirt,/obj/Pickup/Items/Herbs/Herb_R,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"eQ" = (/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"eR" = (/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"eS" = (/obj/Pickup/Items/Ammo_Heavy_Handgun,/obj/Pickup/Items/Spray,/turf/Objects/House_Props/Shelfs/Shelf,/area/Block_Blockades)
+"eT" = (/turf/Ground/New_Turf74,/turf/Objects/Street_Poles/Street_Pole_10,/turf/Objects/School/Lockers/Locker_6,/area/Block_Blockades)
+"eU" = (/turf/Ground/New_Turf74,/turf/Blood/Blood2,/turf/Objects/School/Lockers/Locker_6,/area)
+"eV" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Objects/School/Lockers/Locker_6,/area)
+"eW" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_8,/area/Block_Blockades)
+"eX" = (/turf/Ground/Grass,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"eY" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/darkest)
+"eZ" = (/obj/Pickup/Guns/Uzi,/turf/Ground/New_Turf74,/area)
+"fa" = (/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/darker)
+"fb" = (/turf/Ground/Dirt,/obj/Pickup/Items/Herbs/Herb_G,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"fc" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/Herbs/Herb_R,/turf/Objects/Junk/Paper,/area)
+"fd" = (/turf/Ground/New_Turf74,/obj/Pickup/Guns/Sawnoff,/turf/Objects/Junk/Paper2,/area)
+"fe" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/darker)
+"ff" = (/turf/Walls/Wall_Over_Layer/Wall{opacity = 0},/area/Block_Blockades)
+"fg" = (/turf/Ground/Dirt,/obj/obj_spawners/melee,/turf/Ground/DRoad,/area/Lights_Darkness/darkest)
+"fh" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/dark)
+"fi" = (/obj/Windows/Window3,/turf/Ground/New_Turf74,/area/Lights_Darkness/dark)
+"fj" = (/turf/Ground/Dirt,/turf/Ground/DRoad,/area/Lights_Darkness/darker)
+"fk" = (/turf/Ground/Dirt,/obj/Pickup/Items/Herbs/Herb_B,/turf/Ground/DRoad,/area/Lights_Darkness/darker)
+"fl" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"fm" = (/turf/Ground/Grass,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/DRoad,/area/Lights_Darkness/darker)
+"fn" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_6,/area)
+"fo" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_7,/area)
+"fp" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/darkest)
+"fq" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/darkest)
+"fr" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_5,/area)
+"fs" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"ft" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_1,/turf/Ground/Grass/Grass_Edges/Edge_4,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Trees/Pine_Tree/Tree_part_3,/area/Lights_Darkness/darkest)
+"fu" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_4,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Trees/Pine_Tree/Tree_part_4,/area/Lights_Darkness/darkest)
+"fv" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Dirt,/area/Lights_Darkness/darkest)
+"fw" = (/turf/Ground/Dirt,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass/Grass_Edges/Edge_4,/area/Lights_Darkness/darker)
+"fx" = (/turf/Ground/Dirt,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass/Grass_Edges/Edge_4,/area/Lights_Darkness/dark)
+"fy" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_4,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Trees/Pine_Tree/Tree_part_6,/area)
+"fz" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_4,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Trees/Pine_Tree/Tree_part_5,/area)
+"fA" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_5,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass/Grass_Edges/Edge_4,/area)
+"fB" = (/turf/Ground/Dirt,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass/Grass_Edges/Edge_4,/area)
+"fC" = (/turf/Ground/Dirt,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass/Grass_Edges/Edge_4,/area/Lights_Darkness/darkest)
+"fD" = (/turf/Ground/Dirt,/turf/Objects/Street_Poles/Street_Pole_10,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass/Grass_Edges/Edge_4,/area)
+"fE" = (/turf/Ground/Dirt,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/darkest)
+"fF" = (/turf/Ground/Dirt,/turf/Ground/Grass/Grass_Edges/Edge_2,/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/darkest)
+"fG" = (/turf/Ground/Grass,/turf/Objects/Street_Poles/Street_Pole_4,/area)
+"fH" = (/turf/Ground/Grass,/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/dark)
+"fI" = (/turf/Ground/Grass,/turf/Objects/Street_Poles/Street_Pole_11,/area)
+"fJ" = (/turf/Ground/Grass,/turf/Locations/Red,/area/Lights_Darkness/darkest)
+"fK" = (/turf/Ground/Grass,/obj/Zombie_Spawn{icon_state = ""},/turf/Trees/Pine_Tree/Tree_part_3,/area/Lights_Darkness/darkest)
+"fL" = (/turf/Ground/Grass,/obj/Zombie_Spawn{icon_state = ""},/turf/Trees/Pine_Tree/Tree_part_4,/area/Lights_Darkness/darkest)
+
+(1,1,1) = {"
+aaabacacacacadabacacacacacadabacacacacadabacacacacacadabacacacacadabacacacacacadabacacacacadabacacacacacadabacacacacadabacacacacacadabacacacacacacadabacacacacadabacacacacacacacacac
+aeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagagagaeafagagagagaeafagagagagagagaaahac
+aiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagagagaiajagagagagaiajagaaahagagagaeafac
+acagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagagagaaahagagagagaeafagagagaiajac
+acagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagagagaeafagagagagaiajagagagagagac
+acagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagagagagagagaiajagaaahagagagagaaahagagac
+acagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagagagagagagagagagaeafagagagagaeafagagac
+adahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagagagaaahagagagagaiajagagagagaiajagagac
+aeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagaeafagagagagagagagagaaahagagagagac
+aiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagaiajagaaahagagagagagaeafagagaaahac
+acagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagagaeafagagagagagaiajagagaeafac
+acagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagagagagagaiajagagaaahagagagagagaiajac
+acagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagagagagagagagagagaeafagagagagagagagac
+adahagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagagaaahagagagagagaiajagagaaahagagaaab
+aeafagagagagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagaaahagagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagaeafagagagagagagagagagaeafagagaeaf
+aiajagagagagaaahagagagaiajagagagaeafagaaahagagagaiajagagagaeafagaaahagagagaiajagagaeafagagaaahagagagaiajagagagaeafagaaahagagagaiajagagagaeafagagagaiajagagagagagahagagagaiajahagaiaj
+acagagagagagaeafagagagagagagagagaiajagaeafagagagagagagagagaiajagaeafagagagagagagagaiajagagaeafagagagagagagagagaiajagaeafagagagagagagagagaiajagagagagagagagagagaeafagagagagaeafagagac
+adahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagagagaaahagagagagaiajagagagagaiajagagac
+aeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagaeafagagagagagagagagaaahagagagagac
+aiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahakagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagaiajagaaahagagagagagaeafagagaaahac
+acagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagagaeafagagagagagaiajagagaeafac
+acagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagagagagagaiajagagaaahagagagagagaiajac
+acagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagagagagagagagagagaeafagagagagagagagac
+adahagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagaaahagagaiajagagaaahagagagagagagagagagagagaaahagagaiajagagaaahagagaaab
+aeafagagagagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagalalalamanalalalaoapalagalalalalamanalalalamanagagagagagagaeafagagagagaaahagagagagagaeafagagagagagagaeafagagaeaf
+aiajagagagagagagagagagaiajagagagaeafagagagagagagaiajagagagaeafagagagalaqaqarasaqaqaqataualagalaqaqaqarasaqaqaqaravagagagagagagaiajagagagagaeafagagagagagaiajagagagagagagaiajagagaiaj
+adahagagagagaaahagagagagagaaahagaiajagaaahagagagagagagagagaiajagaaahalaqawawawawawawaxasalaaapaqawawawawawawawaqalagaaahagagagagagaaahagagaiajagagaaahagagagagaaahagagagagagagagagac
+aeafagagagagaeafagagagagagaeafagagagagaeafagagagagagagagagagagagaeafalaqawawawawawawawaqalaeanaqawawawawawawawaqalagaeafagagagagagaeafagagagagagagaeafagagagagaeafagagagagagagaaahac
+aiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagagagagagagagaiajalaqawawayazawawawaqalaiavaqawawayazawawawaqalagaiajagagagagagaiajagagagagagagaiajagagagagaiajagaaahagagagaeafac
+acagagaaahagagagagaeafagagagagagaaahagagagagaeafagaAaBaBaBaBaBaBaBaBaCaDaEaEaFaEaEaEaEaDaCaBaCaDaEaEaFaEaEaEaEaDaCaBaBaBaBaBaBaBaGagagagaaahagagagagagagaaahagagagagaeafagagagaiajac
+acagagaeafagagagagaiajagagagagagaeafagagagagaiajagaAaHaIaIaIaIaIaIaIaJaKaLaLaMaLaLaLaLaJaJaJaJaJaLaLaMaLaLaLaLaKaJaIaIaIaIaIaIaNaGagagagaeafagagagagagagaeafagagagagaiajagagagagagac
+acagagaiajagaaahagagagagagagagagaiajagaaahagagagagaAaOaPaPaPaPaPaPaPaQaRaSaSaTaSaSaSaSaSaSaSaSaQaSaSaTaSaSaSaSaRaQaPaPaPaPaPaPaUaGagagagaiajagagagagagagaiajagaaahagagagagaaahagagac
+acagagagagagaeafagagagagagagagagagagagaeafagalalalaVaWaQaQaQaQaQaQaPaQaRaRaRaRaRaRaXaYaYaZaYaYaYaSaSaSaSaSaSaSaRaQaQaQaQaQaQaQbabbalagagagagagagagagagagagagagaeafagagagagaeafagagac
+adahagagagagaiajagagagagagaaahagagagagaiajagalaqaqbcbdaRaRaRaRaRaQaPbebebebebebebebfbgbhbibhbgbfbjaSaSaSaSaSaSaRaRbkaRaRaRaRaRblbmaoahagagagagagagaaahagagagagaiajagagagagaiajagagac
+aeafagagagagagagagagaaahagaeafagagagagagagagalbnbobpbqaSaSaSaSaRaQbrbebebebebebebebfbsbtbsbubtbfbebebebebebebebebebebebeaSaSaSbvbmamafagagagagagagaeafagagagagagagagagaaahagagagagac
+aiajagaaahagagagagagaeafagaiajagaaahagagagagalatbwbpbqaSaSaSaSaRaQbxbebebebebebebebfbybzbAbzbzbfbebebebebebebebebebebebeaSaSaSbvbmbBajagaaahagagagaiajagaaahagagagagagaeafagagaaahac
+acagagaeafagagagagagaiajagagagagaeafagagagagalarbCbpbqbDbEaSaSaRaQbxbebebebebebebebebFbGbGbFbGbebebebebebebebebebebebebebDbEaSbvbmalagagaeafagagagagagagaeafagagagagagaiajagagaeafac
+acagagaiajagagaaahagagagagagagagaiajagagaaahalaqawbpbqaSbHaSaSaRaQbxbebebebebebebebfbIbzbzbzbzbfbebebebebebebebebebebebebJbHaSbvbmalagagaiajagagagagagagaiajagagaaahagagagagagaiajac
+acagagagagagagaeafagagagagagagagagagagagaeafalaqawbpbqaSbHaSaSaRaQbxbebebebebebebebfbtbKbtbtbtbfbebebebebebebebebebebebebLbHaSbvbmalagagagagagagagagagagagagagagaeafagagagagagagagac
+adahagagagagagaiajagagaaahagagagagagagagaiajalaqawbpbqaSbMaSaSaRaQbxbebebebebebebebNbObObzbObObhbPbQbRbSbTbUbPbVbWbXbhbfbYbMaSbvbmalagagagagagagagagagagaaahagagaiajagagaaahagagaaab
+aeafagagagagagagagagagaeafagagagaaahagagagagalaqaqbcbdaRaRaRaRaRaQbxbebebebebebebebZbGcabGcbbGcccdbGcecfbtcgchcibtcjckbfclaRaRblbmalagagagaaahagagagagagaeafagagagagagagaeafagagaeaf
+aiajagagagagagagagagagaiajagagagaeafagagagagalalalaVaWaQaQaQaQaQaQbxbebebebebebebebZbGbGbGcmbGbGcnbGcobzbtcpcdcqbtcrcsctcuaQaQbabbalagagagaeafagagagagagaiajagagagagagagaiajagagaiaj
+adahagagagagaaahagagagagagaaahagaiajagaaahagagagagaAaOaPaPaPaPaPaPbxbebebebebebebecvbGbGbGcwcxcyczbFbFbzbtbzcdcqbzcAcsbfclaQaPaUaGaaahagagaiajagagaaahagagagagaaahagagagagagagagagac
+aeafagagagagaeafagagagagagaeafagagagagaeafagagagagaAaOaPaPaPaPaPaPbxbebebebebebebebebGbGbFbGbebebebZbGcBbfbzcdcCcDcAcEctclaQaPaUaGaeafagagagagagagaeafagagagagaeafagagagagagagaaahac
+aiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagaAaOaPaPaPaPaPaPbxbfbVbhbQcFcGcHcIbGbGbGbGcIbebebZbGcJbebGcKcLcMcAbtbfclaQaPaUaGaiajagagagagagagaiajagagagagaiajagaaahagagagaeafac
+acagagaaahagagagagaeafagagagagagaaahagagagagaeafagaAaOaPaPaPaPaPaPcNcOcPcQcRcScTcUcVbGcWbGbGcVbebebZbFcJbebecXcYcZdadbbfaQaPaPaUaGagagagaaahagagagagagagaaahagagagagaeafagagagaiajac
+acagagaeafagagagagaiajagagagagagaeafagagagalbBavalaVdcddddddddaQaPdebebtbzdfcZcZdgcZdhcZdgcZdibRbedjbGdkdlbedmdndodpdqbfaPaPaPaUaGagagagaeafagagagagagagaeafagagagagaiajagagagagagac
+acagagaiajagaaahagagagagagagagagaiajagaaahalaqaqaqaqdrdrdrdrdrdsaPdtbfcEbzdudvdwdvdvdvdvdvdvdxbGbedydzbGdAbedBdCdvdDdEbfdFaPaPaUaGagagagaiajagagagagagagaiajagaaahagagagagaaahagagac
+acagagagagagaeafagagagagagagagagagagagaeafalaqawawawdGdGdGdGdrdsaPdtcObtbzdudvdHdvdvdvdvdvdvdIcSbedJbFbGdKbedBdLdHdMdNbfdOaPaPaUaGagagagagagagagagagagagagagagaeafagagagagaeafagagac
+adahagagagagaiajagagagagagaaahagagagagaiajalaqawawbpdPaLaLaLdrdsaPcNbfbtbzdQdRdRdRdRdvdSdvdHdTbGbedUcobGdVbedBdndvdWdNctdOaPaPaUaGaaahagagagagagagaaahagagagagaiajagagagagaiajagagac
+aeafagagagagagagagagaaahagaeafagagagagagagalaqdXbobpdYbEaSaSdrdsaPdebfbzbybGbGbGbGdZdudvdHdvdTdZbeeaebbFdkbedBdCecdMdNbfdOaPaPaUaGaeafagagagagagagaeafagagagagagagagagaaahagagagagac
+aiajagaaahagagagagagaeafagaiajagaaahagagagalaqedbwbpbqbHaSaSdrdsaPbxbeeebGefbGbGbzbzegeheheiejbzbfekbFbGelbedBemdvdMdEbfaRaQaPaUaGaiajagaaahagagagaiajagaaahagagagagagaeafagagaaahac
+acagagaeafagagagagagaiajagagagagaeafagagagalaqaxbCbpbqbHaSaSdrdsaPbxbeeebGenenbGbzbfeoepeqeperbtbfbGbGebesbWetdndvdMeubfevaQaPaUaGagagagaeafagagagagagagaeafagagagagagaiajagagaeafac
+acagagaiajagagaaahagagagagagagagaiajagagaaapaqawawbpbqbMaSaSdrdsaPbxbeewbGexeybGezbfeAeBeBeBeCeBeDbGbGcobOcEeEeFeGeHerctevaQaPaUaGagagagaiajagagagagagagaiajagagaaahagagagagagaiajac
+acagagagagagagaeafagagagagagagagagagagagaeanaqaqaqbcbdaRaRaRdrdsaPbxbeeIeJeKeJeIbebebFbGcobFbGbebeeLeMcSbzbtcAeNeOcAbtbfevaQaPaUaGagagagagagagagagagagagagagagagaeafagagagagagagagac
+adahagagagagagaiajagagaaahagagagagagagagaiavalalalaVaWaQaQaQdsdsaPePbebebebebebebebebGbGbGbGbGbebeeIeQeReSbfeTeUeVeTeWbfaRaQaPaUaGagagagagagagagagaaahagagagagagaiajagagaaahagagaaab
+aeafagagagagagagagagagaeafagagagaaahagagagagagagagaAaOaPaPaPeXeXaPbxeYeYeYeYeYeYbebeeZbGbGbGbGbebebebebebebefafafafafafaaQaQaPaUaGagagagagaaahagagaeafagagagagagagagagagaeafagagaeaf
+aiajagagagagagagagagagaiajagagagaeafagagagagagagagaAaOaPaPaPeXeXaPbxbxbxbxbxbxfbbebebGfcbGbGfdbefeeYeYeYeYeYeYeYeYeYeYeYaPaPaPaUaGagagagagaeafagagaiajagagagagagagagagagaiajagagaiaj
+adahagagagagaaahagagagagagaaahagaiajagaaahagagagagaAaOaPaPaPeXeXaPaPaPaPaPaPaPbxbfbfffbfbfbfffbffgfbePbxbxbxbxaPaPaPaPaPaPaPaPaUaGaaahagagaiajagagaaahagagagagaaahagagagagagagagagac
+aeafagagagagaeafagagagagagaeafagagagagaeafagagagagaAaOaPaPaPeXeXaPaPaPaPaPaPaPbxfefhfifhfhfhfifhaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaUaGaeafagagagagagagaeafagagagagaeafagagagagagagaaahac
+aiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagaAaOaPaPaPeXeXaPaPaQaQaQaQaQfjfkcuclfldrfmclcuaQaQaQaQaQaQaQaQaQaPaPaPaPaPaPaUaGaiajagagagagagagaiajagagagagaiajagaaahagagagaeafac
+acagagaaahagagagagaeafagagagagagaaahagagagagaeafagaAaOaPaPaPeXeXeXeXdsdrdrdrdrdrdrdrdrdrdseXaQaRaRaRaRaRaRaRaRaRaQaPaPaPaPaPaPaUaGagagagaaahagagagagagagaaahagagagagaeafagagagaiajac
+acagagaeafagagagagaiajagagagagagaeafagagagagaiajagaAaOaPaPaPeXeXeXeXdsdrdGdGdGdGdGdGdGdrdseXaQaRaSaSaSaSaSaSaSaRaQaPaPaPaPaPaPaUaGagagagaeafagagagagagagaeafagagagagaiajagagagagagac
+acagagaiajagaaahagagagagagagagagaiajagaaahagagagagaAaOaPaPaPaPaPaPaPaQaRaSaSaSaSaSaSaSaRaQaPaQaRaSaSaSaSaSaSaSaRaQaPaPaPaPaPaPaUaGagagagaiajagagagagagagaiajagaaahagagagagaaahagagac
+acagagagagagaeafagagagagagagagagagagagaeafagagagagaAaOaPaPaPaPaPaPaPaQaRaSaSfnfoaSaSaSaRaQaPaQaRaSaSaSbDbEaSaSaRaQaPaPaPaPaPaPaUaGagagagagagagagagagagagagagagaeafagagagagaeafagagac
+adahagagagagaiajagagagagagaaahagagagagaiajagagagagaAfpfqaPaPaPaPaPaPaQaRaSaSfraSaSaSaSaRfsaPfsaRaSaSaSaSbHaSaSaRaQaPaPaPaPaPaPaUaGaaahagagagagagagaaahagagagagaiajagagagagaiajagagac
+aeafagagagagagagagagaaahagaeafagagagagagagagagaaahaAftfufvfvfvfvfvfvfwfxfyfzfAfBfBfBfBfxfwfCfwfxfyfzfBfBfDfBfBfxfwfCfvfvfvfvfEfFaGaeafagagagagagagaeafagagagagagagagagaaahagagagagac
+aiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagalaqedbwfGawawawdXfHalagalaqedbwawawfIawawbnapagagagagagaeafagaiajagaaahagagagaiajagaaahagagagagagaeafagagaaahac
+acagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagalaqarasaqaqaqaqataualagalaqarasaqaqaqaqaqatanagagagagagaiajagagagagaeafagagagagagagaeafagagagagagaiajagagaeafac
+acagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaapalalalalalalalbBavalagaoapalalalalalalalbBavagagaaahagagagagagagagaiajagagagagagagaiajagagaaahagagagagagaiajac
+acagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagagagagagagagagagaeafagagagagagagagac
+adahagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagagaaahagagagagagaiajagagaaahagagaaab
+aeafagagagagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagagagaaahagagaeafagagagagagagagagagaeafagagaeaf
+aiajagagagagagagagagagaiajagagagaeafagagagagagagaiajagagagaeafagagagagagagaiajagagagaeaffJagagagagagaiajagagagaeafagagagagagagaiajagagagagaeafagagaiajagagagagagagagagagaiajagagaiaj
+adahagagagagaaahagagagagagaaahagaiajagaaahagagagagagaaahagaiajagaaahagagagagagaaahagaiajagaaahagagagagagaaahagaiajagaaahagagagagagaaahagagaiajagagaaahagagagagaaahagagagagagagagagac
+aeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagaeafagagagagagaeafagagagagagagaeafagagagagaeafagagagagagagaaahac
+aiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagaiajagaaahagagaiajagagagagagagaiajagagagagaiajagaaahagagagaeafac
+acagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagaeafagagagagagaaahagagagagagagaaahagagagagaeafagagagaiajac
+acagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagaiajagagagagagaeafagagagagagagaeafagagagagaiajagagagagagac
+acagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagaaahagagagagagagagagaiajagagagagagagaiajagaaahagagagagaaahagagac
+acagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagagagagagagagagagaeafagagagagaeafagagac
+adahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagaiajagagagagagaaahagagagagagagaaahagagagagaiajagagagagaiajagagac
+aeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagagagaaahagaeafagagagagagagaeafagagagagagagagagaaahagagagagac
+aiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagagagaeafagaiajagaaahagagagaiajagaaahagagagagagaeafagagaaahac
+acagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagaiajagagagagaeafagagagagagagaeafagagagagagaiajagagaeafac
+acagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagagagagagaiajagagaaahagagagagagaiajac
+acagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagaeafagagagagagagagagagagagagagagagagagagagaeafagagagagagagagac
+adahagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagaiajagagaaahagagagagagagagagaaahagagagagagaiajagagaaahagagaaab
+fKafagagagagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagagagagaeafagagagaaahagagagaeafagagagagagagagagagaeafagagaeaf
+aiajacacacacacacacacacaiajacacacfKfLacacacacacacaiajacacacaeafacacacacacacaiajacacacaeafacacacacacacaiajacacacaeafacacacacacacaiajacacacfKfLacacacaiajacacacacacacacacacaiajacacaiaj
+"}

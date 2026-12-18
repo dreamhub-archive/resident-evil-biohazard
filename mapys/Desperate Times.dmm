@@ -1,0 +1,382 @@
+"aa" = (/turf/Ground/Cement_L_Black,/area)
+"ab" = (/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darkest)
+"ac" = (/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"ad" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"ae" = (/turf/Ground/Cement_L_Black,/turf/Walls/inv_Wall,/area/Lights_Darkness/darkest)
+"af" = (/turf/Walls/W_Density_Opacity/Wall,/area)
+"ag" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/New_Turf32,/area/Lights_Darkness/darker)
+"ah" = (/turf/Ground/New_Turf32,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Walls/inv_Wall,/area/Lights_Darkness/darker)
+"ai" = (/turf/Ground/Cement_L_Black,/turf/Walls/inv_Wall,/area/Lights_Darkness/darker)
+"aj" = (/turf/Ground/New_Turf32,/obj/Pickup/Items/Spray,/turf/Objects/Lab/Barrel_1,/area/Lights_Darkness/darker)
+"ak" = (/turf/Ground/New_Turf32,/area/Lights_Darkness/darker)
+"al" = (/turf/Ground/New_Turf32,/area/Lights_Darkness/dark)
+"am" = (/obj/effects/Hazards/S_Flame,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/New_Turf32,/area)
+"an" = (/turf/Ground/New_Turf32,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Walls/inv_Wall,/area/Lights_Darkness/dark)
+"ao" = (/turf/Ground/Cement_L_Black,/turf/Walls/inv_Wall,/area/Lights_Darkness/dark)
+"ap" = (/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darker)
+"aq" = (/turf/Ground/New_Turf32,/turf/Objects/Lab/Barrel_2,/area/Lights_Darkness/darker)
+"ar" = (/turf/Ground/New_Turf32,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Walls/inv_Wall,/area)
+"as" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Stairs/NORTH,/area)
+"at" = (/turf/Ground/New_Turf32,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Walls/inv_Wall,/area)
+"au" = (/turf/Ground/New_Turf32,/obj/Destructable_Obj/Chainlink_Fence/EAST,/obj/effects/Hazards/Flame,/turf/Walls/inv_Wall,/area)
+"av" = (/obj/effects/Hazards/Flame,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Stairs/NORTH,/area)
+"aw" = (/turf/Ground/New_Turf32,/obj/Destructable_Obj/Chainlink_Fence/WEST,/obj/effects/Hazards/Flame,/turf/Walls/inv_Wall,/area)
+"ax" = (/turf/Ground/Stairs/NORTH,/obj/effects/Hazards/Flame,/obj/effects/Hazards/Flame,/obj/Zombie_Spawn{icon_state = ""},/turf/Walls/inv_Wall,/area)
+"ay" = (/obj/Pickup/Items/P_Backup,/turf/Ground/New_Turf32,/area/Lights_Darkness/darker)
+"az" = (/mob/player/NPC/Mob/RPD_male,/turf/Ground/New_Turf32,/area/Lights_Darkness/darker)
+"aA" = (/turf/Ground/Wodd_Floor_Laminated,/area)
+"aB" = (/obj/Pickup/Items/Spray,/turf/Ground/Wodd_Floor_Laminated,/area)
+"aC" = (/turf/Objects/Lab/Container/CN2,/area/Lights_Darkness/darker)
+"aD" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf/Ground/Wodd_Floor_Laminated,/area)
+"aE" = (/obj/Windows/Window3,/turf/Walls/W_Density_Opacity/Wall,/area)
+"aF" = (/turf/Ground/New_Turf32,/turf/Objects/Lab/Container/CN,/area/Lights_Darkness/darker)
+"aG" = (/turf/Ground/New_Turf32,/obj/Pickup/Items/TCure,/turf/Objects/Table/Table,/area/Lights_Darkness/darker)
+"aH" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf32,/area/Lights_Darkness/darker)
+"aI" = (/turf/Walls/W_Density_Opacity/Wall{density = 0},/turf/Ground/Withe_Line4,/area)
+"aJ" = (/turf/Walls/W_Density_Opacity/Wall{density = 0},/turf/Ground/Withe_Line4,/turf/Teleports/Ladder_down,/area)
+"aK" = (/turf/Ground/Cement_L_Black,/turf/Walls/inv_Wall,/area)
+"aL" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; dir = 8},/turf/Walls/W_Density_Opacity/Wall,/area)
+"aM" = (/turf/Walls/W_Density_Opacity/Wall,/turf/Ground/Withe_Line4,/area)
+"aN" = (/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"aO" = (/turf/Ground/New_Turf42,/area)
+"aP" = (/turf/Ground/Stairs/EAST,/area)
+"aQ" = (/turf/Ground/Stairs/EAST,/turf/Teleports/RPD_outside_down,/area)
+"aR" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; dir = 4},/turf/Walls/W_Density_Opacity/Wall,/area)
+"aS" = (/obj/Pickup/Guns/M92F_Custom_Handgun,/turf/Ground/Wodd_Floor_Laminated,/area)
+"aT" = (/obj/Pickup/Items/Ammo_Heavy_Handgun,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"aU" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/obj/Destructable_Obj/Chainlink_Fence/SOUTHWEST,/turf/Ground/Cement_L_Black,/area)
+"aV" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHWEST,/turf/Ground/Cement_L_Black,/area)
+"aW" = (/turf/Objects/House_Props/Shelfs/Box,/area)
+"aX" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Cement_L_Black,/area)
+"aY" = (/obj/Other/Chest,/turf/Ground/Wodd_Floor_Laminated,/area)
+"aZ" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHWEST,/turf/Ground/New_Turf42,/area)
+"ba" = (/turf/Ground/Floor_7,/area)
+"bb" = (/turf/Ground/Stairs/EAST,/turf/Teleports/from_basement,/area)
+"bc" = (/turf/Objects/House_Props/Cupboard/Cupboard_7,/area)
+"bd" = (/turf/Objects/House_Props/Cupboard/Cupboard_6,/area)
+"be" = (/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/House_Props/Cupboard/Cupboard_6,/area)
+"bf" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Floor_7,/area)
+"bg" = (/turf/Ground/Floor_7,/turf/Objects/Pipes_1,/area)
+"bh" = (/turf/Ground/Floor_7,/turf/Objects/Pipes_2,/area)
+"bi" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Road,/area)
+"bj" = (/obj/Pickup/Guns/MP5_Navy,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Road,/area)
+"bk" = (/obj/Pickup/Items/Ammo_Light_Handgun,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Road,/area)
+"bl" = (/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Road,/area)
+"bm" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"bn" = (/obj/Pickup/Items/Ammo_Shotgun,/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Road,/area)
+"bo" = (/turf/Ground/Floor_7,/turf/Objects/Desks/Desk3,/area)
+"bp" = (/turf/Ground/Floor_7,/turf/Objects/Benchs/Bench_2,/area)
+"bq" = (/obj/Vehicle/tl,/turf/Ground/Road,/area)
+"br" = (/obj/Vehicle/tr,/turf/Ground/Road,/area)
+"bs" = (/turf/Ground/Floor_7,/turf/Objects/Desks/Desk4,/area)
+"bt" = (/turf/Ground/Floor_7,/turf/Objects/Benchs/Bench_1,/area)
+"bu" = (/obj/Vehicle/bl,/turf/Ground/Road,/area)
+"bv" = (/obj/Vehicle/br,/turf/Ground/Road,/area)
+"bw" = (/obj/Door/Door2,/turf/Ground/Floor_7,/area)
+"bx" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf/Ground/Floor_7,/area)
+"by" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Floor_7,/area)
+"bz" = (/obj/Pickup/Items/Ammo_Heavy_Handgun,/mob/Monster/Cerberus,/turf/Ground/Floor_7,/area)
+"bA" = (/turf/Ground/Road,/area)
+"bB" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Road,/area)
+"bC" = (/mob/Monster/Cerberus,/turf/Ground/Floor_7,/area)
+"bD" = (/turf/Ground/Floor_7,/obj/Zombie_Spawn,/turf/Objects/Couchs/Bed,/area)
+"bE" = (/turf/Ground/Floor_7,/turf/Objects/Desks/Desk,/area)
+"bF" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Bed{tag = "icon-bed (EAST)"; icon_state = "bed"; dir = 4},/area)
+"bG" = (/mob/player/NPC/Mob/Alex_Shepherd,/turf/Ground/Floor_7,/area)
+"bH" = (/obj/Pickup/Items/Spray,/turf/Ground/Road,/area)
+"bI" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; dir = 4},/turf/Ground/Floor_7,/area)
+"bJ" = (/obj/Pickup/Guns/M92F_Custom_Handgun,/turf/Ground/Road,/area)
+"bK" = (/mob/player/NPC/Mob/Billy,/turf/Ground/Floor_7,/area)
+"bL" = (/turf/Walls/Wall_Over_Layer/Wall,/area)
+"bM" = (/turf/Ground/Stairs/EAST,/turf/Teleports/RPD_front_top_left,/area)
+"bN" = (/turf/Ground/Floordot1,/area)
+"bO" = (/turf/Ground/Stairs/WEST,/area)
+"bP" = (/turf/Ground/Stairs/WEST,/turf/Teleports/RPD_front_top_right,/area)
+"bQ" = (/turf/Ground/Wodd_Floor_Laminated,/area/Lights_Darkness/darkest)
+"bR" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"bS" = (/obj/Zombie_Spawn{icon_state = ""},/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"bT" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Picture,/area)
+"bU" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"bV" = (/turf/Walls/W_Density_No_Opacity/Wall_2{density = 0},/turf/Ground/Withe_Line4,/turf/Teleports/Ladder_up,/area)
+"bW" = (/turf/Ground/Wodd_Floor_Laminated,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"bX" = (/turf/Walls/W_Density_No_Opacity/Wall_2{density = 0},/turf/Ground/Withe_Line4,/area)
+"bY" = (/turf/Ground/Wodd_Floor_Laminated,/turf/Objects/Street_Poles/Street_Pole_8,/area)
+"bZ" = (/obj/Windows/Window,/turf/Walls/W_Density_Opacity/Wall,/area)
+"ca" = (/obj/Windows/Window3,/turf/Walls/W_Density_Opacity/Wall,/area/Lights_Darkness/darkest)
+"cb" = (/turf/Objects/KTables/KTable,/turf/Objects/KTables/KTable5,/area)
+"cc" = (/turf/Objects/KTables/KTable3,/area)
+"cd" = (/turf/Objects/KTables/KTable2,/turf/Objects/KTables/KTable5,/area)
+"ce" = (/turf/Ground/Cement_Floor2,/turf/Objects/KTables/KTable5,/area)
+"cf" = (/turf/Ground/Cement_Floor2,/area)
+"cg" = (/turf/Ground/Cement_Floor2,/turf/Objects/Junk/Garbage_Can,/area)
+"ch" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf/Walls/W_Density_Opacity/Wall,/area)
+"ci" = (/obj/Pickup/Items/Ammo_Shotgun,/turf/Ground/Wodd_Floor_Laminated,/area)
+"cj" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Cement_Floor2,/area)
+"ck" = (/turf/Ground/Stairs/EAST,/turf/Teleports/to_basement,/area)
+"cl" = (/turf/Objects/KTables/KTable4,/area)
+"cm" = (/turf/Ground/Floor_7,/turf/Objects/Computers/Computer_2,/area)
+"cn" = (/mob/player/NPC/Mob/RPD_female,/turf/Ground/Wodd_Floor_Laminated,/area)
+"co" = (/obj/Pickup/Items/Ammo_Light_Handgun,/obj/Pickup/Guns/M92F_Custom_Handgun,/turf/Objects/KTables/KTable4,/area)
+"cp" = (/obj/Pickup/Items/Spray,/turf/Objects/KTables/KTable4,/area)
+"cq" = (/obj/Pickup/Guns/Spaz_12,/turf/Ground/Cement_Floor2,/area)
+"cr" = (/obj/Destructable_Obj/Chainlink_Fence,/turf/Ground/Cement_Floor2,/area)
+"cs" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/area/Block_Blockades)
+"ct" = (/turf/Ground/Wodd_Floor_Laminated,/area/Block_Blockades)
+"cu" = (/obj/Windows/Window,/turf/Ground/Cement_Floor2,/area)
+"cv" = (/obj/Pickup/Items/TCure,/turf/Objects/KTables/KTable4,/area)
+"cw" = (/mob/player/NPC/Mob/Marvin,/turf/Ground/Wodd_Floor_Laminated,/area/Block_Blockades)
+"cx" = (/turf/Objects/KTables/KTable4,/turf/Objects/Junk/Paper,/area)
+"cy" = (/turf/Objects/House_Props/Shelfs/Shelf,/area/Block_Blockades)
+"cz" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"cA" = (/turf/Objects/KTables/KTable6,/turf/Objects/Junk/Paper,/area)
+"cB" = (/turf/Objects/KTables/KTable7,/turf/Objects/Junk/Paper2,/area)
+"cC" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf/Ground/Cement_Floor2,/area)
+"cD" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf,/area)
+"cE" = (/obj/Zombie_Spawn{icon_state = ""},/obj/Zombie_Spawn{icon_state = ""},/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"cF" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Grave_Stuff/Statues/Statue_6,/area)
+"cG" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Grave_Stuff/Statues/Statue_5,/area)
+"cH" = (/turf/Ground/Cement_Floor2,/obj/Pickup/Guns/Spaz_12,/turf/Objects/Table/Table,/area)
+"cI" = (/turf/Ground/Cement_Floor2,/turf/Objects/Table/Table_2,/turf/Objects/Couchs/Bed{tag = "icon-Radio"; icon_state = "Radio"},/area)
+"cJ" = (/turf/Ground/New_Turf53,/area)
+"cK" = (/turf/Walls/W_Density_No_Opacity/Wall_34,/area)
+"cL" = (/turf/Ground/Floor_4,/area)
+"cM" = (/turf/Ground/Floor_4,/turf/Objects/Grave_Stuff/Statues/Statue_7,/area)
+"cN" = (/turf/Ground/Floor_4,/turf/Objects/Grave_Stuff/Statues/Statue_8,/area)
+"cO" = (/turf/Ground/Cement_Floor2,/turf/Objects/School/Lockers/Locker_6,/area)
+"cP" = (/turf/Ground/Cement_Floor2,/turf/Objects/School/Lockers/Locker_6,/turf/Objects/School/Lockers/Locker_7,/area)
+"cQ" = (/turf/Ground/Cement_Floor2,/turf/Objects/School/Lockers/Locker_7,/turf/Objects/School/Lockers/Locker_8,/area)
+"cR" = (/turf/Ground/Cement_Floor2,/turf/Objects/School/Lockers/Locker_8,/area)
+"cS" = (/turf/Ground/Floor_4,/turf/Objects/Grave_Stuff/Statues/Statue_9,/area)
+"cT" = (/turf/Ground/Floor_4,/turf/Objects/Grave_Stuff/Statues/Statue_10,/area)
+"cU" = (/turf/Walls/W_Density_Opacity/Wall,/obj/Pickup/Guns/Magnum,/turf/Objects/House_Props/Picture,/area)
+"cV" = (/obj/Pickup/Items/Spray,/turf/Walls/W_Density_Opacity/Wall,/area)
+"cW" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Clock,/area)
+"cX" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_2,/area)
+"cY" = (/turf/Ground/Cement_Floor2,/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Objects/Couchs/Bed{tag = "icon-bed (WEST)"; icon_state = "bed"; dir = 8},/area)
+"cZ" = (/turf/Ground/Cement_Floor2,/turf/Objects/Couchs/Bed{tag = "icon-bed (EAST)"; icon_state = "bed"; dir = 4},/area)
+"da" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/ChalkBoard,/area)
+"db" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Couchs/Bed{tag = "icon-vender"; icon_state = "vender"},/area)
+"dc" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_2,/turf/Objects/Pipes_1,/area)
+"dd" = (/turf/Ground/New_Turf40,/area)
+"de" = (/turf/Ground/New_Turf41,/area)
+"df" = (/turf/Ground/New_Turf34,/area)
+"dg" = (/turf/Objects/KTables/KTable,/area)
+"dh" = (/turf/Objects/KTables/KTable2,/area)
+"di" = (/turf/Ground/New_Turf40,/turf/Locations/Mayham_Start,/area)
+"dj" = (/turf/Ground/Cement_Floor2,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dk" = (/turf/Ground/Floordot1,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dl" = (/mob/player/NPC/Mob/RPD_male,/turf/Ground/Floordot1,/area)
+"dm" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; dir = 4},/turf/Ground/Wodd_Floor_Laminated,/area)
+"dn" = (/turf/Ground/New_Turf37,/area)
+"do" = (/turf/Ground/New_Turf36,/area)
+"dp" = (/turf/Ground/New_Turf33,/area)
+"dq" = (/obj/Pickup/Items/Ammo_Light_Handgun,/turf/Walls/W_Density_Opacity/Wall,/area)
+"dr" = (/turf/Walls/W_Density_Opacity/Wall,/turf/Objects/Couchs/Bed{tag = "icon-stuff"; icon_state = "stuff"},/area)
+"ds" = (/turf/Objects/Couchs/Bed{tag = "icon-books3"; icon_state = "books3"},/area)
+"dt" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Wodd_Floor_Laminated,/area)
+"du" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Wodd_Floor_Laminated,/area)
+"dv" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Wodd_Floor_Laminated,/area)
+"dw" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"dx" = (/turf/Ground/Wodd_Floor_Laminated,/turf/Objects/Couchs/Bed{tag = "icon-phonebooth (EAST)"; icon_state = "phonebooth"; dir = 4},/area)
+"dy" = (/obj/Pickup/Items/Spray,/turf/Ground/Floordot1,/area)
+"dz" = (/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"dA" = (/turf/Ground/Floordot1,/turf/Objects/Table/Table,/turf/Objects/Junk/Paper2,/area)
+"dB" = (/turf/Ground/Floordot1,/turf/Objects/Table/Table_2,/area)
+"dC" = (/turf/Ground/Floordot1,/turf/Objects/Grave_Stuff/New_Turf80,/area)
+"dD" = (/turf/Ground/SideWalk,/turf/Blood/Gore11,/area)
+"dE" = (/turf/Ground/SideWalk,/area)
+"dF" = (/turf/Ground/Stairs/NORTH,/area)
+"dG" = (/turf/Ground/SideWalk,/turf/Blood/BloodC,/area)
+"dH" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; dir = 8},/turf/Ground/Wodd_Floor_Laminated,/area)
+"dI" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; dir = 8},/turf/Ground/Floor_7,/area)
+"dJ" = (/turf/Walls/Wall_Over_Layer/Wall_3,/area)
+"dK" = (/turf/Ground/SideWalk,/turf/Locations/Red,/area)
+"dL" = (/turf/Walls/W_Density_Opacity/Wall,/area/Lights_Darkness/darker)
+"dM" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/dark)
+"dN" = (/obj/Windows/Window,/turf/Ground/Floordot1,/area/Lights_Darkness/darkest)
+"dO" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/darker)
+"dP" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/darkest)
+"dQ" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Tags/Tag,/area/Lights_Darkness/darkest)
+"dR" = (/turf/Ground/SideWalk,/turf/Blood/Gore2,/area)
+"dS" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dT" = (/turf/Ground/Floor_7,/obj/Pickup/Guns/M92F_Custom_Handgun,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dU" = (/turf/Ground/Floor_7,/obj/Pickup/Items/Ammo_Heavy_Handgun,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dV" = (/turf/Ground/Floor_7,/obj/Pickup/Guns/Magnum,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dW" = (/turf/Ground/Stairs/EAST,/area/Lights_Darkness/darker)
+"dX" = (/turf/Ground/Stairs/EAST,/turf/Teleports/outside_up,/area/Lights_Darkness/darker)
+"dY" = (/turf/Ground/SideWalk,/area/Lights_Darkness/darker)
+"dZ" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"ea" = (/turf/Walls/W_Density_Opacity/Wall,/area/Lights_Darkness/darkest)
+"eb" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Tags/Tag2,/area/Lights_Darkness/darkest)
+"ec" = (/turf/Ground/Stairs/WEST,/area/Lights_Darkness/darker)
+"ed" = (/turf/Ground/Stairs/WEST,/turf/Teleports/RPD_front_down_left,/area/Lights_Darkness/darker)
+"ee" = (/obj/Door/Door2,/turf/Ground/SideWalk,/area/Lights_Darkness/darker)
+"ef" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf/Ground/SideWalk,/area/Lights_Darkness/darker)
+"eg" = (/turf/Ground/Stairs/EAST,/turf/Teleports/RPD_front_down_right,/area/Lights_Darkness/darker)
+"eh" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darkest)
+"ei" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/area/Lights_Darkness/darker)
+"ej" = (/turf/Ground/Stairs/NORTH,/area/Lights_Darkness/darker)
+"ek" = (/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"el" = (/obj/Pickup/Items/Spray,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"em" = (/obj/Destructable_Obj/Chainlink_Fence,/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darker)
+"en" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"eo" = (/obj/Windows/Window3,/turf/Ground/Cement_Floor2,/area/Lights_Darkness/darkest)
+"ep" = (/mob/player/NPC/Mob/RPD_male,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"eq" = (/obj/Destructable_Obj/Chainlink_Fence,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"er" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHEAST,/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darkest)
+"es" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/obj/Destructable_Obj/Chainlink_Fence/SOUTHEAST,/obj/Destructable_Obj/Chainlink_Fence/SOUTHEAST,/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darkest)
+"et" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darkest)
+"eu" = (/obj/Zombie_Spawn{icon_state = ""},/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Cement_L_Black,/area/Lights_Darkness/darkest)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeabababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafagagagagagagagagagagagagagagagagahaiabababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafajakakakakakakakakakakakakalalamanaoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaqakakakakakakakakakakakakalarasataoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafakakakakakakakakakakakakakalauavawaoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafakakakakakakakakakakakakakalauaxawaoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafayakakakakakakakakakakakakalauaxawaoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafakakakakakakazakakakakakakalauaxawaoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafakakakakakakakakakakakakakalauaxataoapababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafakakakakakakakakakakakakakafafafafafafafabacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafakakakakakakakakakakakakakafaAaAaAaBaAafaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaCaCakakakakakakakakakakakaDaAaAaAaAaAaEaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaFaFaGakakakakakakakakakakafaAaAaAaAaAafaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafafakakakakakafafafafaAaAafaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaafafafafafafafafafagagagagagafaaaaafaAaAaEaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAafaaaaaaaaaaaaaaaaafafafafafafafafafaHaHaHakakafaaaaafaAaAafaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAafaaaaaaaaaaaaaaaaafafafafafafafafafaHaHaHaHakafaaaaafaAaAafaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafafafaAaAaAaAafafafafaAaAafaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafaAaAaEaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaafafafaIafafaaaaafaAaAafaaaaaaaaaaaaaaafafafafafafafafafafaAaAaAaAaAaAaAaAaAaAaAafaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaafafafaIafafaaaaafaAaAafaaaaaaaaaaaaaaafaAaAaAafafafafafafaAaAaAaAaAaAaAaAaAaAaAaEaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaafafafaJafafaaaaafaAaAafaaaaaaaaaaaaaaafaAaAaAafafafafafafaAaAafaEafafaEafafaEafafaKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aLaAaAafaaafafafaMafafaaaaafaAaAafaaaaaaaaaaaaaaafaNaNaNafafafafafafaAaAafaOaOaOaPaPaPaQaQaQaKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+aRaAaAafaaaaaaaaaaaaaaaaaaafaAaAafafafafafafafafafaAaNaSafafafafafafaAaAafaOaOaOaPaPaPaQaQaQaKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaaaaaaaaaaaaaaaaaafaAaAafaAaNaAaNaAaTaAafaAaAaAafafafafafafaAaAafaOaOaOaUaVaVaVaVaVaKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaBaAafaaaaaaaaaaaaaaaaaaafaAaAaDaAaAaAaWaAaAaAafaAaAaBafaAaAaAaAaAaAaAaDaOaOaOaXaaaaaaaaaaaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaaaaaaaaaaaaaaaaaafaAaAafaAaAaAaNaYaAaAaDaAaAaAaDaAaAaAaAaAaAaAafaOaOaOaXaaaaaaaaaaaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaaaaaaaaaaaaaaaaaafaAaAafaAaAaAaWaAaAaAafaAaAaAafafafafafafafafafaZaZaZaXaaaaaaaaaaaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afaAaAafaaaaaaaaaaaaaaaaaaafaAaAafaAaAaAaNaAaAaAafaAaAaAafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+afafafafaaaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafafafafafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababaaPaPaPaPbbbbbbafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafaaaaaaafbabaafafafafafafafafafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbcbdbcbebcafaaaaaaafbabaafafafafafafafafafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbfbabababfafaaaaaaafbabaafaaaaaaaaaaaaaaafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafaaaaaaaaaaaaaaaaaaaaaaafbabgbhbhbaafaaaaaaafbabaafaaaaaaaaaaaaaaafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbibjbibiafaaaaaaaaaaaaaaaaaaaaaaafbabgbhbhbaafaaaaaaafbabaafaaaaaaaaaaaaaaafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbibibibkafaaaaaaaaaaaaaaaaaaaaaaafbabgbhbhbaafaaaaaaafbabaafaaaaaaaaaaaaaaafafafafafafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafblbibibiafaaaaaaaaaaaaaaaaaaaaaaafbabgbhbabaafaaaaaaafbabaafaaaaaaaaaaaaaaafbmbabmbmafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbibibnbiafaaaaaaaaaaaaaaaaaaaaaaafbababababoafaaaaaaafbabaafaaaaaaaaaaaaaaafbabmbabpafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababababababfafaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbqbrbibiafaaaaaaaaaaaaaaaaaaaaaaafbababababsafaaaaaaafbabaafaaaaaaaaaaaaaaafbabababtafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababababaafafafaaafafafafafafafafafafafafafafbubvbibiafafafafafafafafafafafafafafbwbxafafafafafafafbabaafafafafafafafafafbabababdafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbabaafbababybzafaaafbAbAbAbAbAbBbAbAbAbAbAbAbAbAbAbibiafaaaaaaafbababababababababababababababababababababababababababababababababaafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbabaafbabaafafafaaafbAbAbAbAbAbBbAbAbAbAbAbAbAbAbAbibiafaaaaaaafbababababababababababababababababababababababababababababababababaafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbabaafbababybCafaaafbAbAbAbAbAbBbAbAbAbAbAbAbAbAbAbibiafaaaaaaafbabaafafafafafafafafafafafafafafafafafafafafafafbwbxafafafafafafafafad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbabaafbababybCafaaafbAbAbAbAbAafafafafafafafafafafafafafafafafafbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafbabaafafafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafbwafafafafafafaaafbAbAbAbAbAbAbAbqbrbAbqbrbAbAbqbrbAafafafafafbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbDbababababDafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbEbabababababababaafaaaaaaaaaaafbAbAbAbAbAbAbAbubvbAbubvbAbAbubvbAafafafafafbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbabababababFafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababababababababaafaaaaaaaaaaafbAbAbAbAafbAbAbAafbAbAbAafbAbAbAafafafafafafbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbfbfbFbFbDbfafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbwafafafafafafbabaafaaaaaaaaaaafbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAafafafafafafbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbfbfbfbfbfbfafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababybababaafbabaafafafafafafafbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAbAafbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababybabGbaafbabababababababaafbAbAbAbAbAbAbAbAbAbAbAbAbHbAbAbAbAbAbAbAbAbwbabaafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababybababaafbababababababababIbAbAbAbAafbAbAbAafbAbAbAafbAbAbAafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbabaafafafafafafafafafafafafafafbAbAafbJbAbAbAbAbqbrbAbAbAbqbrbAbAafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababybababaafaaaaaaaaaaaaaaaaafbAbAafbqbrbmbmbAbubvbAbAbAbubvbAbAafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababybabKbaafaaaaaaaaaaaaaaaaafbAbAafbubvbAbAbAbAbAbAbAbAbAbAbAbAafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafbababybababaafaaaaaaaaaaaaaaaaafafafafafafbLafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafaaaaaaaaaaaaaaaaafaPbMaPaPbNbNbNbNbNbNbObObObPbObOafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaPbMaPaPbNbNbNbNbNbNbObObObPbObOafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafafafafafafafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadafafafafafafbQbQbQbQafafafafafafacacacacacacacacacacacacacacacacacacacacadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadafbRbRbRbRafafafafafafbRbRbRbRafadadadadadadadadadadadadadadadadadadadadbSadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadafbRbTbRbUbRbRbRbVbRbRbUbRbRbRafadadadadadadadadadadadadadadadadadadadadbSadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSbSadafaAaAaAbWbRbRbRbXbRbRbWaAaAaAafadadadadadadadadadadadadadadadadadadadadbSadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSbSadafaAaAaAaAaAaAaAaAaAaAaAaAaAaAafadadadadadadadadadadadadadadadadadadadadbSadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSbSadafaAaAaAaAaAaAaAaAaAaAaAaAaAaAafacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSadafafaAaAaAaAaAaAaAaAaAaAaAaAaAaAafacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSadafbRbYaAaAaAaAaAaAaAaAaAaAaAaAbYafafafafafbZafafbZafafbZafafafafafafafafafafafcaafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSadafbRaAaAaAcbcccccccccccccdaAaAaAafcecfcgchciaAaAaAaAaAaAaAafbccjckckckaPaPaPcfcfcaacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSadaLaAaAaAaAclcmcnaAaAaAaAcoaAaAaAafcpcqcfafaAaAafafafafaAaAafcfcjcrcrcrcrcrcrcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadbSadaRaAaAaAaAclcsctctctctctaAaAaAaAafcucucuafaAaAafafafafaAaAafcfcfcfcfcfcfcfcfcfcfcaacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadbSadafafbYaAaAcvcscwctctctctaAaAaAbYafcucucuafaAaAafcfcfafaAaAafcfcfcfcfcfcfcfcfcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadbSadafafaAaAaAcxcscycyczcycyclaAaAaAafcAcBcfafaAaAafcfcfafaAaAafafafafafcCafafafcfcfcaacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadbSadafafaAaAaAafafafafafafafafaAaAaAafcfcfcfcDaAaAafcfcfafaAaAafafcfcfcfcfcfcfafcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadcEadafafaAaAaAafbRbRcFcGbRbRafaAaAaAafafafafafaAaAafcfcfafaAaAafafcHcIcfcfcfcfafcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadafafafafafafafafafafafafcJcJcJafcKcLcMcNcLcKafcJcJcJafafafafafaAaAchcfcfafaAaAafafcOcOcPcQcRcfafcfcfcaacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadafafafafafafafafafafafafcJcJcJafcKcKcScTcKcKafcJcJcJafafafafafcUcVafcfcfafaAaAafafafafafafafcfafcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadafafafafafafafafafafafafcJcJcJbRaAcKcKcKcKaAbRcJcJcJafafafafafafafafafafafaAaAafafcfcfcfcfcfcfafcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadafafafafafafafafafafafafbYaAaAaAaAaAaAaAaAaAaAaAaAbYafafcWbRbRbRbRcXcXcXafaAafafafcYcZcfcfcfcfafcfcfcaacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadafafafafbRdabTbRafafbRbRaBaAaAaAaAaAaAaAaAaAaAaAaAaAafafbRdbdbdbbTcXdccXbRbLbRafafafafafafafafafcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafafafafbNbNbNbNafafaAaAaAaAaAaAaAdddededfaAaAaAaAaAafafaAaBaAaAaAbRdabRbRcCbRafafafafafafafafafcfcfafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafbRbRbRdgccccdhbRafaAaAaAaAaAaAaAdidededfaAaAaAaAaAafafaAaAaAaAaAaAaAaAaAaAaAafafafdjcfcfcfcfcfcfcfcaacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafdkbNbNbNbNdlbNbNdmaAaAaAaAaAaAaAdndododpaAaAaAaAaAafafaAaAafafdqafafafafafafafafafcfcfcfcfcfcfcfdjafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafbNbNbNbNbNbNbNbNafafafbYaAaAaAaAaAaAaAaAaAaAaAaAbYafafaAaAafafdrdsdsafbaclbaafafafbxafafafcaafcaafafacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafbNafbmbNbNbNbNbNafafafaAaAaAaAaAaAaAaAaAaAaAaAaAaAafafaAaAafbabababaafbaclbaafafafbabaafacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadaRbNafbmbNbNbNbNbNbRafafdtdtdtdtduaAaAaAaAdvdtdtdtdtdwafdxaAafbabababaafbababaafafafbabaafacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafdyafdzbNbNdAdBbNdCafafdDdEdEdEdEdFdFdFdFdEdEdEdGdEdEdHaAaAdIbabababaafbxafafafafafbabaafacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadafdJafafafafafafafafafafdEdEdEdGdEdEdEdEdEdEdEdEdEdKdEafaAaAbIbabababababababababaafbabaafdLdLdLdLdLdLdLdLdLacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadaddMdNdMdOdPdPdPdPdPdPdQafafafafafafdEdEdEdRafafafafafafafafafafbabadSdSdTdUdVdSbababxbabaafdLdLdLdWdXdWdYdYdZacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapebdPdPdPdPafafdJdJafafdPdPdPdPdPdPafafafbabadSdSdSdSdSdSbabaafbabaafdLdLdLdWdXdWdYdYdZacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapecececedecdOdOeeefdOdOdWegdWdWapapehabafbabababababababababaafbabaafeieieieieieiejejdZacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapecececedecdOdOapapdOdOdWegdWdWapapehabafafafafafafafafafafafafbabaafekekelekekekekekdZacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapememememememdOapapdOemememememapapehabafbLafafafafbLafafafafafbababxekekekekekekekekdZacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapenekekekekdZapapapapapapapapapapapehabdMeodMdOdOdMeodMdOdPafafbabaafekepekekekekekekdZacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapekekekekekekapapapapapapapapapapapehabababababababababababafafafafafeqeqeqeqeqeqeqeqeqacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaapapapapapenekekekekdZapapapapapapapapapapapehabababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababababababababababababababababababeaerererererererererereserererererererererererehabababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacetetetetetetetetetetetetetetetetetetetetetetabababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacetetetetetetetetetetetetetetetetetetetetetetabababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacetetetetetetetetetetetetetetetetetetetetetetabababababababababababababababababababababababababababababababababababababacacacacacacacacacacacacadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaceteteteteteteteteteteteteteteteteteteteueueuetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaceteteteteteteteteteteteteteteteteteteteueueuetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadadadadadadadadadadeueueuetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetetadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacad
+"}

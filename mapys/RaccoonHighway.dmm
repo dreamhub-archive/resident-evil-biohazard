@@ -1,0 +1,294 @@
+"aa" = (/turf/Walls/W_Density_No_Opacity/Wall_34,/area)
+"ab" = (/turf/Ground/Cement_Black,/area/Block_Zone)
+"ac" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/area/Block_Zone)
+"ad" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/area/Block_Blockades)
+"ae" = (/turf/Walls/W_Density_No_Opacity/Wall_34,/turf/Objects/Junk/Paper,/area)
+"af" = (/turf/Ground/Cement_Black,/area)
+"ag" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/area)
+"ah" = (/turf/Ground/Water,/area)
+"ai" = (/obj/Pickup/Guns/Rocket_Launcher,/obj/Pickup/Guns/Rocket_Launcher,/obj/Pickup/Guns/Grenade_Launcher,/obj/Pickup/Guns/FiftyCaliber,/turf/Ground/Sand,/area)
+"aj" = (/obj/Pickup/Guns/Rocket_Launcher,/obj/Pickup/Guns/Grenade_Launcher,/obj/Pickup/Guns/FiftyCaliber,/turf/Ground/Sand,/area)
+"ak" = (/turf/Ground/Sand,/obj/Pickup/Guns/Rocket_Launcher,/obj/Pickup/Guns/Grenade_Launcher,/obj/Pickup/Guns/FiftyCaliber,/turf/Ground/Grass/Grass_Edges/Edge_2,/area)
+"al" = (/obj/Pickup/Guns/Rocket_Launcher,/obj/Pickup/Guns/Grenade_Launcher,/obj/Pickup/Guns/FiftyCaliber,/turf/Ground/Grass,/area)
+"am" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/area)
+"an" = (/turf/Ground/Water,/turf/Ground/DRoad,/area)
+"ao" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper2,/area)
+"ap" = (/turf/Ground/Sand,/obj/Pickup/Guns/Rocket_Launcher,/obj/Pickup/Guns/Grenade_Launcher,/obj/Pickup/Guns/FiftyCaliber,/turf/Ground/Grass/Grass_Edges/Edge_3,/area)
+"aq" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/turf/Objects/Junk/Paper,/area)
+"ar" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper2,/turf/Objects/Junk/Paper,/area)
+"as" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Cement_Black,/area)
+"at" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Junk/Paper2,/area)
+"au" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Withe_Line2,/area/Block_Blockades)
+"av" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Withe_Line2,/area)
+"aw" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Junk/Paper,/area)
+"ax" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Junk/Paper2,/area)
+"ay" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/turf/Locations/Mayham_Start,/area/Block_Blockades)
+"az" = (/turf/Walls/W_Density_No_Opacity/Wall_34,/area/Block_Zone)
+"aA" = (/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"aB" = (/turf/Walls/Wall_Over_Layer/Wall_6,/area)
+"aC" = (/obj/Vehicle/tl,/turf/Ground/Cement_Black,/area)
+"aD" = (/turf/Ground/Cement_Black,/area/Alarm)
+"aE" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Black,/area/Alarm)
+"aF" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/area/Alarm)
+"aG" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper2,/area/Alarm)
+"aH" = (/obj/Vehicle/tl,/turf/Ground/Cement_Black,/area/Alarm)
+"aI" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/area/Block_Zone)
+"aJ" = (/obj/Zombie_Spawn,/turf/Ground/Cement_Black,/area/Block_Zone)
+"aK" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper2,/area/Block_Zone)
+"aL" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Black,/area)
+"aM" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/area/Block_Zone)
+"aN" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper2,/area)
+"aO" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/area)
+"aP" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Withe_Line,/area)
+"aQ" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/area/Alarm)
+"aR" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Withe_Line,/area/Alarm)
+"aS" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper,/area/Alarm)
+"aT" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper2,/area/Alarm)
+"aU" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Withe_Line,/area)
+"aV" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Objects/Junk/Paper2,/area)
+"aW" = (/turf/Ground/Cement_Black,/turf/Locations/Blue,/area)
+"aX" = (/turf/Ground/Cement_Black,/turf/Locations/Red,/area)
+"aY" = (/turf/Ground/Cement_Black,/obj/Zombie_Spawn,/turf/Ground/Withe_Line,/area/Block_Zone)
+"aZ" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper,/area/Block_Zone)
+"ba" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/area/Block_Blockades)
+"bb" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Withe_Line,/area/Block_Blockades)
+"bc" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Locations/Blue,/area/Block_Blockades)
+"bd" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"be" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper2,/area/Block_Blockades)
+"bf" = (/turf/Walls/Wall_Over_Layer/Wall_6,/area/Block_Blockades)
+"bg" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Locations/Mayham_Start,/area/Block_Blockades)
+"bh" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper2,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"bi" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Locations/Red,/area/Block_Blockades)
+"bj" = (/turf/Walls/W_Density_Opacity/Wall_19,/area/Block_Blockades)
+"bk" = (/turf/Walls/W_Density_Opacity/Wall_19,/area/Alarm)
+"bl" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/turf/Objects/Junk/Paper2,/area)
+"bm" = (/turf/Ground/Cement_Black,/obj/Vehicle/tl,/turf/Objects/Junk/Paper2,/area)
+"bn" = (/turf/Ground/Cement_Black,/obj/Vehicle/tl,/turf/Ground/Withe_Line,/area)
+"bo" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper,/area)
+"bp" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line,/turf/Objects/Junk/Paper2,/turf/Objects/Junk/Paper,/area)
+"bq" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/turf/Objects/Junk/Paper2,/area/Alarm)
+"br" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/turf/Objects/Junk/Paper2,/area/Block_Zone)
+"bs" = (/turf/Walls/Wall_Over_Layer/Wall_6,/turf/Objects/Junk/Paper2,/area)
+"bt" = (/turf/Ground/Cement_Black,/turf/Blood/Gore11,/area)
+"bu" = (/turf/Ground/Cement_Black,/turf/Blood/Blood3,/turf/Blood/BloodE,/area)
+"bv" = (/turf/Ground/Cement_Black,/turf/Blood/Blood3,/turf/Blood/BloodE,/turf/Blood/Gore2,/area)
+"bw" = (/turf/Ground/Cement_Black,/turf/Blood/BloodE,/area)
+"bx" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/area)
+"by" = (/turf/Ground/Cement_Black,/turf/Blood/Blood3,/turf/Blood/Blood1,/turf/Blood/Blood2,/area)
+"bz" = (/turf/Ground/Dirt,/turf/Ground/DRoad,/area)
+"bA" = (/turf/Ground/Sand,/turf/Ground/DRoad,/area)
+"bB" = (/turf/Ground/Cement_Black,/turf/Blood/Blood3,/turf/Blood/Blood1,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Blood/Blood2,/area)
+"bC" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Junk/Paper2,/area/Block_Blockades)
+"bD" = (/turf/Ground/Road,/area)
+"bE" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Cement_Black,/area)
+"bF" = (/turf/Ground/Cement_L_Black,/area)
+"bG" = (/obj/Vehicle/tl,/turf/Ground/Road,/area)
+"bH" = (/obj/Pushable_Obj/Pushable/GarbageBox,/obj/Pickup/Items/TCure,/turf/Ground/Cement_Black,/area)
+"bI" = (/turf/Ground/Cement_Black,/obj/Vehicle/tl,/turf/Blood/Gore9,/area)
+"bJ" = (/turf/Walls/W_Density_Opacity/Wall_18,/area)
+"bK" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"bL" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Clock,/turf/Objects/Couchs/Couch_7,/area)
+"bM" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/area)
+"bN" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Picture,/turf/Objects/Couchs/Couch_7,/area)
+"bO" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Cupboard/Cupboard_0,/area)
+"bP" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Cupboard/Cupboard_2,/area)
+"bQ" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area)
+"bR" = (/turf/Walls/W_Density_Opacity/Wall_5,/area)
+"bS" = (/obj/Windows/Window3,/turf/Ground/Kitchen_Floor,/area)
+"bT" = (/turf/Ground/Floor_Laminated,/turf/Objects/Couchs/Couch_6,/area)
+"bU" = (/turf/Ground/Floor_Laminated,/turf/Objects/House_Props/Tvs/Tv_2,/area)
+"bV" = (/turf/Ground/Kitchen_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_1,/area)
+"bW" = (/turf/Ground/Kitchen_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_3,/area)
+"bX" = (/turf/Ground/Kitchen_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area)
+"bY" = (/obj/Door/Door1/Vertical,/turf/Ground/Cement_Black,/area)
+"bZ" = (/turf/Walls/W_Density_Opacity/Wall_5,/turf/Objects/House_Props/Clock,/area)
+"ca" = (/turf/Ground/Floor_Laminated,/turf/Objects/Desks/Desk3,/area)
+"cb" = (/turf/Ground/Floor_Laminated,/area)
+"cc" = (/turf/Ground/Kitchen_Floor,/area)
+"cd" = (/turf/Ground/Kitchen_Floor,/turf/Objects/Couchs/Couch_2,/area)
+"ce" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"cf" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Cupboard_2,/area)
+"cg" = (/turf/Objects/House_Props/Cupboard/Cupboard_6,/turf/Objects/Couchs/Couch_7,/area)
+"ch" = (/turf/Ground/Floor_7,/area)
+"ci" = (/turf/Ground/Floor_7,/obj/Pickup/Items/TCure,/turf/Objects/House_Props/Coffie_Table/Coffie_Table,/area)
+"cj" = (/turf/Walls/W_Density_Opacity/Wall_4,/area)
+"ck" = (/turf/Ground/New_Turf32,/area)
+"cl" = (/turf/Ground/New_Turf32,/turf/Objects/Desks/Desk,/area)
+"cm" = (/turf/Ground/New_Turf32,/turf/Objects/Desks/Desk2,/area)
+"cn" = (/turf/Ground/Floor_Laminated,/turf/Objects/Desks/Desk4,/area)
+"co" = (/turf/Ground/Kitchen_Floor,/turf/Objects/Couchs/Couch_3,/area)
+"cp" = (/turf/Ground/Cement_Black,/turf/Blood/Blood3,/turf/Blood/BloodF,/area)
+"cq" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/turf/Blood/Blood3,/turf/Blood/BloodF,/area)
+"cr" = (/obj/Windows/Window,/turf/Ground/Floor_7,/area)
+"cs" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area)
+"ct" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Cupboard_3,/turf/Objects/House_Props/Cupboard/Cupboard_1,/area)
+"cu" = (/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"cv" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Cupboard_3,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area)
+"cw" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_6,/area)
+"cx" = (/turf/Objects/House_Props/Coffie_Table/Coffie_Table_2,/area)
+"cy" = (/turf/Ground/New_Turf32,/turf/Objects/Sci_Fiction_Chairs/Chair_1,/area)
+"cz" = (/obj/Door/Door1/Horizontal,/turf/Ground/Kitchen_Floor,/area)
+"cA" = (/turf/Objects/KTables/KTable4,/area)
+"cB" = (/turf/Objects/KTables/KTable3,/area)
+"cC" = (/turf/Ground/Cement_Black,/turf/Objects/Junk/Paper,/turf/Blood/Blood3,/turf/Blood/BloodF,/area)
+"cD" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Cupboard_5,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area)
+"cE" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Coffie_Table/Coffie_Table_3,/area)
+"cF" = (/turf/Ground/Floor_Laminated,/turf/Objects/House_Props/Piano/Piano_3,/area)
+"cG" = (/turf/Ground/Floor_Laminated,/turf/Objects/House_Props/Piano/Piano,/area)
+"cH" = (/turf/Ground/Wodd_Floor_Laminated2,/area)
+"cI" = (/turf/Ground/Wodd_Floor_Laminated2,/turf/Locations/Mayham_Start,/area)
+"cJ" = (/turf/Ground/New_Turf74,/area)
+"cK" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area)
+"cL" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/House_Props/Clock,/area)
+"cM" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/House_Props/Picture,/area)
+"cN" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Coffie_Table/Coffie_Table,/area)
+"cO" = (/turf/Ground/New_Turf32,/turf/Objects/House_Props/Juke_Box,/area)
+"cP" = (/turf/Ground/New_Turf32,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area)
+"cQ" = (/turf/Ground/Floor_Laminated,/turf/Objects/House_Props/Piano/Piano_4,/area)
+"cR" = (/turf/Ground/Floor_Laminated,/turf/Objects/House_Props/Piano/Piano_2,/area)
+"cS" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/turf/Objects/House_Props/Juke_Box,/area)
+"cT" = (/turf/Ground/New_Turf32,/turf/Objects/House_Props/Juke_Box_2,/area)
+"cU" = (/turf/Ground/New_Turf32,/turf/Objects/House_Props/Plants/Plant/Plant_2,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area)
+"cV" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/turf/Objects/Junk/Paper2,/area)
+"cW" = (/obj/Door/Door1/Horizontal,/turf/Ground/Floor_7,/area)
+"cX" = (/turf/Objects/KTables/KTable4,/turf/Objects/Computers/Computer_2,/area)
+"cY" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"cZ" = (/turf/Ground/Floor_7,/turf/Locations/Mayham_Start,/area)
+"da" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/turf/Objects/House_Props/Juke_Box_2,/turf/Objects/House_Props/Juke_Box,/area)
+"db" = (/turf/Ground/New_Turf32,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"dc" = (/turf/Ground/New_Turf32,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"dd" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Road,/area)
+"de" = (/turf/Objects/KTables/KTable4,/turf/Objects/Computers/Computer_3,/area)
+"df" = (/turf/Objects/KTables/KTable3,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"dg" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/turf/Objects/House_Props/Juke_Box_2,/area)
+"dh" = (/obj/Door/Door1/Vertical,/turf/Ground/New_Turf32,/area)
+"di" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_2,/area)
+"dj" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Juke_Box,/area)
+"dk" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_12,/area)
+"dl" = (/turf/Ground/Cement_Black,/turf/Ground/Withe_Line2,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Objects/Junk/Paper,/area/Block_Blockades)
+"dm" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_3,/area)
+"dn" = (/turf/Ground/Floor_7,/turf/Objects/House_Props/Juke_Box_2,/area)
+"do" = (/turf/Ground/Floor_7,/turf/Objects/Couchs/Couch_5,/area)
+"dp" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Picture,/area)
+"dq" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/turf/Objects/House_Props/Clock,/area)
+"dr" = (/turf/Objects/House_Props/Fan,/area)
+"ds" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_12,/area)
+"dt" = (/turf/Ground/New_Turf72,/area)
+"du" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Tvs/Tv,/area)
+"dv" = (/turf/Objects/House_Props/Shelfs/Box,/turf/Objects/House_Props/Piano/Piano_4,/area)
+"dw" = (/turf/Objects/House_Props/Shelfs/Box,/turf/Objects/House_Props/Piano/Piano_2,/area)
+"dx" = (/turf/Objects/House_Props/Shelfs/Box,/turf/Objects/House_Props/Piano/Piano_3,/area)
+"dy" = (/turf/Objects/House_Props/Shelfs/Box,/turf/Objects/House_Props/Piano/Piano,/area)
+"dz" = (/obj/Windows/Window3,/turf/Ground/New_Turf68,/area)
+"dA" = (/turf/Ground/Kitchen_Floor,/turf/Locations/Mayham_Start,/area)
+"dB" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_4,/area)
+"dC" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Withe_Line2,/area)
+"dD" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Objects/Junk/Paper,/area)
+"dE" = (/turf/Ground/Cement_Black,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Withe_Line2,/area/Block_Blockades)
+"dF" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_5,/area)
+"dG" = (/turf/Ground/Road,/area/Lights_Darkness/dark)
+"dH" = (/turf/Ground/Road,/area/Lights_Darkness/darker)
+"dI" = (/turf/Ground/Road,/area/Lights_Darkness/darkest)
+"dJ" = (/turf/Walls/Wall_Over_Layer/Wall_2,/area/Lights_Darkness/darkest)
+"dK" = (/turf/Ground/Cement_Black,/area/Lights_Darkness/darkest)
+"dL" = (/turf/Ground/New_Turf68,/area)
+"dM" = (/turf/Walls/W_Density_No_Opacity/Wall_8,/area)
+"dN" = (/turf/Ground/Floordot1,/obj/Pickup/Items/TCure,/turf/Objects/Desks/Desk,/area)
+"dO" = (/turf/Ground/Floordot1,/turf/Objects/Desks/Desk2,/area)
+"dP" = (/turf/Ground/Floordot1,/area)
+"dQ" = (/turf/Ground/Floordot1,/turf/Objects/Desks/Desk,/area)
+"dR" = (/turf/Ground/Floordot1,/turf/Objects/Desks/Desk,/turf/Objects/Desks/Desk2,/area)
+"dS" = (/turf/Ground/Floordot1,/turf/Locations/Mayham_Start,/area)
+"dT" = (/turf/Walls/W_Density_Opacity/Wall_3,/area)
+"dU" = (/turf/Ground/Water,/area/Block_Blockades)
+"dV" = (/turf/Ground/New_Turf68,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"dW" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/TCure,/turf/Objects/Toilet,/area)
+"dX" = (/obj/Door/Door1/Vertical,/turf/Ground/Floordot1,/area)
+"dY" = (/turf/Ground/New_Turf68,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"dZ" = (/obj/Door/Door1/Horizontal,/turf/Ground/New_Turf74,/area)
+"ea" = (/turf/Ground/Cement_Black,/obj/Pickup/Items/TCure,/turf/Ground/Withe_Line2,/area)
+"eb" = (/turf/Ground/Dirt,/obj/Pickup/Items/TCure,/turf/Ground/DRoad,/area)
+"ec" = (/turf/Ground/Sand,/obj/Pickup/Items/TCure,/turf/Ground/DRoad,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabababacabababadabababacabababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafagafafafafafadafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaiajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafamafafafadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaiajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafadafafagagafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahajajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafamafafafadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanananahahahahahahahahahahahanahahahahahahahahahahahahahahahahahajajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafagafafafadaoafafafafagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahanahanahahahahahahananananananahahahahahahahahahahahahahahahahajajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaoafafamafafafadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahahanahahahahahahahahahahahahahahahahahajajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafaoafadafafagafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahajajakalalalalalalal
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafamafafagadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahajajajapapapapapapap
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafagafafadafafafafafafagaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahajajajajajajajajajaj
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoafamaoafafadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahajajajajajajajajajaj
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafadafagafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafaqagafafadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagafafagagafafadafafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafaqagafagadafafafamafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoarafafafafafafafafadafaoafafafagafafaoafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaafafafamafafaoadafafafamafafafafafafagaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafaoafaaaaafafafafafafagadafafafafafafafaaafarafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoafafaaaaaaafafagamafafagadafafagaqafafafaaaaafafagaoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanananahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagafaaaaaaaaafafafafafafafadafafafafafafafaaaaaaafarafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahanahanahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaasasasatasasasauasasasavasasasaaaaaaaaafaoafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaoaoafafaaaaaaaaaaaaasasasasasasasauasasawasaxasasaaaaaaaaaaafafarafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaraoafaaaaaaaaaaaaaaafafafamafaoafayafafafamafaoafaaaaaaaaaaaaafagagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahanahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaafafagafafafafadafafafafafafafaaaaaaaaaaaaaaagarafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafaoafaaaaaaaaaaaaaaaaaaasasasavasasasauasasasavasasasaaaaaaaaaaaaaaaaafagafaoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoafafaaaaaaaaaaaaaaaaaaaaawawasasasaxasauasaxasasawasasaaaaaaaaaaaaaaaaaaarafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaoafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafaoafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+azazazazaaaaaaaaaaaaaaaaaaaaaaafagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafarafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaaaaaaazazazaz
+ababababafafafafafafafafafafafafafagafafafafafafafafafafafafafaBaBafafafaBaBaBafafafaBaBagafafafafafafaCafafaoafafagafafafafafafafafafaoafafafafafagafafafafafafafafafafafafafafagafafafafafafafagafagafafafafafaCafafafaoafafaCafafafafafafafafafafafafaBaDaDaDaDaDaEaDaDaFaDaDaDaDaDaDaEaDaDaDaDaGaDaDaDaHaDaDaBafasafaIababaJ
+ababaIabafafafafagafafafafafafaoafafafafafafafafafafagafafafafaBaBafafafaBaBaBafaoafaBaBafafafafafafafafafafafafafafaoafafafafafafafafafafafafafafafafafafafagafafafafagafafafafafafafafafafafafafafafafaoafafafafafafafafafafafafafafagafafafafafaoafafaBaDaDaDaDaGaEaDaDaDaDaHaDaDaDaDaEaDaDaDaDaDaDaDaDaDaDaDaBafasafabababaJ
+aKabababafafafafafafafafafaLafafafafafafafaLafafafafafafafaoaoaBaBaoafafaBaBaBaCafafaBaBafafagafaLafafafafafafafafafafafafafafaoafafafafafafafaoaoafafafafafafafafaLafagafaoafafafafaoafafarafafafafaoafafafafafafafafafafafafafaoafafafafafafafafafafafaBaDaDaDaFaDaEaDaDaDaDaDaDaFaDaDaEaDaDaDaDaDaFaDaDaDaDaDaBaoasafabababaJ
+abaMabaMaoaNafaOafaOagaOafaPafaOaCaOafaOafaPagaOafaOafaOafaOafaBaBaOafaNaBaBaBaOaoaOaBaBafaOafaOaLaOafaOafaOafaOafaOafaOafaOafaOafaOafaOaoaOafaOafaOagaOafaOaoaOafaPafaOafaOafaOagaOafaOafaOafaOaOafaOafaOafaOaCaOafaNafaOaoaOafaOafaOafaOafaOafaNafaOafaBaDaQaDaQaDaRaDaSaDaQaDaQaDaTaDaRaDaSaDaQaDaQaDaQaDaQaDaBafaUaoaMabaMaJ
+ababababafafagafafagafafafaLafafafafafagaoaLafafafafafafafafafaBaBafafafaBaBaBaoafafaBaBafafagafaLafagagafafafafafafafafagafafaCafafafafafafafagafafafaoafafarafafaVaoafafafafafafafaoafafafafafafafafafafaoafafafafafafafafafafafafafaoaoafafafafafafafaBaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaGaDaDaDaDaBafafafabababaJ
+aJabababafafafafafafafafafaLafagaWaWaWafafaLafafafafafafafafafaBaBafafafaBaBaBafafafaBaBafafafafaLafafafafafafafafagafafafafafafaoafagaoaoafafaoafafafafafafafafafaLafafafafafafafafafafafafafafafafafafagafafafafafafafafafafafafafafaoaoaXaXaXafafafafaBaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaBafafafabababaJ
+aYaMaMaZbabababababababababbbababcbcbcbdbabbbabababebabababdbabfbfbabgbabfbfbfbabebabfbfbabdbababbbabdbababdbababababababababababebababebebabdbdbabababababababababbbababababhbabababababgbababababebababababababababababdbababababababdbabibibibababababjbkbkaQaQbkbkbkaQaQbkbkbkaQaQbkbkbkbkaQaQbkbkbkaQaQbkbkbjbgbabaaZaMaMaJ
+aJabababafafafafaoafblagafaLafafaWaWaWafafaLafafafafafafafafafaBaBafafafaBaBaBafafafaBaBafafafafaLafafafagafafafafafafafafaCafafafafafafafafagagaoafafafafagafafafaLafagafafafafafafafafafarafafafafafafafaoafafaCafafafafafafafafafafafafaXaXaXaobmafafaBaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaHaDaDaDaDaDaDaDaDaDaDaDaBafafafabaKabaJ
+ababababafafagafafafafafafaLafafafafafafafaLafafafafafafafafafaBaBafafaoaBaBaBafafaoaBaBafafagafaLafafafafafafafafafafagafafafafafafafafafafafafafafafafafafafafafaLafafafafafafagagafafafafagafafafafafafafafafafafafafafafaoafafafafafafafafafafafafafaBaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaDaGaDaDaDaDaDaDaBafafafabababaJ
+abaMabaMafaOafaOafaOafaOafaPagaOafaOagaOafaPafbnafaOafboaoaOagaBaBaOaoaOaBaBaBaOafaOaBaBafaOagaOaLaOafaOafaOafaOafaOafaOafaOafaOafbpafaOafaOagaOafaOafaOafaOafaOafaPafaOafaOafaOagboafaOafaOafaOaOafaNafaOafaOafaOafaOafaOagaOafaOafaOaoaNafaOafaOafaOafaBaDaQaDaQaDaRaDaQaDaQaDaSaDaTaDaRaDaQaDaQaDaQaDaQaDaQaDaBafaUafaMabaMaJ
+ababababafafafafafafafafaoaLafafafafafafafaLagafafafafafafafafaBaBafafafaBaBaBafafafaBaBafafafafaLafafagagaCafafagagafafafafagafafaoafafafaoafafafafafafaoafarafafaLafafafafaoafafafafafafafaoafafafafafafafaoafafafafaoafafafafafafafafafafafaCaoafafafaBaDaDaDaFaDaEbqaDaHaDaDaDaDaDaDaEaFaDaDaDaDaDaDaHaDaDaDaBafasafabababaJ
+abbrababafafagafafafafagafafagafafafafafafafafafafafafafafafafaBaBaoafaoaBaBaBaoafaoaBaBafagafafafafafafafafafafafagafafafafaoafafafafafafarafafafafagafafafafafafafafafafafafafafafagaoafafafafafafaoaoafafafafafaCafafafafafaoafafafafafagafafafafafafaBaDaDaDaDaDaEaDaDaDaDaDaDaDaDaDaEaDaDaDaDaDaFaDaDaDaGaDbsafasafabaIabaJ
+ababababafafafafafafafafafafafafafafafaoafafafafblafafafafafafaBaBafafafaBaBaBafafafaBaBafafafafagafafafafafafafafagafafafafafafafbtbububububububvbububwafafafafafaoafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaoaBaDaDaDaDaDaEaDaDaDaDaDaDaDaDaDaEaDaDaDaDaDaDaDaDaDaDaDaBafasafabababaJ
+azazazazaaaaaaaaaaaaaaaaaaaaaaaaafaoagaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaaaaaaazazazaz
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaagafafaoaaaaaaaaaaaaaaaaaaaaasasasavasasasauawasasavasasasaaaaaaaaaaaaaaaaaaaaafafaoagaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafagafafaaaaaabxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagafaaaaaaaaaaaaaaaaaaasawasasasasasauasasasasasasasaaaaaaaaaaaaaaaaaaafafagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaoafafamafafafayafafafamafagafaaaaaaaaaaaaaaaaafafaoaoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaabxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxaaaaaaaaaabxbxbxahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoafaoaaaaaaaaaaaaaaafafbyafafafafadafafafafaoagafaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafagaaaaaaaaaaaaasasbBavasasasauasasasavasasasaaaaaaaaaaaaaoafagblaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaabxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxaabxbxbxbxbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaoafaoafaaaaaaaaaaawasbBasaxaxasbCasasasasasasasaaaaaaaaaaafafaoaoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbDbDbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaagafafafaaaaaaaaafafbyamagafafadafafafaqafafafaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaabxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxbxaabDbDbDbDbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagafaaaaaaafafbyafafafafadblafafafafafafaaaaaaaoblagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDaaaabzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoafaoaaaaafafbyamafafafadafafafamafafafaaaaafafagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbEaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagafaaafafbyafagafafadafafafafafafafaaafagafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbDbDbDbDbDbDbGbDbEaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaoafafafafagbyamafafafadafafafamafagafagafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbDbDbDbDbDbDbDbDbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbDbDbDbDbDbDbDbDbHaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaagaoafafafbIafafafafadblafafafafagafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbFbFbFbFbFbFbFbFbFbFbDbDbDbDbDbDbDbDbDbDbDbFbFbDbDbJbJbJbJbJbJbJaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafamafafafadafafafamafafafafaoaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbFbFbFbFbFbFbFbFbFbFbDbDbDbDbDbDbDbDbDbDbDbFbFbDbDbKbLbMbNbObPbQaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafaoafafafafafadafafafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbFbFbDbDbDbDbDbDbDbDbDbDbDbDbDbDbRbRbRbDbDbFbFbDbDbSbTbUbTbVbWbXaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafamafafafadafafafamafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbFbFbDbDbRbRbRbRbRbRbRbRbRbRbRbYbRbZbRbDbDbFbFbDbDbJcacbcbcccccdaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafagafafafafadafaoafafafafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbFbFbDbDbRcececfcfcfcgcgchcicjckclcmbRbDbDbFbFbDbDbJcncbcbcccccoaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaoafafamafagafadafcpcpcqcpafafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabDbDbFbFbDbDcrcschctcucvcwcwchcxcjckckcybRbDbDbFbFbDbDczcbcbcbcAcBcBaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaafafafafafafafadafcpaCafcCagafaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabFbFbDbDbRcDchchchchchcschcEcjckckckbRbDbDbFbFbDbDbJcFcGcbcAcHcIaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafamagafafadaocpafamcpafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDcrcKchcucLcMchcKchcNcjcOckcPbRbDbDbFbFbDbDbScQcRcbcHcHcHaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafafafafafadafcpcpcCcpafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbRchchchchcSchchchcxcjcTckcUbRbDbDbFbFbDbDbKbKbKbKbKbKbKaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafcVafafafadagafafamafafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDcWchcXcYcZdachcschcxcjdbckdcbRbDbDbFbFbDbDbDbDbDbDbDbDddaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafagafafafafafadafafafafafafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbRchdedfchdgchcKchcEcjcjdhbRbRbDbDbFbFbDbDbDbDbDbDbDbDddaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafamafafafadafafafamafafaoaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDcrcschchchchchchchdidjdkchbRbRbDbDbFbFbDbDbJbJbJbJbJbJbJaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafaLaLaLaLaLdlaLaLaVaLaLafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbRcKchcMcucLchcschdmdndochbRbRbDbDbFbFbDbDbKdpbMdqbMbMdraAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafamafaoafadafafafamafafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDcrcechchchchchcKchchchchchdrbRbDbDbFbFbDbDbJcAccccdsdtduaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafafafafafadafafafafafafagaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbRcechdvdwdxchchchdychchcebRbRbDbDbFbFbDbDdzcAdAccdBdtdtaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafagaLdCaLdDaLdEaLaVaLdCaLafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbRbRbRbRbRbRbRbRbRbRbRbRbRbRbRbDbDbFbFbDbDbJcBcBcBdFdtdtaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafafafaoafadafafafafafaoafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbDdGdHdHdIdJdJdJdJdJdKdHdHdGbDbDbDbFbFbDbDbJdLdLdLdLdLdLaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafamafafafadafagafamafafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDdMdMdMdMdMdMdMdMdMdMdMdMdMdMdMbDbDbFbFbDbDczdLdLdLdLdLdLaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafagafafafafafadafafafafafblafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDdMdNdOdPdQdRdSdQdOdQdRdPdQdOdMbDbDbFbFbDbDbJdLdLdLdTdTdTaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafamafafahdUafafafamafafahaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDdMdPdPdPdPdPdPdPdPdPdPdPdPdPdMbDbDbFbFbDbDdzdVdLdLdTcJdWaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaafafafahafahahadafahafafahafafaaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDdMcjcjcjcjcjdXdXcjcjcjcjcjcjdMbDbDbFbFbDbDbJdYdLdLdZcJcJdrbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahamafafaoadahafafahafahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbFbFbDbDbKbKbKbKbKbKbKaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahafafahafahafdUahahafahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbDbDbDbDbDbDbDbDddaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahdUahahaheaahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahcJcJbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbFbDbDbDbDbDbDbDbDddaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahdUahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaaaabDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDbDddaAbzbAbAahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+ahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahdUahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAebececahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahah
+"}

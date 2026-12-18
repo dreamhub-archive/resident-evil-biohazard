@@ -1,0 +1,984 @@
+"aa" = (/obj/Zombie_Spawn,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"ab" = (/obj/Zombie_Spawn,/turf/Ground/Grass,/area)
+"ac" = (/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"ad" = (/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/dark)
+"ae" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area/Lights_Darkness/dark)
+"af" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Picture,/turf/Objects/Tags/Tag,/area/Lights_Darkness/dark)
+"ag" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Picture,/area/Lights_Darkness/dark)
+"ah" = (/mob/player/NPC/Mob/Swat,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"ai" = (/turf/Ground/WhiteFloor,/area/Lights_Darkness/darkest)
+"aj" = (/turf/Ground/WhiteFloor,/turf/Objects/Toilet,/area/Lights_Darkness/darkest)
+"ak" = (/mob/player/NPC/Mob/SpecOps,/turf/Ground/WhiteFloor,/area/Lights_Darkness/darkest)
+"al" = (/turf/Ground/WhiteFloor,/turf/Objects/Toilet,/turf/Blood/Dead_Teacher,/turf/Blood/BloodB,/area/Lights_Darkness/darkest)
+"am" = (/turf/Ground/WhiteFloor,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darkest)
+"an" = (/turf/Ground/Grass,/turf/Objects/Junk/Garbage_Can,/area/Lights_Darkness/dark)
+"ao" = (/obj/Pushable_Obj/Pushable/GarbageBox,/mob/player/NPC/Mob/Swat,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"ap" = (/turf/Ground/Grass,/turf/Objects/Junk/Garbage_Can{tag = "icon-2 (EAST)"; icon_state = "2"; dir = 4},/area/Lights_Darkness/dark)
+"aq" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper,/area/Lights_Darkness/darkest)
+"ar" = (/turf/Ground/WhiteFloor,/turf/Blood/BloodD,/area/Lights_Darkness/darkest)
+"as" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (NORTH)"; icon_state = "Secured_Door2Closed"; dir = 1},/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"at" = (/obj/Pushable_Obj/Destroyable/Barricade2{tag = "icon-SouthSide"; icon_state = "SouthSide"},/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/dark)
+"au" = (/obj/Pushable_Obj/Destroyable/Barricade2{tag = "icon-SouthSide2"; icon_state = "SouthSide2"},/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/dark)
+"av" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darkest)
+"aw" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper{tag = "icon-paper (NORTH)"; icon_state = "paper"; dir = 1},/area/Lights_Darkness/darkest)
+"ax" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper,/turf/Blood/BloodD,/area/Lights_Darkness/darkest)
+"ay" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper{tag = "icon-paper2 (EAST)"; icon_state = "paper2"; dir = 4},/area/Lights_Darkness/darkest)
+"az" = (/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"aA" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Lab/Container/CN4,/area/Lights_Darkness/dark)
+"aB" = (/turf/Objects/Lab/Container/CN2,/turf/Objects/Lab/Container/CN4,/area/Lights_Darkness/dark)
+"aC" = (/turf/Objects/Lab/Container/CN2,/turf/Objects/Lab/Container/CN6,/area/Lights_Darkness/dark)
+"aD" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Lab/Container/CN6,/area/Lights_Darkness/dark)
+"aE" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area/Lights_Darkness/dark)
+"aF" = (/turf/Ground/WhiteFloor,/mob/player/NPC/Mob/SpecOps,/turf/Objects/Junk/Paper{tag = "icon-paper (NORTH)"; icon_state = "paper"; dir = 1},/area/Lights_Darkness/darkest)
+"aG" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper{tag = "icon-paper2 (EAST)"; icon_state = "paper2"; dir = 4},/turf/Blood/Gore,/turf/Blood/BloodC,/turf/Blood/BloodA,/turf/Blood/BloodB,/area/Lights_Darkness/darkest)
+"aH" = (/turf/Ground/WhiteFloor,/turf/Blood/Blood4,/area/Lights_Darkness/darkest)
+"aI" = (/turf/Ground/WhiteFloor,/mob/player/NPC/Mob/SpecOps,/turf/Blood/Blood4,/area/Lights_Darkness/darkest)
+"aJ" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Paper,/turf/Blood/Blood4,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darkest)
+"aK" = (/turf/Objects/House_Props/Shelfs/Box,/area/Lights_Darkness/dark)
+"aL" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"aM" = (/turf/Ground/Floor_6,/turf/Objects/Lab/Container/CN3,/area/Lights_Darkness/dark)
+"aN" = (/turf/Ground/Floor_6,/turf/Objects/Lab/Container/CN,/turf/Objects/Lab/Container/CN3,/area/Lights_Darkness/dark)
+"aO" = (/turf/Ground/Floor_6,/turf/Objects/Lab/Container/CN,/turf/Objects/Lab/Container/CN5,/area/Lights_Darkness/dark)
+"aP" = (/turf/Ground/Floor_6,/turf/Objects/Lab/Container/CN5,/area/Lights_Darkness/dark)
+"aQ" = (/turf/Ground/Floor_6,/turf/Objects/House_Props/Plants/Plant/Plant,/area/Lights_Darkness/dark)
+"aR" = (/turf/Ground/WhiteFloor,/turf/Objects/Junk/Garbage_Can,/area/Lights_Darkness/darkest)
+"aS" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/WhiteFloor,/area/Lights_Darkness/darkest)
+"aT" = (/turf/Ground/Floor_6,/turf/Objects/House_Props/Shelfs/Box2,/area/Lights_Darkness/dark)
+"aU" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"aV" = (/obj/Door/Door2,/turf/Ground/WhiteFloor,/area/Lights_Darkness/dark)
+"aW" = (/turf/Ground/CheckeredFloor,/area/Lights_Darkness/dark)
+"aX" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Couchs/Couch_7,/area/Lights_Darkness/dark)
+"aY" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Clock,/area/Lights_Darkness/dark)
+"aZ" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Picture,/turf/Objects/House_Props/Tvs/Tv_2,/area/Lights_Darkness/dark)
+"ba" = (/turf/Ground/Floor_6,/mob/player/NPC/Mob/George,/turf/Objects/Couchs/Couch_6,/area/Lights_Darkness/dark)
+"bb" = (/turf/Ground/Floor_6,/turf/Objects/Desks/Desk,/area/Lights_Darkness/dark)
+"bc" = (/turf/Ground/Floor_6,/turf/Objects/Desks/Desk2,/area/Lights_Darkness/dark)
+"bd" = (/obj/Pushable_Obj/Destroyable/Barricade2,/mob/player/NPC/Mob/RPD_female,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"be" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper{tag = "icon-paper (EAST)"; icon_state = "paper"; dir = 4},/area/Lights_Darkness/dark)
+"bf" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bg" = (/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bh" = (/turf/Ground/Floor_6,/turf/Objects/Couchs/Couch_12,/area/Lights_Darkness/dark)
+"bi" = (/mob/player/NPC/Mob/Army,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"bj" = (/obj/Door/Door1/Horizontal,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"bk" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper{tag = "icon-paper (NORTH)"; icon_state = "paper"; dir = 1},/area/Lights_Darkness/dark)
+"bl" = (/mob/player/NPC/Mob/Alyssa,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"bm" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper{tag = "icon-paper (WEST)"; icon_state = "paper"; dir = 8},/area/Lights_Darkness/dark)
+"bn" = (/turf/Ground/Floor_6,/turf/Objects/Couchs/Couch_4,/area/Lights_Darkness/dark)
+"bo" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper{tag = "icon-paper (NORTH)"; icon_state = "paper"; dir = 1},/turf/Objects/Junk/Paper{tag = "icon-paper (WEST)"; icon_state = "paper"; dir = 8},/area/Lights_Darkness/dark)
+"bp" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper{tag = "icon-paper2 (EAST)"; icon_state = "paper2"; dir = 4},/area/Lights_Darkness/dark)
+"bq" = (/turf/Ground/Floor_6,/turf/Objects/Couchs/Couch_5,/area/Lights_Darkness/dark)
+"br" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bs" = (/turf/Ground/Floor_6,/turf/Objects/Junk/Paper,/area/Lights_Darkness/dark)
+"bt" = (/turf/Ground/Floor_6,/turf/Locations/Red,/area/Lights_Darkness/dark)
+"bu" = (/turf/Ground/Floor_6,/turf/Locations/Blue,/area/Lights_Darkness/dark)
+"bv" = (/turf/Walls/W_Density_Opacity/Wall_3,/turf/Objects/School/ChalkBoard/WEST,/area/Lights_Darkness/dark)
+"bw" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bx" = (/mob/player/NPC/Mob/Alex_Shepherd,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"by" = (/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bz" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/dark)
+"bA" = (/turf/Walls/W_Density_Opacity/Wall_6,/area/Lights_Darkness/dark)
+"bB" = (/obj/Windows/Window3,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"bC" = (/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"bD" = (/turf/Objects/KTables/KTable3,/area/Lights_Darkness/dark)
+"bE" = (/turf/Objects/KTables/KTable4,/area/Lights_Darkness/dark)
+"bF" = (/turf/Ground/Floor_6,/turf/Locations/Mayham_Start,/area/Lights_Darkness/dark)
+"bG" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bH" = (/turf/Walls/W_Density_Opacity/Wall_2,/area/Lights_Darkness/dark)
+"bI" = (/turf/Ground/New_Turf72,/area)
+"bJ" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/New_Turf72,/area)
+"bK" = (/obj/obj_spawners/item,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bL" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area/Lights_Darkness/dark)
+"bM" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/area/Lights_Darkness/dark)
+"bN" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/area/Lights_Darkness/darkest)
+"bO" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/Pipes_1,/area/Lights_Darkness/darkest)
+"bP" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/Pipes_2,/area/Lights_Darkness/darkest)
+"bQ" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_12,/area)
+"bR" = (/turf/Ground/New_Turf39,/area)
+"bS" = (/turf/Ground/New_Turf38,/area)
+"bT" = (/turf/Ground/New_Turf35,/turf/Objects/Desks/Desk3,/turf/Objects/Junk/Paper2,/area)
+"bU" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_2,/area)
+"bV" = (/mob/player/NPC/Mob/James_Sunderland,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"bW" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/dark)
+"bX" = (/turf/Ground/Tiled_Floor,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"bY" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood1,/area)
+"bZ" = (/turf/Ground/Road,/area/Lights_Darkness/darkest)
+"ca" = (/turf/Ground/Road,/turf/Blood/BloodA,/area/Lights_Darkness/darkest)
+"cb" = (/turf/Ground/New_Turf72,/mob/player/NPC/Mob/Mark,/turf/Objects/Couchs/Couch_4,/area)
+"cc" = (/turf/Ground/New_Turf40,/area)
+"cd" = (/turf/Ground/New_Turf41,/area)
+"ce" = (/turf/Ground/New_Turf41,/turf/Locations/Mayham_Start,/area)
+"cf" = (/turf/Ground/New_Turf34,/turf/Objects/Desks/Desk4,/turf/Objects/Junk/Paper,/area)
+"cg" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_3,/area)
+"ch" = (/obj/Pushable_Obj/Destroyable/Barricade2{tag = "icon-Tag"; icon_state = "Tag"},/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/dark)
+"ci" = (/turf/Objects/KTables/KTable4,/turf/Objects/Computers/Computer_1,/area/Lights_Darkness/dark)
+"cj" = (/turf/Ground/Tiled_Floor,/turf/Objects/Junk/Paper,/area)
+"ck" = (/turf/Ground/Tiled_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_0,/area)
+"cl" = (/turf/Ground/Road,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darkest)
+"cm" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_5,/area)
+"cn" = (/turf/Ground/New_Turf37,/area)
+"co" = (/turf/Ground/New_Turf36,/area)
+"cp" = (/turf/Ground/New_Turf33,/area)
+"cq" = (/turf/Objects/KTables/KTable4,/turf/Objects/Computers/Computer_4,/area/Lights_Darkness/dark)
+"cr" = (/turf/Ground/Tiled_Floor,/area)
+"cs" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood1,/turf/Blood/Blood3,/area)
+"ct" = (/turf/Ground/Tiled_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_1,/area)
+"cu" = (/turf/Walls/Wall_Over_Layer/Wall_4,/area/Lights_Darkness/dark)
+"cv" = (/obj/Windows/Window,/obj/Windows/Window3,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"cw" = (/turf/Objects/KTables/KTable7,/area/Lights_Darkness/dark)
+"cx" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; dir = 4},/turf/Ground/Tiled_Floor,/area/Lights_Darkness/darkest)
+"cy" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/area)
+"cz" = (/obj/Door/Door2,/turf/Ground/Kitchen_Floor,/area)
+"cA" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Picture,/area)
+"cB" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Clock,/area)
+"cC" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Juke_Box,/area)
+"cD" = (/turf/Objects/Lab/Container/CN2,/turf/Objects/Lab/Container/CN4,/turf/Objects/Lab/Container/CN6,/area)
+"cE" = (/turf/Walls/W_Density_Opacity/Wall_6,/area)
+"cF" = (/turf/Ground/WhiteFloor,/turf/Objects/Toilet,/area)
+"cG" = (/turf/Ground/WhiteFloor,/area)
+"cH" = (/turf/Objects/Lab/Container/CN2,/turf/Objects/Lab/Container/CN6,/turf/Objects/Lab/Container/CN4,/area)
+"cI" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Tvs/Tv_2,/area)
+"cJ" = (/obj/Windows/Window,/turf/Ground/Carpet,/area)
+"cK" = (/turf/Ground/Tiled_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area)
+"cL" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (EAST)"; icon_state = "Secured_Door2Closed"; dir = 4; layer = 2},/turf/Objects/House_Props/Fan{density = 0; layer = 5},/area/Lights_Darkness/dark)
+"cM" = (/turf/Ground/Kitchen_Floor,/area)
+"cN" = (/turf/Ground/Kitchen_Floor,/turf/Objects/House_Props/Juke_Box_2,/area)
+"cO" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/KTables/KTable,/area)
+"cP" = (/turf/Objects/KTables/KTable3,/area)
+"cQ" = (/obj/obj_spawners/item,/obj/obj_spawners/weapon,/turf/Objects/KTables/KTable3,/area)
+"cR" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/KTables/KTable3,/area)
+"cS" = (/turf/Ground/Floordot1,/turf/Objects/Lab/Container/CN,/turf/Objects/Lab/Container/CN3,/turf/Objects/Lab/Container/CN5,/area)
+"cT" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable,/area)
+"cU" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/KTables/KTable3,/area)
+"cV" = (/turf/Objects/KTables/KTable3,/turf/Blood/Dead_Teacher,/area)
+"cW" = (/turf/Ground/Floordot1,/turf/Objects/Lab/Container/CN,/turf/Objects/Lab/Container/CN5,/turf/Objects/Lab/Container/CN3,/area)
+"cX" = (/turf/Ground/WhiteFloor,/turf/Blood/Gore,/turf/Blood/Blood1,/turf/Blood/BloodF,/area)
+"cY" = (/turf/Ground/Carpet,/turf/Objects/Desks/Desk,/area)
+"cZ" = (/turf/Ground/Carpet,/obj/obj_spawners/weapon,/turf/Objects/Desks/Desk2,/area)
+"da" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Carpet,/area)
+"db" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Floordot1,/area)
+"dc" = (/turf/Ground/Floordot1,/area)
+"dd" = (/obj/obj_spawners/weapon,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"de" = (/obj/Windows/Window,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"df" = (/obj/Door/Door2,/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"dg" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; dir = 1},/turf/Ground/Floor_6,/area/Lights_Darkness/dark)
+"dh" = (/turf/Ground/Tiled_Floor,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area)
+"di" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/KTables/KTable5,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/dark)
+"dj" = (/turf/Objects/House_Props/Fan,/area/Lights_Darkness/dark)
+"dk" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/House_Props/Clock,/area/Lights_Darkness/dark)
+"dl" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/Pipes_1,/area/Lights_Darkness/dark)
+"dm" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/Pipes_2,/area/Lights_Darkness/dark)
+"dn" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/dark)
+"do" = (/turf/Ground/Kitchen_Floor,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"dp" = (/turf/Ground/Kitchen_Floor,/turf/Objects/Couchs/Couch_7,/area)
+"dq" = (/turf/Ground/Floordot1,/turf/Blood/Gore,/turf/Blood/BloodH,/area)
+"dr" = (/turf/Ground/WhiteFloor,/turf/Blood/Gore,/turf/Blood/BloodF,/area)
+"ds" = (/turf/Ground/Carpet,/area)
+"dt" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable4,/area)
+"du" = (/turf/Ground/SideWalk,/area/Lights_Darkness/dark)
+"dv" = (/turf/Ground/Tiled_Floor,/turf/Blood/Gore9,/area)
+"dw" = (/turf/Ground/Tiled_Floor,/turf/Blood/BloodC,/area)
+"dx" = (/turf/Ground/Tiled_Floor,/turf/Objects/Junk/Paper2,/area)
+"dy" = (/turf/Objects/KTables/KTable4,/obj/Pickup/Items/Ammo_Sniper2,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"dz" = (/turf/Ground/Tiled_Floor,/mob/player/NPC/Mob/Cindy,/turf/Objects/Junk/Paper2,/area)
+"dA" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood3,/area)
+"dB" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood2,/turf/Blood/Blood3,/area)
+"dC" = (/turf/Ground/Tiled_Floor,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"dD" = (/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"dE" = (/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"dF" = (/turf/Ground/Kitchen_Floor,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"dG" = (/mob/player/NPC/Mob/SPF3,/turf/Ground/Kitchen_Floor,/area)
+"dH" = (/mob/player/NPC/Mob/RPD_male,/turf/Ground/Kitchen_Floor,/area)
+"dI" = (/turf/Ground/Kitchen_Floor,/mob/player/NPC/Mob/SPF3,/turf/Objects/Couchs/Couch_6,/area)
+"dJ" = (/turf/Ground/Kitchen_Floor,/turf/Objects/Computers/Computer_1,/area)
+"dK" = (/turf/Ground/Kitchen_Floor,/turf/Objects/KTables/KTable5,/area)
+"dL" = (/turf/Ground/Carpet,/turf/Blood/Blood3,/area)
+"dM" = (/turf/Ground/Carpet,/turf/Blood/Gore12,/area)
+"dN" = (/turf/Ground/Carpet,/turf/Locations/Blue,/area)
+"dO" = (/turf/Ground/Carpet,/turf/Blood/Gore,/turf/Blood/BloodH,/area)
+"dP" = (/turf/Ground/Carpet,/turf/Blood/Gore,/turf/Blood/BloodF,/area)
+"dQ" = (/obj/obj_spawners/weapon,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/KTables/KTable4,/area)
+"dR" = (/turf/Ground/Road,/area/Lights_Darkness/dark)
+"dS" = (/turf/Ground/Road,/turf/Ground/Withe_Line2,/area/Lights_Darkness/dark)
+"dT" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/House_Props/Picture,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area/Lights_Darkness/dark)
+"dU" = (/turf/Ground/Tiled_Floor,/turf/Blood/BloodA,/turf/Objects/Junk/Paper,/area)
+"dV" = (/turf/Objects/KTables/KTable6,/obj/Pickup/Items/Ammo_Sniper2,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"dW" = (/obj/Pickup/Items/C4,/turf/Objects/KTables/KTable3,/area)
+"dX" = (/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/turf/Objects/KTables/KTable3,/area)
+"dY" = (/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/obj/Pickup/Items/Grenade,/turf/Objects/KTables/KTable2,/area)
+"dZ" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood2,/area)
+"ea" = (/turf/Ground/Tiled_Floor,/mob/player/NPC/Mob/Fire_Fighter,/turf/Objects/Junk/Paper2,/area)
+"eb" = (/obj/Windows/Window,/turf/Ground/Tiled_Floor,/area/Lights_Darkness/dark)
+"ec" = (/turf/Objects/KTables/KTable,/area)
+"ed" = (/turf/Objects/KTables/KTable3,/turf/Objects/Computers/Computer_4,/area)
+"ee" = (/turf/Objects/KTables/KTable7,/area)
+"ef" = (/turf/Ground/Carpet,/turf/Objects/House_Props/Coffie_Table/Coffie_Table,/area)
+"eg" = (/turf/Ground/Carpet,/turf/Locations/Mayham_Start,/area)
+"eh" = (/turf/Ground/Carpet,/turf/Locations/Red,/area)
+"ei" = (/turf/Ground/Carpet,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"ej" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"ek" = (/obj/Pickup/Items/Ammo_Heavy_Machinegun,/obj/Pickup/Items/Ammo_Heavy_Machinegun,/obj/Pickup/Items/Ammo_Heavy_Machinegun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"el" = (/obj/Pickup/Items/Ammo_Heavy_Machinegun,/obj/Pickup/Items/Ammo_Heavy_Machinegun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"em" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/obj/Pickup/Items/Ammo_Shotgun,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"en" = (/obj/Pickup/Items/Ammo_Sniper,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"eo" = (/obj/Pickup/Items/Ammo_Heavy_Handgun,/obj/Pickup/Items/Ammo_Heavy_Handgun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"ep" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Pickup/Items/Ammo_Light_Machinegun,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"eq" = (/obj/Pickup/Items/Ammo_Light_Machinegun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"er" = (/mob/player/NPC/Mob/Harry_Mason,/turf/Ground/Tiled_Floor,/area)
+"es" = (/mob/player/NPC/Mob/Heather_Mason,/turf/Ground/Tiled_Floor,/area)
+"et" = (/turf/Ground/Tiled_Floor,/turf/Blood/Gore,/area)
+"eu" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"ev" = (/turf/Ground/Kitchen_Floor,/turf/Locations/Blue,/area)
+"ew" = (/turf/Objects/House_Props/Coffie_Table/Coffie_Table_2,/turf/Objects/House_Props/Tvs/Tv,/area)
+"ex" = (/mob/player/NPC/Mob/RPD_male,/turf/Ground/Carpet,/area)
+"ey" = (/turf/Ground/Carpet,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"ez" = (/turf/Ground/Carpet,/turf/Blood/Gore,/area)
+"eA" = (/turf/Ground/Floordot1,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"eB" = (/obj/obj_spawners/weapon,/obj/obj_spawners/item,/turf/Objects/KTables/KTable4,/area)
+"eC" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Tiled_Floor,/area)
+"eD" = (/turf/Ground/Tiled_Floor,/turf/Blood/Gore6,/area)
+"eE" = (/turf/Ground/Tiled_Floor,/turf/Blood/BloodC,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"eF" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood3,/turf/Blood/Blood2,/area)
+"eG" = (/turf/Ground/Tiled_Floor,/turf/Objects/Street_Poles/Street_Pole_10,/turf/Locations/Mayham_Start,/area)
+"eH" = (/turf/Ground/Tiled_Floor,/turf/Blood/Blood3,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"eI" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"eJ" = (/turf/Ground/Kitchen_Floor,/turf/Locations/Mayham_Start,/area)
+"eK" = (/turf/Ground/Carpet,/turf/Objects/House_Props/Coffie_Table/Coffie_Table_3,/area)
+"eL" = (/turf/Ground/Carpet,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"eM" = (/turf/Ground/Road,/turf/Locations/Mayham_Start,/area/Lights_Darkness/dark)
+"eN" = (/mob/player/NPC/Mob/Forest,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"eO" = (/mob/player/NPC/Mob/Kenneth,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"eP" = (/mob/player/NPC/Mob/Richard,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"eQ" = (/mob/player/NPC/Mob/Rebecca,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"eR" = (/mob/player/NPC/Mob/Enrico,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"eS" = (/turf/Ground/Tiled_Floor,/turf/Blood/BloodC,/turf/Objects/Junk/Paper2,/area)
+"eT" = (/turf/Ground/Tiled_Floor,/mob/player/NPC/Mob/Fire_Fighter,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"eU" = (/obj/Pickup/Items/Ammo_Heavy_Handgun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"eV" = (/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Pickup/Items/Ammo_Light_Machinegun,/obj/Pickup/Items/Ammo_Light_Machinegun,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"eW" = (/turf/Ground/Tiled_Floor,/turf/Blood/Gore,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"eX" = (/turf/Ground/Tiled_Floor,/turf/Blood/BloodA,/area)
+"eY" = (/turf/Ground/Tiled_Floor,/mob/player/NPC/Mob/Fire_Fighter,/turf/Objects/Junk/Paper,/area)
+"eZ" = (/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"fa" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/obj/Pickup/Items/TripWire,/obj/Pickup/Items/TripWire,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"fb" = (/obj/Windows/Window,/turf/Ground/Carpet,/area/Lights_Darkness/dark)
+"fc" = (/obj/Door/Door2,/turf/Ground/Carpet,/area/Lights_Darkness/dark)
+"fd" = (/obj/Door/Door2,/turf/Ground/Carpet,/area)
+"fe" = (/turf/Ground/WhiteFloor,/mob/player/NPC/Mob/RPD_female,/turf/Objects/Toilet,/area)
+"ff" = (/turf/Walls/Wall_Over_Layer/Wall_2{opacity = 0},/area/Lights_Darkness/dark)
+"fg" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Kitchen_Floor,/area)
+"fh" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Kitchen_Floor,/area)
+"fi" = (/turf/Ground/SideWalk,/turf/Objects/Junk/Garbage_Can,/area/Lights_Darkness/dark)
+"fj" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; icon_state = "door3_Closed"; dir = 8},/turf/Ground/Carpet,/area)
+"fk" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/Tags/Tag,/area/Lights_Darkness/dark)
+"fl" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/turf/Objects/Tags/Tag2,/area/Lights_Darkness/dark)
+"fm" = (/turf/Ground/Tiled_Floor,/obj/Windows/Window,/turf/Blood/Blood2,/area/Lights_Darkness/dark)
+"fn" = (/obj/Door/Door2,/turf/Ground/SideWalk,/area/Lights_Darkness/dark)
+"fo" = (/obj/Windows/Window,/turf/Ground/Kitchen_Floor,/area/Lights_Darkness/dark)
+"fp" = (/obj/Door/Door1/Vertical,/turf/Ground/Kitchen_Floor,/area/Lights_Darkness/dark)
+"fq" = (/turf/Ground/Road,/turf/Ground/Withe_Line4,/area/Lights_Darkness/dark)
+"fr" = (/obj/Vehicle/tl,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"fs" = (/turf/Ground/Road,/turf/Ground/Withe_Line5,/area/Lights_Darkness/dark)
+"ft" = (/mob/player/NPC/Mob/Yoko,/turf/Ground/Floordot1,/area)
+"fu" = (/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"fv" = (/turf/Ground/Road_2,/area/Lights_Darkness/dark)
+"fw" = (/turf/Ground/Road_2,/turf/Ground/Withe_Line5{tag = "icon-line4"; icon_state = "line4"},/area/Lights_Darkness/dark)
+"fx" = (/obj/Pushable_Obj/Destroyable/Barricade6,/turf/Ground/Road_2,/area/Lights_Darkness/dark)
+"fy" = (/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"fz" = (/mob/player/NPC/Mob/Marines,/turf/Ground/Road_2,/area/Lights_Darkness/dark)
+"fA" = (/turf/Ground/Road_2,/turf/Ground/Withe_Line,/area/Lights_Darkness/dark)
+"fB" = (/turf/Ground/Road,/turf/Locations/Red,/area/Lights_Darkness/dark)
+"fC" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"fD" = (/mob/player/NPC/Mob/RPD_male,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"fE" = (/turf/Ground/Road,/turf/Locations/Blue,/area/Lights_Darkness/dark)
+"fF" = (/turf/Ground/Grass,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Lights_Darkness/dark)
+"fG" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Lights_Darkness/dark)
+"fH" = (/turf/Ground/WoodenFloor,/obj/Zombie_Spawn{layer = 1},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Lights_Darkness/dark)
+"fI" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Lights_Darkness/dark)
+"fJ" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/obj/Zombie_Spawn{layer = 1},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Lights_Darkness/dark)
+"fK" = (/turf/Ground/Grass,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Lights_Darkness/dark)
+"fL" = (/mob/player/NPC/Mob/Marvin,/turf/Ground/Road,/area/Lights_Darkness/dark)
+"fM" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Lights_Darkness/dark)
+"fN" = (/turf/Ground/WoodenFloor,/area/Lights_Darkness/dark)
+"fO" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Lights_Darkness/dark)
+"fP" = (/turf/Walls/W_Density_Opacity/Wall_3,/area)
+"fQ" = (/turf/Ground/WoodenFloor,/area)
+"fR" = (/turf/Ground/Road_2,/turf/Ground/Withe_Line5,/area/Lights_Darkness/dark)
+"fS" = (/turf/Objects/House_Props/Fan,/area)
+"fT" = (/obj/Windows/Window,/turf/Ground/WoodenFloor,/area)
+"fU" = (/turf/Ground/Road_2,/turf/Ground/Withe_Line{tag = "icon-white_line2"; icon_state = "white_line2"},/area/Lights_Darkness/dark)
+"fV" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"fW" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Tvs/Big_Tv/Tv_3,/area)
+"fX" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Tvs/Big_Tv/Tv_4,/area)
+"fY" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_0,/area)
+"fZ" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_2,/area)
+"ga" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area)
+"gb" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"gc" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Tvs/Big_Tv/Tv,/area)
+"gd" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Tvs/Big_Tv/Tv_2,/area)
+"ge" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_1,/area)
+"gf" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_3,/area)
+"gg" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area)
+"gh" = (/turf/Walls/W_Density_No_Opacity/Wall_10,/area/Lights_Darkness/dark)
+"gi" = (/obj/Zombie_Spawn,/turf/Walls/W_Density_No_Opacity/Wall_10,/area/Lights_Darkness/dark)
+"gj" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"gk" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Road_2,/area/Lights_Darkness/dark)
+"gl" = (/obj/Zombie_Spawn,/turf/Ground/Road_2,/area/Lights_Darkness/dark)
+"gm" = (/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"gn" = (/obj/Zombie_Spawn{layer = 1},/turf/Ground/Carpet,/area)
+"go" = (/mob/player/NPC/Mob/Army,/turf/Ground/Road_2,/area/Lights_Darkness/dark)
+"gp" = (/obj/obj_spawners/item,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"gq" = (/turf/Ground/New_Turf72,/turf/Locations/Blue,/area)
+"gr" = (/turf/Ground/New_Turf72,/mob/player/NPC/Mob/Fire_Fighter,/turf/Objects/Couchs/Couch,/area)
+"gs" = (/turf/Ground/Road_2,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Withe_Line,/area/Lights_Darkness/dark)
+"gt" = (/turf/Ground/Road_2,/obj/Zombie_Spawn,/turf/Ground/Withe_Line,/area/Lights_Darkness/dark)
+"gu" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"gv" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch,/area)
+"gw" = (/turf/Ground/Stairs,/area)
+"gx" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Block_Zone)
+"gy" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Block_Zone)
+"gz" = (/obj/Zombie_Spawn{layer = 1},/turf/Ground/Stairs,/area)
+"gA" = (/turf/Ground/New_Turf72,/turf/Locations/Mayham_Start,/area)
+"gB" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Block_Zone)
+"gC" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Block_Zone)
+"gD" = (/turf/Ground/Road_2,/turf/Ground/Withe_Line5,/turf/Ground/Withe_Line{tag = "icon-white_line2"; icon_state = "white_line2"},/area/Lights_Darkness/dark)
+"gE" = (/obj/Zombie_Spawn,/turf/Ground/SideWalk,/area/Lights_Darkness/dark)
+"gF" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"gG" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/SideWalk,/area/Lights_Darkness/dark)
+"gH" = (/turf/Ground/New_Turf72,/turf/Locations/Red,/area)
+"gI" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/New_Turf72,/area)
+"gJ" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/area)
+"gK" = (/turf/Ground/Dirt,/obj/Door/Door2,/turf/Ground/DRoad,/area/Lights_Darkness/dark)
+"gL" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; icon_state = "door3_Closed"; dir = 8; animate_movement = 0},/turf/Ground/New_Turf72,/area)
+"gM" = (/turf/Ground/New_Turf74,/area)
+"gN" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area)
+"gO" = (/mob/player/NPC/Mob/Jill,/turf/Ground/Carpet,/area)
+"gP" = (/mob/player/NPC/Mob/Brad,/turf/Ground/Carpet,/area)
+"gQ" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"gR" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"gS" = (/mob/player/NPC/Mob/Barry,/turf/Ground/Carpet,/area)
+"gT" = (/mob/player/NPC/Mob/Chris,/turf/Ground/Carpet,/area)
+"gU" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"gV" = (/turf/Ground/CheckeredFloor,/area)
+"gW" = (/mob/player/NPC/Mob/Mercinary,/turf/Ground/CheckeredFloor,/area)
+"gX" = (/turf/Ground/New_Turf72,/turf/Objects/Sci_Fiction_Chairs/Chair_1,/area)
+"gY" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/Lab/Container/CN4,/area)
+"gZ" = (/turf/Objects/Lab/Container/CN2,/area)
+"ha" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/Lab/Container/CN6,/area)
+"hb" = (/mob/player/NPC/Mob/Wesker,/turf/Ground/Carpet,/area)
+"hc" = (/obj/Pushable_Obj/Destroyable/Barricade2,/mob/player/NPC/Mob/Mercinary,/turf/Ground/CheckeredFloor,/area)
+"hd" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/CheckeredFloor,/area)
+"he" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Coffie_Table/Coffie_Table,/area)
+"hf" = (/turf/Objects/House_Props/Shelfs/Shelf,/obj/obj_spawners/weapon,/turf/Objects/Lab/Container/CN3,/area)
+"hg" = (/turf/Ground/New_Turf72,/turf/Objects/Lab/Container/CN,/area)
+"hh" = (/turf/Ground/New_Turf72,/turf/Objects/Lab/Container/CN5,/area)
+"hi" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; icon_state = "door3_Closed"; dir = 1},/turf/Ground/Carpet,/area)
+"hj" = (/turf/Ground/New_Turf74,/turf/Locations/Red,/area)
+"hk" = (/turf/Ground/New_Turf72,/turf/Objects/Sci_Fiction_Chairs/Chair_2,/area)
+"hl" = (/turf/Objects/House_Props/Coffie_Table/Coffie_Table_2,/area)
+"hm" = (/turf/Ground/New_Turf72,/turf/Objects/Sci_Fiction_Chairs/Chair_3,/area)
+"hn" = (/turf/Ground/New_Turf72,/turf/Objects/Junk/Garbage_Can,/area)
+"ho" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Carpet,/area)
+"hp" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker_5,/turf/Objects/School/Lockers/Locker_10,/area)
+"hq" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"hr" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/Pipes_1,/area)
+"hs" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Clock,/area)
+"ht" = (/turf/Objects/School/Lockers/Locker_3,/area)
+"hu" = (/turf/Objects/School/Lockers/Locker_4,/area)
+"hv" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker_5,/area)
+"hw" = (/obj/Door/Door2,/turf/Ground/CheckeredFloor,/area)
+"hx" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/School/Lockers/Locker,/obj/Other/DenseLoc,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"hy" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"hz" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Coffie_Table/Coffie_Table_3,/area)
+"hA" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{switch_number = 2},/turf/Ground/Road,/area/Lights_Darkness/darkest)
+"hB" = (/obj/Secured_Stuff/Switch{switch_number = 2},/turf/Walls/W_Density_No_Opacity/Wall_4,/area/Lights_Darkness/darkest)
+"hC" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{switch_number = 1},/turf/Ground/Road,/area/Lights_Darkness/darkest)
+"hD" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_No_Opacity/Wall_4,/area/Lights_Darkness/darkest)
+"hE" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_10,/area)
+"hF" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/turf/Locations/Mayham_Start,/area)
+"hG" = (/turf/Ground/New_Turf74,/turf/Blood/Blood2,/obj/Pickup/Items/Ammo_Sniper,/turf/Blood/Blood3,/area)
+"hH" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/area)
+"hI" = (/turf/Ground/New_Turf74,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"hJ" = (/turf/Ground/New_Turf74,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Blood/Gore10,/area)
+"hK" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf74,/area)
+"hL" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"hM" = (/obj/Windows/Window,/turf/Ground/New_Turf74,/area/Lights_Darkness/dark)
+"hN" = (/mob/player/NPC/Mob/Mercinary,/turf/Ground/Road,/area/Lights_Darkness/darkest)
+"hO" = (/turf/Ground/Road,/turf/Ground/Withe_Line,/area/Lights_Darkness/darkest)
+"hP" = (/turf/Ground/New_Turf74,/turf/Blood/Blood2,/turf/Blood/Blood3,/area)
+"hQ" = (/turf/Ground/New_Turf74,/obj/Pickup/Items/Ammo_Sniper,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"hR" = (/turf/Ground/New_Turf74,/turf/Locations/Mayham_Start,/area)
+"hS" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/BloodF,/turf/Blood/BloodD,/area)
+"hT" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"hU" = (/turf/Ground/Stairs,/turf/Ground/to_second_Floor_from_first,/area)
+"hV" = (/turf/Ground/Stairs,/obj/Zombie_Spawn{layer = 1},/turf/Ground/to_second_Floor_from_first,/area)
+"hW" = (/turf/Ground/Road,/turf/Locations/Red,/area/Lights_Darkness/darkest)
+"hX" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_8,/turf/Objects/School/Lockers/Locker_10,/area)
+"hY" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/Blood2,/turf/Blood/Blood3,/area)
+"hZ" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_6,/area)
+"ia" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_7,/area)
+"ib" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_8,/turf/Objects/Street_Poles/Street_Pole_10,/area)
+"ic" = (/mob/player/NPC/Mob/David,/turf/Ground/WhiteFloor,/area)
+"id" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_14,/area)
+"ie" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/turf/Blood/BloodD,/area)
+"if" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; icon_state = "door3_Closed"; dir = 8; animate_movement = 0},/turf/Ground/WhiteFloor,/area)
+"ig" = (/turf/Ground/WhiteFloor,/turf/Objects/School/Lockers/Locker_6,/area)
+"ih" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (EAST)"; icon_state = "Secured_Door2Closed"; dir = 4; layer = 2},/turf/Objects/House_Props/Fan{density = 0; layer = 5},/area)
+"ii" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Block_Zone)
+"ij" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Block_Zone)
+"ik" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Picture,/area)
+"il" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/turf/Objects/House_Props/Plants/Plant/Plant_2,/area)
+"im" = (/turf/Walls/Wall_Over_Layer/Wall,/area)
+"in" = (/turf/Ground/Water,/turf/Objects/School/Lockers/Locker_12,/area)
+"io" = (/turf/Ground/Water,/area)
+"ip" = (/turf/Ground/Water,/turf/Objects/School/Lockers/Locker_16,/area)
+"iq" = (/turf/Ground/New_Turf74,/turf/Blood/Gore2,/area)
+"ir" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper2,/area)
+"is" = (/turf/Ground/New_Turf74,/turf/Objects/Table/Table_3,/area)
+"it" = (/turf/Ground/New_Turf74,/turf/Objects/Table/Table_4,/area)
+"iu" = (/turf/Ground/New_Turf74,/turf/Objects/House_Props/Plants/Plant/Plant,/area)
+"iv" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/Lockers/Locker_16,/area)
+"iw" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/Lockers/Locker_5,/turf/Objects/School/Lockers/Locker_14,/area)
+"ix" = (/obj/Door/Door2,/turf/Ground/New_Turf72,/area)
+"iy" = (/obj/Zombie_Spawn{layer = 1},/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Carpet,/area)
+"iz" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"iA" = (/turf/Ground/New_Turf38,/turf/Objects/Junk/Paper2,/area)
+"iB" = (/turf/Ground/New_Turf38,/turf/Objects/Junk/Paper,/area)
+"iC" = (/turf/Ground/New_Turf38,/mob/player/NPC/Mob/SPF1,/turf/Objects/Junk/Paper2,/area)
+"iD" = (/turf/Ground/New_Turf35,/area)
+"iE" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_9,/area)
+"iF" = (/turf/Ground/New_Turf74,/turf/Objects/School/Lockers/Locker_13,/area)
+"iG" = (/mob/player/NPC/Mob/Jim,/turf/Ground/New_Turf72,/area)
+"iH" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (EAST)"; dir = 4; switch_number = 1},/turf/Ground/New_Turf74,/area/Lights_Darkness/dark)
+"iI" = (/turf/Ground/New_Turf41,/mob/player/NPC/Mob/SPF1,/turf/Blood/BloodC,/area)
+"iJ" = (/mob/player/NPC/Mob/SPF2,/turf/Ground/New_Turf41,/area)
+"iK" = (/turf/Ground/New_Turf34,/turf/Objects/Junk/Paper,/area)
+"iL" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/turf/Blood/BloodD,/turf/Objects/Junk/Garbage_Can,/area)
+"iM" = (/obj/Pickup/Items/Grenade,/turf/Ground/New_Turf74,/area)
+"iN" = (/turf/Ground/New_Turf72,/turf/Objects/Junk/Paper,/area)
+"iO" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk,/turf/Objects/Junk/Paper2,/area)
+"iP" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk2,/turf/Objects/Computers/Computer_5,/area)
+"iQ" = (/obj/Vehicle/tl,/turf/Ground/Road,/area/Lights_Darkness/darkest)
+"iR" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (WEST)"; dir = 8; switch_number = 1},/turf/Ground/New_Turf74,/area/Lights_Darkness/dark)
+"iS" = (/turf/Ground/New_Turf41,/turf/Objects/Junk/Paper,/area)
+"iT" = (/turf/Ground/New_Turf34,/turf/Blood/BloodC,/area)
+"iU" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/turf/Blood/BloodD,/turf/Blood/BloodA,/turf/Objects/Junk/Garbage_Can,/area)
+"iV" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk3,/turf/Objects/Computers/Computer_2,/area)
+"iW" = (/turf/Ground/Road,/turf/Ground/Withe_Line{tag = "icon-white_line2"; icon_state = "white_line2"},/area/Lights_Darkness/darkest)
+"iX" = (/turf/Ground/New_Turf36,/turf/Locations/Mayham_Start,/area)
+"iY" = (/mob/player/NPC/Mob/SPF1,/turf/Ground/New_Turf36,/area)
+"iZ" = (/mob/player/NPC/Mob/Leon,/turf/Ground/New_Turf41,/area)
+"ja" = (/mob/player/NPC/Mob/Kevin,/turf/Ground/New_Turf41,/area)
+"jb" = (/mob/player/NPC/Mob/SPF1,/turf/Ground/New_Turf34,/area)
+"jc" = (/turf/Ground/New_Turf74,/turf/Blood/BloodH,/area)
+"jd" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk4,/turf/Objects/Computers/Computer_3,/area)
+"je" = (/turf/Ground/New_Turf34,/area)
+"jf" = (/turf/Ground/New_Turf74,/turf/Objects/Desks/Desk3,/area)
+"jg" = (/turf/Ground/New_Turf74,/turf/Blood/BloodC,/area)
+"jh" = (/mob/player/NPC/Mob/SPF1,/turf/Ground/New_Turf74,/area)
+"ji" = (/turf/Ground/New_Turf40,/turf/Objects/Junk/Paper2,/area)
+"jj" = (/turf/Ground/New_Turf41,/turf/Blood/BloodC,/area)
+"jk" = (/turf/Ground/New_Turf74,/turf/Objects/Desks/Desk4,/area)
+"jl" = (/turf/Objects/House_Props/Shelfs/Shelf,/area/Block_Zone)
+"jm" = (/obj/obj_spawners/item,/turf/Objects/House_Props/Shelfs/Shelf,/area/Block_Zone)
+"jn" = (/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area/Block_Zone)
+"jo" = (/turf/Ground/New_Turf37{tag = "icon-new33"; icon_state = "new33"},/area)
+"jp" = (/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"jq" = (/turf/Ground/New_Turf74,/turf/Blood/Blood4,/turf/Blood/Blood2,/area)
+"jr" = (/turf/Ground/New_Turf74,/turf/Blood/Blood3,/turf/Blood/Blood4,/turf/Blood/Blood2,/area)
+"js" = (/turf/Ground/New_Turf74,/turf/Objects/Junk/Paper,/turf/Blood/Blood3,/turf/Blood/Blood4,/turf/Blood/Blood2,/area)
+"jt" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; dir = 4},/turf/Ground/New_Turf74,/area)
+"ju" = (/turf/Ground/New_Turf74,/turf/Blood/BloodB,/area)
+"jv" = (/turf/Objects/House_Props/Coffie_Table/Coffie_Table_2,/turf/Objects/House_Props/Tvs/Tv_2,/area)
+"jw" = (/obj/Windows/Window,/turf/Ground/New_Turf72,/area)
+"jx" = (/turf/Walls/Wall_Over_Layer/Wall{opacity = 0},/area/Lights_Darkness/dark)
+"jy" = (/obj/Windows/Window3,/turf/Ground/New_Turf74,/area/Lights_Darkness/dark)
+"jz" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Lights_Darkness/dark)
+"jA" = (/obj/Zombie_Spawn,/obj/Zombie_Spawn,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"jB" = (/turf,/area)
+"jC" = (/turf,/area/Blackness)
+"jD" = (/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-grass"; icon_state = "grass"},/area/Blackness)
+"jE" = (/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-grass"; icon_state = "grass"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Blackness)
+"jF" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area)
+"jG" = (/turf/Ground/WoodenFloor,/obj/Zombie_Spawn{layer = 1},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area)
+"jH" = (/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-grass"; icon_state = "grass"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Blackness)
+"jI" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/WoodenFloor,/area)
+"jJ" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Juke_Box_2,/area)
+"jK" = (/obj/Windows/Window,/obj/Windows/Window3,/turf/Ground/Void,/area)
+"jL" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano_3,/area)
+"jM" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano,/area)
+"jN" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano_4,/area)
+"jO" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano_2,/area)
+"jP" = (/turf/Ground/Stairs,/turf/Ground/to_Third_Floor,/area)
+"jQ" = (/turf/Ground/Stairs,/obj/Zombie_Spawn{layer = 1},/turf/Ground/to_Third_Floor,/area)
+"jR" = (/obj/Pickup/Guns/Sig,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"jS" = (/turf/Objects/House_Props/Cupboard/Cupboard_7,/area)
+"jT" = (/turf/Objects/House_Props/Cupboard/Cupboard_6,/area)
+"jU" = (/obj/Pickup/Guns/UMP45,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"jV" = (/obj/Pickup/Guns/Sawnoff,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"jW" = (/obj/Pickup/Guns/Stakeout,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"jX" = (/obj/Pickup/Guns/Uzi,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"jY" = (/turf/Ground/Stairs,/turf/Ground/to_first_floor,/area)
+"jZ" = (/turf/Ground/Stairs,/obj/Zombie_Spawn{layer = 1},/turf/Ground/to_first_floor,/area)
+"ka" = (/turf/Objects/House_Props/Shelfs/Box,/area)
+"kb" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/Lockers/Locker_16,/turf/Objects/House_Props/Clock,/area)
+"kc" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/ChalkBoard,/area)
+"kd" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Shelfs/Box2,/area)
+"ke" = (/turf/Ground/New_Turf72,/turf/Objects/School/DeskChair/NORTH,/area)
+"kf" = (/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-grass"; icon_state = "grass"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_3"; icon_state = "con_3"},/area/Blackness)
+"kg" = (/turf/Ground/WoodenFloor,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Lights_Darkness/darkest)
+"kh" = (/turf/Ground/WoodenFloor,/obj/Zombie_Spawn{layer = 1},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Lights_Darkness/darkest)
+"ki" = (/turf/Ground/WoodenFloor,/area/Lights_Darkness/darkest)
+"kj" = (/turf/Walls/W_Density_Opacity/Wall_3,/area/Lights_Darkness/darkest)
+"kk" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/area/Lights_Darkness/darkest)
+"kl" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Clock,/area/Lights_Darkness/darkest)
+"km" = (/obj/Windows/Window,/turf/Ground/WoodenFloor,/area/Lights_Darkness/darkest)
+"kn" = (/turf/Objects/House_Props/Cupboard/Cupboard_7,/area/Lights_Darkness/darkest)
+"ko" = (/turf/Objects/House_Props/Cupboard/Cupboard_6,/area/Lights_Darkness/darkest)
+"kp" = (/turf/Ground/New_Turf72,/area/Lights_Darkness/darkest)
+"kq" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk,/area/Lights_Darkness/darkest)
+"kr" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk2,/area/Lights_Darkness/darkest)
+"ks" = (/turf/Ground/New_Turf72,/turf/Objects/Computers/Computer_5,/area/Lights_Darkness/darkest)
+"kt" = (/obj/Windows/Window,/obj/Windows/Window3,/turf/Ground/Void,/area/Lights_Darkness/darkest)
+"ku" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{tag = "icon-Secured_Door2Closed (EAST)"; icon_state = "Secured_Door2Closed"; dir = 4; layer = 2},/turf/Objects/House_Props/Fan{density = 0; layer = 5},/area/Lights_Darkness/darkest)
+"kv" = (/turf/Ground/Carpet,/area/Lights_Darkness/darkest)
+"kw" = (/obj/Zombie_Spawn{layer = 1},/turf/Ground/Carpet,/area/Lights_Darkness/darkest)
+"kx" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/Carpet,/area/Lights_Darkness/darkest)
+"ky" = (/turf/Ground/New_Turf72,/turf/Objects/Benchs/Bench_3,/area/Lights_Darkness/darkest)
+"kz" = (/turf/Ground/New_Turf72,/turf/Locations/Blue,/area/Lights_Darkness/darkest)
+"kA" = (/mob/player/NPC/Mob/Fire_Fighter,/turf/Ground/New_Turf72,/area/Lights_Darkness/darkest)
+"kB" = (/turf/Ground/New_Turf72,/turf/Objects/Benchs/Bench_4,/area/Lights_Darkness/darkest)
+"kC" = (/turf/Ground/Stairs,/area/Lights_Darkness/darkest)
+"kD" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Lights_Darkness/darkest)
+"kE" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/area/Lights_Darkness/darkest)
+"kF" = (/obj/Zombie_Spawn{layer = 1},/turf/Ground/Stairs,/area/Lights_Darkness/darkest)
+"kG" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_10,/area/Lights_Darkness/darkest)
+"kH" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_11,/area/Lights_Darkness/darkest)
+"kI" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_7,/area/Lights_Darkness/darkest)
+"kJ" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Lights_Darkness/darkest)
+"kK" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Lights_Darkness/darkest)
+"kL" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_8,/area/Lights_Darkness/darkest)
+"kM" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_9,/area/Lights_Darkness/darkest)
+"kN" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_6,/area/Lights_Darkness/darkest)
+"kO" = (/turf/Ground/Stairs,/turf/Ground/to_second_Floor_from_third,/area/Lights_Darkness/darkest)
+"kP" = (/turf/Ground/New_Turf72,/area/Lights_Darkness/darker)
+"kQ" = (/turf/Ground/Stairs,/obj/Zombie_Spawn{layer = 1},/turf/Ground/to_second_Floor_from_third,/area/Lights_Darkness/darkest)
+"kR" = (/turf/Ground/New_Turf72,/turf/Locations/Red,/area/Lights_Darkness/darkest)
+"kS" = (/turf/Ground/New_Turf72,/area/Lights_Darkness/dark)
+"kT" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/area/Lights_Darkness/darkest)
+"kU" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; icon_state = "door3_Closed"; dir = 8; animate_movement = 0},/turf/Ground/New_Turf72,/area/Lights_Darkness/darkest)
+"kV" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Tvs/Tv_2,/area)
+"kW" = (/turf/Ground/Carpet,/turf/Locations/Red,/area/Lights_Darkness/darkest)
+"kX" = (/turf/Ground/Carpet,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darkest)
+"kY" = (/obj/Pickup/Guns/M92F_Custom_Handgun,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/darkest)
+"kZ" = (/obj/Pickup/Guns/Glock_18,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/darkest)
+"la" = (/obj/Door/Door2,/turf/Ground/Carpet,/area/Lights_Darkness/darkest)
+"lb" = (/obj/Door/Door2{tag = "icon-door3_Closed (NORTH)"; icon_state = "door3_Closed"; dir = 1},/turf/Ground/Carpet,/area/Lights_Darkness/darkest)
+"lc" = (/obj/Pickup/Guns/Browning_Auto,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/darkest)
+"ld" = (/obj/Pickup/Guns/Magnum_357,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/darkest)
+"le" = (/turf/Ground/Carpet,/turf/Locations/Blue,/area/Lights_Darkness/darkest)
+"lf" = (/obj/Pickup/Guns/VP07,/turf/Objects/House_Props/Shelfs/Shelf,/area/Lights_Darkness/darkest)
+"lg" = (/turf/Ground/New_Turf72,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darkest)
+"lh" = (/obj/Door/Door2{tag = "icon-door3_Closed (WEST)"; icon_state = "door3_Closed"; dir = 8; animate_movement = 0},/turf/Ground/WhiteFloor,/area/Lights_Darkness/darkest)
+"li" = (/turf/Ground/WhiteFloor,/turf/Objects/School/Lockers/Locker_6,/area/Lights_Darkness/darkest)
+"lj" = (/turf/Ground/WhiteFloor,/mob/player/NPC/Mob/Fire_Fighter,/turf/Objects/School/Lockers/Locker_6,/area/Lights_Darkness/darkest)
+"lk" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_5"; icon_state = "con_5"},/area/Lights_Darkness/darkest)
+"ll" = (/turf/Ground/Void,/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-line5"; icon_state = "line5"},/turf/Walls/W_Density_No_Opacity/Wall_11{tag = "icon-con_4"; icon_state = "con_4"},/area/Lights_Darkness/darkest)
+"lm" = (/turf/Walls/Wall_Over_Layer/Wall,/area/Lights_Darkness/darkest)
+"ln" = (/turf/Ground/Water,/turf/Objects/School/Lockers/Locker_12,/area/Lights_Darkness/darkest)
+"lo" = (/turf/Ground/Water,/area/Lights_Darkness/darkest)
+"lp" = (/turf/Ground/Water,/turf/Objects/School/Lockers/Locker_16,/area/Lights_Darkness/darkest)
+"lq" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Juke_Box,/area/Lights_Darkness/darkest)
+"lr" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/Lockers/Locker_16,/area/Lights_Darkness/darkest)
+"ls" = (/turf/Objects/School/Lockers/Locker_3,/area/Lights_Darkness/darkest)
+"lt" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/Lockers/Locker_5,/turf/Objects/School/Lockers/Locker_14,/area/Lights_Darkness/darkest)
+"lu" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Cupboard/Cupboard_0,/area/Lights_Darkness/darkest)
+"lv" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Cupboard/Cupboard_2,/turf/Objects/House_Props/Tvs/Tv,/area/Lights_Darkness/darkest)
+"lw" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/House_Props/Cupboard/Cupboard_4,/area/Lights_Darkness/darkest)
+"lx" = (/obj/Door/Door2,/turf/Ground/New_Turf72,/area/Lights_Darkness/darkest)
+"ly" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/ChalkBoard,/area/Lights_Darkness/darkest)
+"lz" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Juke_Box_2,/area/Lights_Darkness/darkest)
+"lA" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_1,/area/Lights_Darkness/darkest)
+"lB" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_3,/area/Lights_Darkness/darkest)
+"lC" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Cupboard_5,/area/Lights_Darkness/darkest)
+"lD" = (/turf/Walls/W_Density_No_Opacity/Wall_35,/turf/Objects/School/Lockers/Locker_16,/turf/Objects/House_Props/Clock,/area/Lights_Darkness/darkest)
+"lE" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk3,/area/Lights_Darkness/darkest)
+"lF" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Coffie_Table/Coffie_Table,/area/Lights_Darkness/darkest)
+"lG" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano_3,/area/Lights_Darkness/darkest)
+"lH" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano,/area/Lights_Darkness/darkest)
+"lI" = (/turf/Ground/New_Turf72,/turf/Objects/Desks/Desk4,/area/Lights_Darkness/darkest)
+"lJ" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_2,/area/Lights_Darkness/darkest)
+"lK" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Coffie_Table/Coffie_Table_3,/area/Lights_Darkness/darkest)
+"lL" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano_4,/area/Lights_Darkness/darkest)
+"lM" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Piano/Piano_2,/area/Lights_Darkness/darkest)
+"lN" = (/turf/Ground/New_Turf72,/mob/player/NPC/Mob/Jordan_Harris,/turf/Objects/Couchs/Couch,/area/Lights_Darkness/darkest)
+"lO" = (/turf/Ground/New_Turf72,/turf/Objects/Couchs/Couch_3,/area/Lights_Darkness/darkest)
+"lP" = (/turf/Ground/New_Turf72,/turf/Objects/House_Props/Cupboard/Small_Cupboard,/area/Lights_Darkness/darkest)
+"lQ" = (/obj/Windows/Window,/turf/Ground/New_Turf72,/area/Lights_Darkness/darkest)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadaeaeaeafaeaeadadaeaeaeagaeaeadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacacacacahahacacacacacacacacacacacacacadadaiajaiaiaiaiadadakalaiamaiaiadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacacananaoaoaoaoacapacacacacacacacacacacadadaqaiaiaiaiaiadadaiaraiaiaiaiadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadadadasasadadadadadatauadadadadadadadadaiaiavaiaiawadadaiaxakayaiaiadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadaeaeazazaeaeaeaAaBaCaCaCaCaCaCaDaEadadaiakakaFaiaiadadaiaGaHaHaIaJadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadaKaKaLaLaLazazaMaNaOaOaOaOaOaOaPaQadadaRaSaSaSaiaiadadaiaqaiaiaiaRadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadaTaTazaUazazazazazazazazazazazazazadadadadaVadadadadadadadadaVadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadadadadadazazazazazazazazazazazazazaWaWaWaWaWaWaWaWaWaWaWaWaWaWaWaWadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadaXaYaZadazazazazazazazazazazazazazaWaWaWaWaWaWaWaWaWaWaWaWaWaWaWaWadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadbabbbcadazazazazazazazazazazazazazadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadazazbdadaLazazazazbeazazbfazazbgazadadadadadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadbhbiaLbjaLazazazazbkblazbmazazbkazadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadbnbiaLbjaLazazazazbeazazboazazbpazadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadbqazbdadaLazazazazbrazazbfazazbgazadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadbsazazadazazazazazbkazbtbpazbubkazadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadbvaUazbsadazazazazazbwazbxbmazazbyazadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadbzazazaUadazazazazazbeazazbgazazbpazadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacbAbAbAbBbAbAbAbAbBbAbAbAbAacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadbCbCbDbEazazbFazazbGazazbkazazbkazadadacacacacacacacacacacacacacacacacacacacacacbHbHbHbHbHbHbHbHbHbHbHbHbHbHacbAbIbJbJbJbIbIbJbJbJbIbIbAacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadazazbibEazazazazazbkazazbgazazbKazadadacacacacacacacacacacacacacacacacacacacacacbHbLbMbLbHbNbObNbNbNbPbPbNbHacbAbQbIbRbSbSbSbSbSbTbUbIbAacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadbzazazbVbEazazazazazbWazazbpazazbpazadadacacacacacacacacacacacacacacacacacacacacacbHbXbYbXbHbZbZcabZbZbZbZbZbHacbAcbbIcccdcdcecdcdcfcgbIbAacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacchadazbFbiciazazazazazbeazazbkazazbKazadadacacacacacacacacacacacacacacacacacacacacacbHcjbYckbHbZbZbZclbZbZbZbZbHacbAcmbIcncocococococpbIbIbAacacacacacacacacacacacacacacacacacacacacacacacacacacac
+acacacacacacacacacacacacacacacacacacacacacacacadadazazbicqazazazazazazazazazazazazazadadacacacacacacacacacacacacacacacacacacacacacbHcrcsctbHbZbZbZcabZbZbZcabHacbAcucucubAbAbAbAbAcucucubAbAbAbAbAbAbAbAbAcvbAbAbAbAbAbAbAcvbAbAbAbAcucubAbAbAbA
+acacacacacacacacacacacacacacacacacacacacacacacadadbDbDbDcwazazazazazazazazazazazazazadadacacacacacacacacacacacacacacacacacacacacacbHcrcjcrcxbZbZbZbZbZbZbZbZbHacbAcyczcycAcBcCcycycyczcybAbAcycAcBcycycDcEcFcGbAcycBcAcHcEcFcGcEcIcycJcJcAcBcybA
+acacacacacacacacacacacacacacacacacacacacacacacadadazazazazazazaUazazazazazaUazazazazadadacacacacacacacacacacacacacacacacacacacacacbHcKcrcrbHbHbHbHbHbHbHbHbHbHaccLcMcMcMcMcMcNcMcMcMcMcMbAbAcOcPcQcPcRcScEcGcGbAcTcUcVcWcEcXcGcEcYcZdadadbdcddbA
+acacacacacacacacacacacacacacacacacacacacacacacaeaeaeaedededededededfdgdedededededeaeaeaeacacacacacacacacacacacacacacacacacacacacacbHdhcrcrdidjbMdkdldmdnbMdlbHacbAdocMcMcMdpcMcMcMcMcMcMbAbAdcdcdcdcdcdccEcGcEbAdcdcdqdccEdrcEcEdsdsdsdsdcdcdtbA
+acacacacacacacacacacacacacacacacacacacacacacacdududududududududududududududududududududuacacacacacacacacacacacbHbHbHbHbHbHbHbHbHbHbHdvdwdxdycrdzcrdAdBdCdDdEbHacbAdFdGdGdHdIdHdJdKcMcMcMbAbAdsdsdsdsdsdsdsdLdMbAdsdNdsdOdsdPdscEdsdsdsdsdcdcdQbA
+acacacacacacacacacacacacacacacacacacacacacacacdudRdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdRduacacacacacacacacacacacbHbMbMdTbMdlbMbMdjdnbMdUcrcrdVdWdWdXdYdZdCcreaebacbAeccPcPcPcPcPedeecMcMcMbAbAefdsdsdsegdsehdseibAefdsdsdOegdPeicEehdsdsdsdcdcdtbA
+acacacacacacacacacacacacacacacacacacacacacacacdudRdRdRdRdRejejejejejejejejejdRdRdRdRdRduacacacacacacacacacacacbHekelemendZeoeodZepeqcrcrcrdCerescrcjdZdCetcrebacbAeucMcMcMcMcMcMcMevcMeubAbAewexexdsdsdsdsdseybAewdsdsdsezdseycEdsdsdsdseAdceBbA
+acacacacacacacacacacacacacacacacacacacacacacacdudRdRdRdRdRejdRdRdRdRdRdRdRejdRdRdRdRdRduacacacacacacacacacacacebeCeDeEcreFdAdAdZeGcrcrcrdvdCcrcrcrcreFeHdAdAbHacbAeIcMcMcMeJcMcMcMcMcMeIbAbAeKdadadadsdsdsdseLbAeKdadadsdsdseLcEdsdsegdscEcEcEbA
+acacacacacacacacacacacacacacacacacacacacacacacdudRdReMdRdRejdReNeOePeQeRdRejdRdReMdRdRduacacacacacacacacacacacbHeScreTcreUeUeUdZeTcreVeqcreWeXeYeXcreZfaeCcrbHacbAdGdHdHcMcMcMcMdHdHdGdobAbAbAfbfbbAfcbAbAbAbAbAfbfbbAfdbAbAbAbAdsdsdsdscGcGfecv
+acacacacacacacacacacacacacacacacacacacacacacacdudRdRdRdRdRejejejejejejejejejdRdRdRdRdRduacacacacacacacacacacacbHbHffffffbHbHbHffffffbHbHffbHffffffffbHbHffffbHacbAfgfgfgfgfhfhfgfgfgfgdFbAdudududududududufidududududududufidufjdsdsdsdscEcGcGbA
+acacacacacacacacacacacacacacacacacacacacacacacdudRdRdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdRdRduacacacacacacacacacacacbMbMebebebfkflbMfmebebbMbMfnbMebebebebbMbMebebbMacbAfofofobAfpfpbAfofofobAbAdudRfqfrdRfqfrdRfqfrdRfqfrdRfqfrdRdubAbAbAbAbAbAbAbAbA
+acacacacacacacacacacacacacacacacacacacacacacacdudRdRdRacacacacacacacacacacacacacdRdRdRduacacacacacacacacacacdududududufidudufidududududududufidudufidudududududududududufidudufidududududududRfqdRdRfqdRdRfqdRdRfqdRdRfqdRdRfibAcycIcBcycAcycybA
+acacacacacacacacacacacacacacacacacacacacacacacdufsfsfsdududududududududududududufsfsfsdududududududududududududSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdufbdacYcZdsftdcfubA
+acacacacacacacacacacacacacacacacacacacacacacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfwfxfxfxfxfxdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdufbdaexdsdsdcdcfybA
+acacacacacacacacacacacacacacacacacacacacacacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfwfxfzfzfzfxdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRejejejejejejdRdRdRdRdRdRdubAdadsdNdsdcdcdtbA
+acacacacacacacacacacacacacacacacacacacacacacacdufAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfwfxfzfzfzfxdudRdRdRdRdRdRdRdReMdRdRdRdRdRdRdReMdRdRdRdRdRdRdRdReMdRdRdRdRdRdRdReMdRdRdRdRdRdRdRfBdRejfCfDfCfDejdRfEdRdRdRdRdubAdsdsdsdsdcdceBbA
+acacacacacacacacacacacfFfGfHfIfHfIfJfKacacacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfwfxfzfzfzfxdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRejfDeMfLfCejdRdRdRdRdRdRdufjdsdsegdsdcdcdtbA
+acacacacacacacacacacacfFfMfNfNfNfNfOfKacacacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfwfxfxfxfxfxdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRejejejejejejdRdRdRdRdRdRdubAdsdsdsdseAdceBbA
+acacacacacacacacacfPfPfPfPfQfQfQfQfPfPfPfPfPfPfPfPdudududududududududududududududududududududududufRfRfRfRfRdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdubAdsdsdsdscEcEcEbA
+acacacacacacacacacfPcycyfScyfTfTcycycycycycycycyfPacacacacacacacduacacacacacacacacacacacacacacacdufvfvfUfvfvdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRfibAdsdsdsdscGcGcFcv
+acacacacacacacacacfPfVbIbIbIbIbIfWfXbIbIfYfZgabIfPacacacacacacacduacacacacacacacacacacacacacacacdufvfvfUfvfvdudRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRdRfqfrdRdubAdsdsdsdscEcGcGbA
+acacacacacacacacacfPgbbIbIbIbIbIgcgdbIbIgegfggbIfPacacacacacacacduacacacacacacacacacacacacacacacdufvfvfUfvfvdudSdRdSdRdRdRdRdRdSdRdSdRdSdRdSdRdRdRdRdSdRdSdRdSdRdSdRdSdRdRdRdRdRdSdRdSdRdSdRdSdRdSdRdSdRdSdRdRdRdRdRdRfqdRdRdubAbAbAbAbAbAbAbAbA
+acacacacacacacacacfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPacacacacacacacduacacacacacacacacacacacacacacacdufRfRfRfRfRdududududufsfsfsfsdududududududufsfsfsfsdudududududududududufsfsfsfsdudududududududududududududufsfsfsfsdududududughghghghghghghghgi
+acacacacacacacacacfPgjbIbIbIbIbIbIbIbIbIbIbIbIbIfPfPfPfPfPfPfPfPduacacacacacacacacacacacacacacacdufxfxfxfxfxfwfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvgkfvgl
+acacacacacacacacacfPbIgmbIbIbIbJbIbIbIbIbIbIbIbUfPdsdsgndsdsdsfPduacacacacacacacacacacacacacacacdufxgogogofxfwfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvgkfvgl
+acacacacacacacacacfPgpbIbIgqbIbIbIbIbIbIbIbIbIgrfPdsdsdsdsdsdsfPduacacacacacacacacacacacacacacacdufxgogogofxfwfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAfAgsfAgt
+acacacacacacacacacfPbIgubIbIbIbIbIbIbJbIbIbIbIgvfPgwgwgxgygwgzfPduacacacacacacacacacacacacacacacdufxgogogofxfwfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvgkfvgl
+acacacacacacacacacfPgubIbIbIbIgAbIbIbJbIbIbIbIcgfPgwgwgBgCgwgwfPduacacacacacacacacacacacacacacacdufxfxfxfxfxfwfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvgkfvgl
+acacacacacacacacacfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPgwgwgBgCgwgwfPduacacacacacacacacacacacacacacacdufRfRgDfRfRdududududududududududududududududududududududududududududududududududududududududududududududududududududududududududududududududugE
+acacacacacacacacacfPbIbIbIbIbIbJbIbIbIbIbIbIbIbIfPgwgwgBgCgwgzfPduacacacacdudududududududududududufvfvfUfvfvfvduduacacacacacacacacacacacacgFgGgFacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacfPbIgHbIbIbIbIgIbIbIbIbIbIbIbJfPgJgJgJgJgJgJfPduacacacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfUfvfvfvfvduacacacadadadadadadadadbBaegKaebBadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacfPbIbIbIbIbIbIbIbIbIbIfVfVbIbJgLdadadsegdadafddudududududufvfvfvfvfvfvfvfvfvfvfvfvfvfUfvfvfvfvduacacacadadadadadadadadgMgMgMgMgMadadadadadadadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPfPfPfPfPfPbIbIbIbIgNbIbIbIbIbIgbgbbIbJfPdagOdsdsgPdafPduacacacacdufvfAfAfAfAfAfAfAfAfAfAfAfAfvfvfvfvfvduacacacadgQgQgQgQgQfPfPgMgMgMgMgMfPfPfufufufufufufufufufuadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPgRcycycycybIbIbIbIfPfPfPfPfPfPfPfPbIbIfPdagSdsdsgTdafPduacgUacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvduacacacadgVgVgVgVgVfPfPgMgMgMgMgMfPfPfugWgVgVgWgWgVgVgWfuadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPgbbIgXbIbIbIbIbIbIcycycycycygYgZhabIbIfPdadadshbdadafPduacacacacdufvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvfvduacacacadgVgVgVgVgVfPfPgMgMgMgMgMfPfPfugWgVgWgWgVhchdhcfuadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPbIhehebIbIbIbIbIbIfufufufufuhfhghhbIbIfPfPfPfdhifPfPfPduacacacacdufRfRdududududufRfRdudududududufRfRfRduacacacadgVgVgVgVgVfPfPgMgMhjgMgMfPfPfPfPfPfPfPfPfPhdfPfPadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPhkhlhlhmbIbIbIbIbIbIbIbIbIbIbIbIbIbIhnfPhodsdsdsdsdsfPduacacbHbHbHffffbHbHbHbHbHffffbHbHbHbHbHbHfvfUfvduacacacadgVgVgVgVgVfPhpgMgMgMgMgMgQhqhrhshthuhvhqfShwhxgQadhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPbIhzhzbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbJfPdsdsdsegdNhofPduacacbHbNbOhAhAhBbNbNbNbNhChChDbNbPbPbNbHfvfUfvduacacacadgVgVgVgVgVfPhEgMhFgMhGgMhHhIgMgMhHgMgMhIhJhKhLgMhMhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPbIgXbIbIbIbIbIbIbIfyfyfyfyfyfyfybIbIbJfPdsdsgJgJgJgJfPduacacbHbZhNcabZhNbZbZbZhNbZbZhNbZbZbZhObHfvfUfvduacacacadgVgVgVgVgVfPhEgMgMgMhPgMgMhQgMhRgMgMhHhIhSgMhTgMadhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacfPfPfPfPbIgAbIbIbIfPfPfPfPfPfPfPfPfPfPfPfPgwgwgBgChUhVfPduacacbHbZbZbZbZbZbZhWbZbZbZbZbZbZbZbZbZbHfvfUfvduacacacadgVgVgVgVgVfPhXgMgMgMhYhZiaibhHhHgMgMgMhIhSgMhIgMadhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacfPbIbIbIbIbIcycycycycycyfPcGcFiccGfPgwgwgBgChUhUfPduacacbHbZbZbZcabZbZbZbZbZbZbZbZbZbZbZcabHfvfUfvduacacacadfPgVfPfPfPfPfPgMgMhHgMfPfPfPhEgMidfPgMhIiegMhIgMhMhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacfPbIbIbIbIbIbIgIbIbIbIbIifcGigigigihgwgwiiijgzgwfPdududucxbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZhObHfvfUfvduacacacadgQhwhrgQikgQilgMgMgMgMilfPfPhEgMidfPgMhThSgMhIgMadhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPfPfPfPfPfPfPimimimfPbIbIbIbIbIbIbIfPcGinioipfPdsdsdsdsdsdsfPacacacbHbZbZbZbZbZbZbZbZbZclbZbZbZbZbZbZbHfvfUfvduadadadadgMgMiqirisitiugMgMgMgMiufPfPhEhHidfPadadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPcyivhtiwcycycyixcyfPfPimimimfPfPfPfPfPfPfPfPfPiygndsdsdsgnfPacacacbHbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZbHfvfUfvduadgQgQizgMgMbRbSbSiAbSiBbSiCbSiDhsfPiEgMiFiladaeaeaeaeaeaeacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPiGbJbJbJbJbIbIbIbIfPfPcyixcyivhtiwcycycycyfPfPfPfPfPfPfPfPfPacacacbHbZbZbZbZbZbZbZbZbZbZbZbZbZbZbZhObHfvfvfvgkiHgMgMgMgMgMcccdiIcdiJcdcdcdiJiKgMfPiLiMgMiuadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPiNbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIbIbIiOiPfPacacacacacacacacacacacbHbZiQbZbZiQbZbZiQbZbZiQbZbZiQbZbZbHfvfvfvgkiRgMgMgMgMgMcccdiScdcdcdcdcdcdiTirfPiUhHgMgMadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPiVbIbIbIbIbIbIbIbIfPfPhebIbIbIbIbIbIgIbIgXfPacacacacacacacacacacacbHiWbZbZiWbZbZiWbZbZiWbZbZiWbZbZiWbHdudududuadadadadgMgMcniXiYcocoiZcejaiSjbgMfPjchRgMgMadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPjdhmbIbIbIbIbIbIbIfPfPhlbIbIbJbIbIbIbIbIbIfPacacacacacacacacacacacbHbHbHbHbHbHbHbHbHbHbHbHbHbHbHbHbHbHacacacacaeaeaeadgMgMgMhHgMgMgMcccdiScdjegMfPjfjghHgMadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPiNbIbIbIbIbIbIbIbIfPfPhzbIbIbIbIbIbIbIbJbIfPacacacacacacacacacacacbMbMbMbMbMbMbMbMbMbMbMbMbMbMbMbMbMbMacacacacacacacadfugMgMgMgMgMjhjicdiJjjjegMfPjkhHgMjfadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPbIbIbIbIbIbIbIbIbIfPfPjljmjmjnbIbIbIbIbIbIfPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadfugMgMgMfuadgMcncococojogMfPgMgMjgjkadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPbIbIbIbIbIbIbIbIbIfPfPjljpjpjmbIbIbIbIbIbIfPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadfygMgMgMfyadjqjqjrjrjrjsjrjtgMgMhRgMadhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPjnjmjmjmbIbIbIbIhefPfPjmjmjmjnbIbIbIbJbIhefPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadfyfyfyfyfyadjuhHgMhRhHgMfPfPhHgMirgMhMhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPjljpjpjmbIbIbIbIjvfPfPhebIbIbIbJbIbIbIbIewfPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadadadadadadgMgMgMgMgMgMfPfPjpjpjpjpadhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPjmjmjmjnbIbIbIbIhzfPfPhlgIbIbIbIbIbIbIbIhzfPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaeaeaeaeaeaeadgMgMgMgMgMgMfPadadadadadadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPbIbIbIbIbIbIbIbIbIfPfPhzbIbIbIbIbIbIbIbIbIfPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadhHgMhHgMgMiradaeaeaeaeaeaeacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acfPfPfPfPjwjwjwfPfPfPfPfPfPfPfPfTfTfTfTfPfPfPfPacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacadadjxadadadjxadacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacacacacacacfFfMfNfNfNfNfOfKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaeaejyaeaeaejyaeacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacacacacacacfFfMfNfNfNfNfOfKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacachygFhygFhyhyacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacacacacacacfFfGfIfIfIfIjzfKacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaa
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaajA
+"}
+
+(1,1,2) = {"
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjDjDjDjDjDjDjDjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjEjFjGjFjGjFjGjHjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjEfQfQfQfQfQfQjHjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPfPfPfPfQfQjIfQfPfPfPfPfPfPfPfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPcCcycycyfTfTcycycycycycycycyfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPjJbIbIbIbIbIbIfWfXbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIgcgdbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPfPfPjKjKfPfPfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIihdsdsgndshodsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIgqbIbIbIbIbIbIbIbIbIbIfPdshodsdsdsdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIjLjMbIbIbIbIbIbIbIfPgwgwgxgygwgzfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIjNjObIbIbIbIbIbIbIfPgwgwgBgCgwgwfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPgwgwgBgCjPjPfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPgwgwgBgCjPjQfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIgHbIbIgIbIbIbIbIbIbIbIbIbIfPdsdsgJgJgJgJfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIgLdsdshodsdsdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPfPfPfPfPfPbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPdsehdsegdsdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPcycycycycybIbIbIbIfPfPfPfPfPfPfPfPbIbIfPdsdsdsdsdsdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPjRbIjSjTbIbIbIbIbIcycycycycycycycybIbIfPdsdsdsdsdsdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPjUbIbIbIbIbIbIbIbIbIbIbIbIgIbIbIbIbIbIfPfPfPfdhifPfPfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPjVbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPdsdsdsdsdsdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPjWbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPdsdsdsegdNdsfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPjXbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIfPdsdsgJgJgJgJfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCfPfPfPfPbIgAbIbIbIfPfPfPfPfPfPfPfPfPfPfPfPgwgwgBgCjYjZfPjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCfPbIbIbIbIbIcycycycycycyfPcGcFcGcGfPgwgwgBgCjYjYfPjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCfPbIgIbIbIbIbIbIbIbIbIbIifcGigigigihgwgwiiijgzgwfPjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPfPfPfPfPfPfPimimimfPbIbIbIbIbIbIbIfPcGinioipfPdsdsdsdsdsdsfPjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPcyivhtiwcycycyixcyfPfPimimimfPfPfPfPfPfPfPfPfPgngndsdsdsgnfPjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPkabIbIbIbIbIkakakafPfPcAixcAkbhtiwkckckckcfPfPfPfPfPfPfPfPfPjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPkdbIbIbIbIbIkdkdkdfPfPbIbIbIbIbIbIkekekekefPfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIkekekekefPfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIkekekekefPfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIkabIbIfPfPhebIbIbIbIbIbIbIbIbUfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIkabIkdkabIfPfPewbIbIbIbIbIbIbIbIgvfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIkdbIbIkdbIfPfPhzbIbIbIbIbIgIbIbIcgfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPbIbIbIbIbIbIbIbIbIfPfPbIbIbIbIbIbIbIbIbIbIfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCfPfPfPfPjwjwjwfPfPfPfPfPfPfPfPfTfTfTfTfPfPfPfPjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCkffQfQfQfQfQfQjHjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjDjEfQfQfQfQfQfQjHjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjDjEjFjFjFjFjFjFjHjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjDjDjDjDjDjDjDjDjDjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+"}
+
+(1,1,3) = {"
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjDjDjDjDjDjDjDjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjEkgkhkgkhkgkhjHjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjEkikikikikikijHjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkjkjkjkikikikikjkjkjkjkjkjkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkkklkkkkkmkmkkkkkkkkkkkkkkkkkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjknkokokpkpkpkqkrkpkskskskskpkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkpkpkpkpkpkpkpkpkpkpkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkpkpkpkpkpkpkpkpkpkpkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkpkpkpkpkpkpkpkpkpkpkjkjkjktktkjkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkpkpkpkpkpkpkpkpkpkpkukvkvkwkxkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkykpkpkzkpkpkAkpkpkpkpkpkpkpkjkvkvkvkvkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkBkpkpkpkpkpkpkpkpkpkpkpkpkpkjkCkCkDkEkCkFkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkpkpkGkHkIkpkpkpkpkpkjkCkCkJkKkCkCkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkpkpkLkMkNkpkpkpkAkpkjkCkCkJkKkOkOkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkPkPkPkPkPkPkPkpkpkpkjkCkCkJkKkOkQkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkRkpkpkPkSkSkSkSkSkPkpkpkpkjkvkvkTkTkTkTkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCkjkpkpkpkpkPkSbIbIbIkSkPkpkpkpkUkvkvkvkvkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjkjkjkjkjkjkpkpkpkpkPkSbIkVbIkSkPkpkpkpkjkvkWkvkXkvkxkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjkkkkkkkkkkkpkpkpkpkjkjkjkjkjkjkjkjkpkpkjkvkvkvkvkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjkYkpkpkpkpkpkpkpkpkkkkkkkkkkkkkkkkkpkAkjkvkvkvkvkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjkZkpkpkpkpkpkAkpkpkpkpkpkpkpkpkpkpkpkpkjkjkjlalbkjkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjlckpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkjkvkvkvkvkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjldkpkpkpkpkpkpkpkpkpkpkpkpkpkAkpkpkpkpkjkvkvkvkXlekxkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjlfkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkpkjkTkTkTkTkTkTkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCkjkjkjkjkplgkpkpkpkjkjkjkjkjkjkjkjkjkjkjkjkCkCkJkKkCkFkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCkjkpkpkpkpkpkkkkkkkkkkkkkjaiajaiaikjkCkCkJkKkCkCkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCkjkpkpkpkpkpkpkpkpkpkpkplhaililjlikukCkClkllkFkCkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkjkjkjkjkjkjlmlmlmkjkpkpkpkpkpkpkpkjailnlolpkjkvkvkvkvkvkvkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjlqlrlsltlulvlwlxlykjkjlmlmlmkjkjkjkjkjkjkjkjkjkwkwkvkvkvkwkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjlzkpkpkplAlBlCkpkpkjkjkklxkklDlsltkkkkkkkkkjkjkjkjkjkjkjkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkpkpkpkjkjkpkpkpkpkpkpkpkqkrkokjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkpkpkpkjkjkpkpkpkpkpkpkpkpkpkpkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkpkpkpkjkjkpkpkpkpkpkpkpkpkpkpkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkAkpkpkjkjlEkpkpkpkpkpkpkpkpkpkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjlFkpkplGlHkpkpkpkpkjkjlIkpkpkpkpkpkpkpkplJkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjlKkpkplLlMkpkpkpkpkjkjkpkpkpkpkpkpkpkpkplNkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkpkpkpkjkjlEkpkpkpkpkpkpkpkplOkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkpkpkpkjkjlIkpkpkpkpkpkpkpkplPkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkAkpkpkpkpkpkpkpkpkjkjkpkpkpkpkpkpkpkpkpkpkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkpkpkpkpkpkpkpkpkpkjkjkpkpkpkpkpkpkpkpkpkpkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCkjkjkjkjlQlQlQkjkjkjkjkjkjkjkjkmkmkmkmkjkjkjkjjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCkfkikikikikikijHjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjDjEkikikikikikijHjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjDjEkgkgkgkgkgkgjHjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjDjDjDjDjDjDjDjDjDjDjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+jCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjCjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjBjB
+"}

@@ -1,0 +1,187 @@
+"aa" = (/turf/Ground/Water,/area)
+"ab" = (/turf/Ground/Sand,/area)
+"ac" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Sand,/area)
+"ad" = (/turf/Ground/WoodenFloor/NORTH,/area)
+"ae" = (/turf/Ground/WoodenFloor/EAST,/area)
+"af" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/WoodenFloor/NORTH,/area)
+"ag" = (/turf/Ground/Stairs/SOUTH,/area)
+"ah" = (/turf/Walls/W_Density_Opacity/Wall,/area)
+"ai" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/WoodenFloor/EAST,/area)
+"aj" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (NORTH)"; icon_state = "Toll BoothClosed"; dir = 1; toll_number = 5},/turf/Ground/Wood_Floor,/area)
+"ak" = (/obj/Toll_Booth/Booth/Toll{toll_number = 5},/turf/Ground/Wood_Floor,/area)
+"al" = (/obj/Toll_Booth/Switch{toll_number = 5},/turf/Ground/Wood_Floor,/area)
+"am" = (/obj/Toll_Booth/Switch{toll_number = 6},/turf/Ground/Wood_Floor,/area)
+"an" = (/obj/Toll_Booth/Booth/Toll{toll_number = 6},/turf/Ground/Wood_Floor,/area)
+"ao" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (NORTH)"; icon_state = "Toll BoothClosed"; dir = 1; toll_number = 6},/turf/Ground/Wood_Floor,/area)
+"ap" = (/obj/Toll_Booth/Booth/Toll{toll_number = 7},/turf/Ground/Wood_Floor,/area)
+"aq" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (NORTH)"; icon_state = "Toll BoothClosed"; dir = 1; toll_number = 7},/turf/Ground/Wood_Floor,/area)
+"ar" = (/obj/Toll_Booth/Switch{toll_number = 7},/turf/Ground/Wood_Floor,/area)
+"as" = (/turf/Ground/Stairs/WEST,/area)
+"at" = (/turf/Ground/Wood_Floor,/area)
+"au" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (WEST)"; icon_state = "Toll BoothClosed"; dir = 8; toll_number = 8},/turf/Ground/Wood_Floor,/area)
+"av" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (EAST)"; icon_state = "Toll BoothClosed"; dir = 4; toll_number = 8},/turf/Ground/Wood_Floor,/area)
+"aw" = (/turf/Ground/Wood_Floor,/turf/Ground/Grass/Grass_Edges/Edge_4,/area)
+"ax" = (/turf/Ground/Grass,/area)
+"ay" = (/turf/Ground/Wood_Floor,/turf/Ground/Grass/Grass_Edges/Edge_1,/area)
+"az" = (/turf/Walls/W_Density_Opacity/Wall_12,/area)
+"aA" = (/obj/Pickup/Guns/Blacktail,/turf/Walls/W_Density_No_Opacity/Wall_15,/area)
+"aB" = (/obj/Pickup/Guns/Pump_Shotgun,/turf/Walls/W_Density_No_Opacity/Wall_16,/area)
+"aC" = (/obj/Pickup/Guns/Assualt_Rifle,/turf/Walls/W_Density_No_Opacity/Wall_16,/area)
+"aD" = (/obj/Pickup/Guns/Assualt_Rifle,/turf/Walls/W_Density_No_Opacity/Wall_17,/area)
+"aE" = (/obj/Pickup/Guns/Grenade_Launcher,/turf/Walls/W_Density_No_Opacity/Wall_17,/area)
+"aF" = (/turf/Ground/CheckeredFloor,/area)
+"aG" = (/turf/Ground/CheckeredFloor,/obj/Secured_Stuff/Switch{tag = "icon-Switch down (EAST)"; icon_state = "Switch down"; dir = 4; switch_number = 2},/turf/Objects/Computers/Computer_1,/area)
+"aH" = (/turf/Ground/CheckeredFloor,/obj/Secured_Stuff/Switch{tag = "icon-Switch down (WEST)"; icon_state = "Switch down"; dir = 8; switch_number = 4},/turf/Objects/Computers/Computer_2,/area)
+"aI" = (/turf/Ground/CheckeredFloor,/obj/Secured_Stuff/Switch{tag = "icon-Switch down (EAST)"; icon_state = "Switch down"; dir = 4; switch_number = 6},/turf/Objects/Computers/Computer_1,/area)
+"aJ" = (/turf/Ground/Cement_Floor2,/area)
+"aK" = (/obj/Door/Door2{tag = "icon-door3_Closed (EAST)"; icon_state = "door3_Closed"; dir = 4},/turf/Ground/CheckeredFloor,/area)
+"aL" = (/turf/Ground/CheckeredFloor,/turf/Objects/Computers/Computer_4,/area)
+"aM" = (/turf/Ground/CheckeredFloor,/turf/Objects/Computers/Computer_3,/area)
+"aN" = (/obj/Pickup/Items/TCure,/obj/Pickup/Items/Spray,/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"aO" = (/turf/Ground/CheckeredFloor,/obj/Secured_Stuff/Switch{tag = "icon-Switch down (EAST)"; icon_state = "Switch down"; dir = 4; switch_number = 3},/turf/Objects/Computers/Computer_1,/area)
+"aP" = (/turf/Ground/CheckeredFloor,/obj/Secured_Stuff/Switch{tag = "icon-Switch down (WEST)"; icon_state = "Switch down"; dir = 8; switch_number = 5},/turf/Objects/Computers/Computer_2,/area)
+"aQ" = (/turf/Ground/CheckeredFloor,/obj/Secured_Stuff/Switch{tag = "icon-Switch down (EAST)"; icon_state = "Switch down"; dir = 4; switch_number = 7},/turf/Objects/Computers/Computer_1,/area)
+"aR" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Cement_Floor2,/area)
+"aS" = (/obj/Pushable_Obj/Destroyable/Barricade2,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Cement_Floor2,/area)
+"aT" = (/turf/Walls/W_Density_No_Opacity/Wall_32{health = 2.14748e+009; maxhealth = 2.14748e+009},/area)
+"aU" = (/mob/Monster/Cerberus,/turf/Ground/Grass,/area)
+"aV" = (/mob/Monster/Licker,/turf/Ground/Grass,/area)
+"aW" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; opacity = 0; health = 2.14748e+009; maxhealth = 2.14748e+009; switch_number = 3},/turf/Ground/Grass,/area)
+"aX" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; opacity = 0; health = 2.14748e+009; maxhealth = 2.14748e+009; switch_number = 2},/turf/Ground/Grass,/area)
+"aY" = (/mob/Monster/E_1337,/turf/Ground/Grass,/area)
+"aZ" = (/mob/Monster/Scorp,/turf/Ground/Grass,/area)
+"ba" = (/obj/Zombie_Spawn{icon_state = ""},/mob/Monster/Cerberus,/turf/Ground/Grass,/area)
+"bb" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; health = 900; maxhealth = 900; switch_number = 1},/turf/Ground/Grass,/area)
+"bc" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/Grass,/area)
+"bd" = (/obj/Toll_Booth/Switch{tag = "icon-Teller (WEST)"; icon_state = "Teller"; dir = 8; toll_number = 8},/turf/Ground/Wood_Floor,/area)
+"be" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (EAST)"; icon_state = "Toll BoothClosed"; dir = 4; toll_number = 9},/turf/Ground/Wood_Floor,/area)
+"bf" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; opacity = 0; health = 2.14748e+009; maxhealth = 2.14748e+009; switch_number = 5},/turf/Ground/Grass,/area)
+"bg" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; opacity = 0; health = 2.14748e+009; maxhealth = 2.14748e+009; switch_number = 4},/turf/Ground/Grass,/area)
+"bh" = (/obj/Toll_Booth/Booth/Toll{tag = "icon-Toll BoothClosed (WEST)"; icon_state = "Toll BoothClosed"; dir = 8; toll_number = 9},/turf/Ground/Wood_Floor,/area)
+"bi" = (/mob/Monster/MR_X,/turf/Ground/Grass,/area)
+"bj" = (/mob/Monster/Nemises,/turf/Ground/Grass,/area)
+"bk" = (/mob/Monster/Spider,/turf/Ground/Grass,/area)
+"bl" = (/mob/Monster/Hunter,/turf/Ground/Grass,/area)
+"bm" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; opacity = 0; health = 2.14748e+009; maxhealth = 2.14748e+009; switch_number = 7},/turf/Ground/Grass,/area)
+"bn" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{icon = 'icons/turfs.dmi'; icon_state = "56"; opacity = 0; health = 2.14748e+009; maxhealth = 2.14748e+009; switch_number = 6},/turf/Ground/Grass,/area)
+"bo" = (/mob/Monster/Tyrant,/turf/Ground/Grass,/area)
+"bp" = (/mob/Monster/Thanatos,/turf/Ground/Grass,/area)
+"bq" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{switch_number = 1},/turf/Ground/Cement_Floor2,/area)
+"br" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Ground/Cement_Floor2,/area)
+"bs" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{switch_number = 1},/turf/Ground/Grass,/area)
+"bt" = (/turf/Walls/W_Density_No_Opacity/Wall_2{density = 0; layer = 5},/area)
+"bu" = (/turf/Ground/Grass,/turf/Objects/Fence/Black_Wire/BWire1,/area)
+"bv" = (/turf/Walls/W_Density_No_Opacity/Wall_2{density = 1},/area)
+"bw" = (/turf/Walls/W_Density_No_Opacity/Wall_2{density = 0},/area)
+"bx" = (/turf/Ground/Grass,/turf/Objects/Fence/Black_Wire/BWire2,/area)
+"by" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"bz" = (/obj/Toll_Booth/Booth/Toll{toll_number = 1},/turf/Ground/Cement_Floor2,/area)
+"bA" = (/obj/Toll_Booth/Switch{toll_number = 1},/turf/Ground/Cement_Floor2,/area)
+"bB" = (/obj/Toll_Booth/Booth/Toll{toll_number = 2},/turf/Ground/Cement_Floor2,/area)
+"bC" = (/obj/Toll_Booth/Switch{toll_number = 2},/turf/Ground/Cement_Floor2,/area)
+"bD" = (/obj/Toll_Booth/Booth/Toll{toll_number = 3},/turf/Ground/Cement_Floor2,/area)
+"bE" = (/obj/Toll_Booth/Switch{toll_number = 3},/turf/Ground/Cement_Floor2,/area)
+"bF" = (/turf/Walls/W_Density_Opacity/Wall_18,/area)
+"bG" = (/turf/Ground/Cement_Floor,/turf/Ground/Withe_Line2,/area)
+"bH" = (/obj/Vehicle/tl{gas = 0},/turf/Ground/Cement_Floor,/area)
+"bI" = (/turf/Ground/Cement_Floor,/area)
+"bJ" = (/obj/Vehicle2/tl{gas = 0},/turf/Ground/Cement_Floor,/area)
+"bK" = (/turf/Ground/Cement_Floor,/turf/Locations/Mayham_Start,/area)
+"bL" = (/turf/Ground/Cement_Floor,/turf/Locations/Red,/area)
+"bM" = (/turf/Ground/Cement_Floor,/turf/Locations/Blue,/area)
+"bN" = (/turf/Ground/Cement_Floor,/turf/Locations/Orange,/area)
+"bO" = (/turf/Ground/Cement_Floor,/turf/Locations/Green,/area)
+"bP" = (/obj/Toll_Booth/Switch{tag = "icon-Teller (WEST)"; icon_state = "Teller"; dir = 8; toll_number = 9},/turf/Ground/Wood_Floor,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+ababababababababababababababababababababababababababababababababacacacacacacababababababababababababababababababababababababababababababababababacacacacacababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+acacacacacabababababababababababababababababababababababababababababababababababababababababacacacacacababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+ababababababababababababacacacacacacabababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababacacacacababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababaaaaaaaaaaaaaaaaaa
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadabababababababababababacabababaaaaaaaaaaaaaaaaaa
+adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaeabababababababababababacabababaaaaaaaaaaaaaaaaaa
+afadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadafafaeaeabababababababababababacabababaaaaaaaaaaaaaaaaaa
+agagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagahaiaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+ajakalajakajakajakajakajakajakajakajakajakajakajakajakajakamanaoanaoanaoanaoanaoanaoanaoanaoanaoanaoanaoapaqapaqapaqapaqaparasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+atatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+awawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawawatatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatauasaeaeaeababababababacababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatavasaeaeaeababababababacababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxazazazazazazazazazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatauasaeaeaeababababababacababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxazaAaAaBaBaCaDaEazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatavasaeaeaeababababababacababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxazaFaFaFaFaFaFaFazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatauasaeaeaeababababababacababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxazaFaFaFaGaHaFaIazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatavasaeaeaeababababababacababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaJaJaJaJaJaKaFaFaFaLaMaFaLazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaJaxaxaxaxazaNaNaFaOaPaFaQazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaSaxaxaxaxaxaxaJaxaxaxaxazaNaNaFaLaMaFaLazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaTaTaTaTaTaTaRaRaTaTaTaTaTaTaTaRaxaxaxaxaxaxaJaxaxaxaxazazazazazazazazazaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxaxaxaTaRaRaTaxaxaxaxaxaTaRaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxaxaxaTaRaRaTaxaxaxaxaxaTaRaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaxaxaxayatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaUaUaxaxaTaRaRaTaxaVaVaVaVaTaRaJaJaJaJaJaJaJaJaJaJaJaJaJaJaRaRaRaRaRaRaRaRaxaxaRaRaRaRaRaRaRaRaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaUaUaxaxaTaRaRaTaxaVaVaVaVaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaWaWaWaWaTaRaxaxaRaTaXaXaXaXaTaRaxaxaxayatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaUaUaxaxaTaRaRaTaxaVaVaVaVaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaxaxaYaTaRaxaxaRaTaZaxaxaxaTaRaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxaxaxaTaRaRaTaxaVaVaVaVaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaYaxaxaTaRaxaxaRaTaxaxaZaxaTaRaxaxaxayatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxaUaUaTaRaRaTaxaVaVaVaVaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaxaYaxaTaRaxaxaRaTaxaZaxaxaTaRaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxaUaUaTaRaRaTaxaxaxaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaYaxaxaxaTaRaxaxaRaTaxaxaxaZaTaRaxaxaxayatatatatatatatavasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxbababbaRaRbbbcbcaxaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaTaTaTaTaTaRaxaxaRaTaTaTaTaTaTaRaxaxaxayatatatatatatatauasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxbcbcbbaRaRbbbcbcaxaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaRaRaRaRaRaRaRaxaxaRaRaRaRaRaRaRaRaxaxaxayatatatatatatatbdasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaTaTaTaTaTaTaRaRaTaTaTaTaTaTaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaRaRaRaRaRaRaRaxaxaRaRaRaRaRaRaRaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaRaRaRaRaRaRaRaSaSaRaRaRaRaRaRaRaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTbfbfbfbfaTaRaxaxaRaTbgbgbgbgaTaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaRaRaRaRaRaRaRaSaSaRaRaRaRaRaRaRaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTbiaxaxaxaTaRaxaxaRaTaxbjaxaxaTaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaTaTaTaTaTaTaRaRaTaTaTaTaTaTaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaxaxaxaTaRaxaxaRaTaxaxbjaxaTaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxbcbcbbaRaRbbbcbcaxaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTbiaxaxbiaTaRaxaxaRaTbjaxaxbjaTaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxbcbcbbaRaRbbbcbcaxbkaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaxbiaxaTaRaxaxaRaTaxaxaxaxaTaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababacabababaaaaaaaaaaaaaaaaaa
+aRaTaxblaxaxaxaTaRaRaTaxaxaxaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaTaTaTaTaTaRaxaxaRaTaTaTaTaTaTaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababacabababaaaaaaaaaaaaaaaaaa
+aRaTaxblaxaxaxaTaRaRaTaxbkaxaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaRaRaRaRaRaRaRaxaxaRaRaRaRaRaRaRaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababacabababaaaaaaaaaaaaaaaaaa
+aRaTaxblaxaxaxaTaRaRaTaxbkaxaxbkaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaRaRaRaRaRaRaRaxaxaRaRaRaRaRaRaRaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababacabababaaaaaaaaaaaaaaaaaa
+aRaTaxblaxaxaxaTaRaRaTaxbkaxaxbkaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTbmbmbmbmaTaRaxaxaRaTbnbnbnbnaTaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxaxaxaTaRaRaTaxbkaxaxbkaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaxboaxaTaRaxaxaRaTaxbpaxaxaTaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxblblaTaRaRaTaxaxaxaxbkaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxboaxaxaTaRaxaxaRaTaxaxaxaxaTaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxblblaTaRaRaTaxbkbkaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxaxaxboaTaRaxaxaRaTaxbpaxbpaTaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaxaxaxblblaTaRaRaTaxbkbkaxaxaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaxboaxaxaTaRaxaxaRaTbpaxaxaxaTaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaTaTaTaTaTaTaTaRaRaTaTaTaTaTaTaTaRaxaxaxaxaJaJaJaJaJaJaxaxaxaxaRaTaTaTaTaTaTaRaxaxaRaTaTaTaTaTaTaRaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaJaJaJbqbqbqbqbqbqbqbqaJaJaJaRaRaRaRaRaRaRaSaJaJaRaRaRaRaRaRaRaRaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJbqaJaJaJaJaJaJbqaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaxaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJbqaJaJaJbraJaJbqaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaxaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxbsaJaJaJaJaJaJbsaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxbsaJaJaJaJaJaJbsaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+axaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxbsaJaJaJaJaJaJbsaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+btbububtbububtbububtbububtbububtbububtbububvaJaJaJaJaJaJbvbububtbububtbububtbububtbububtbububtbububwaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+btbxbxbtbxbxbtbxbxbtbxbxbtbxbxbtbxbxbtbxbxbvaJaJaJaJaJaJbvbxbxbtbxbxbtbxbxbtbxbxbtbxbxbtbxbxbtbxbxbwaxaxaxayatatatatatatatbeasaeaeaeababababacababababababababababaaaaaaaaaaaaaaaaaa
+bybybybybybybybybybybybybybybybybybybybybybybzbAbBbCbDbEbybybybybybybybybybybybybybybybybybybybybybyaxaxaxayatatatatatatatbhasaeaeaeababababacababababababababababaaaaaaaaaaaaaaaaaa
+aJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJbFaxaxaxayatatatatatatatbeasaeaeaeababababacababababababababababaaaaaaaaaaaaaaaaaa
+aJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJbFaxaxaxayatatatatatatatbhasaeaeaeababababacababababababababababaaaaaaaaaaaaaaaaaa
+aJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJaJbFaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+bGbHbIbGbJbIbGbHbIbGbJbIbGbJbIbGbHbIbGbJbIbGbHbIbGbHbIbGbJbIbGbJbIbGbHbIbGbHbIbGbHbIbGbJbIbGbHbIbGbFaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+bGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbFaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+bGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbIbIbGbFaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+bIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbKbKbKbKbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbFaxaxaxayatatatatatatatbeasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+bIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbLbLbMbMbNbNbObObIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbFaxaxaxayatatatatatatatbhasaeaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+bIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbIbFaxaxaxayatatatatatatatbPasaiaeaeabababababababababababababababaaaaaaaaaaaaaaaaaa
+"}

@@ -1,0 +1,87 @@
+"a" = (/obj/Zombie_Spawn,/turf/Ground/Grass,/area/Lights_Darkness/darkest)
+"b" = (/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"c" = (/obj/Zombie_Spawn,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"d" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"e" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"f" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/area)
+"g" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Grass,/area)
+"h" = (/turf/Locations/Blue,/area/Lights_Darkness/darker)
+"i" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"j" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Grass,/area/Lights_Darkness/darker)
+"k" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Grass,/area)
+"l" = (/obj/Door/Door2,/turf/Walls/W_Density_No_Opacity/Wall_4,/area)
+"m" = (/turf/Locations/Mayham_Start,/area/Lights_Darkness/darker)
+"n" = (/turf/Ground/Grass,/area)
+"o" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Grass,/area)
+"p" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Grass,/area)
+"q" = (/obj/Pushable_Obj/Destroyable/DeskChair,/turf/Ground/Grass,/area/Lights_Darkness/dark)
+"r" = (/obj/Pushable_Obj/Destroyable/DeskChair,/turf/Ground/Grass,/area)
+"s" = (/turf/Locations/Mayham_Start,/area)
+"t" = (/turf/Locations/Red,/area)
+"u" = (/turf,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaabbbbbbbbbbbbbbbbbbbbaaaaa
+aaaacbbbbbbbbbbbbbbbbbbbbaaaaa
+aaaacbbbbbbbbbdddddddddbbaaaaa
+aaaacbbbbbbbebfgggggggfbbaaaaa
+aaaacbbbhhbebbfgggggggfbbaaaaa
+aaaacbbbbbbbbbfgggggggfbbaaaaa
+aaaaaiiiiiiiijfgggggggfbbaaaaa
+aaaaafkkkkkkfjfgggggggfbbaaaaa
+aaaaafkkkkkkfjfgggggggfbbaaaaa
+aaaaafkkkkkkfjfffflffffbbaaaaa
+aaaaafkkkkkkfbbbbbbbebjbbaaaaa
+aaaaafkkkkkkfbbbmmbebbjbbaaaaa
+aaaaafkkkkkkfbebmmbbebjbbaaaaa
+aaaaaffflffffjbbbbbebbjbbaaaaa
+aaaaannnnnoppffffffffqbbbaaaaa
+aaaaannnnnoopfrrrrrrrqbbbaaaaa
+aaaaannnnnnoofrrrrrrrqbbbaaaaa
+aaaaannsssnnnfrrrrrrrqbbbaaaaa
+aaaaannsssnnnlrrrrrrrqbbbaaaaa
+aaaaannnnnnnnfrrrrrrrqbbbaaaaa
+aaaaanttnnnnnfrrrrrrrqbbbaaaaa
+aaaaannnnnnnnfrrrrrrrqbbbaaaaa
+aaaaannnnnnnnffffffffqbbbaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}
+
+(1,1,2) = {"
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+"}

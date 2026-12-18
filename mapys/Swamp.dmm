@@ -1,0 +1,81 @@
+"a" = (/obj/Zombie_Spawn,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"b" = (/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"c" = (/mob/Monster/Boss/Nemises,/mob/Monster/Boss/Nemises,/mob/Monster/Boss/Nemises,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"d" = (/mob/Monster/Boss/Krauser,/mob/Monster/Boss/Krauser,/mob/Monster/Boss/Krauser,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"e" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_6,/area/Lights_Darkness/darker)
+"f" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_5,/area/Lights_Darkness/darker)
+"g" = (/mob/Monster/Boss/MR_X,/mob/Monster/Boss/MR_X,/mob/Monster/Boss/MR_X,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"h" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_3,/area/Lights_Darkness/darker)
+"i" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_4,/area/Lights_Darkness/darker)
+"j" = (/turf/Ground/Water,/area/Lights_Darkness/darker)
+"k" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_1,/area/Lights_Darkness/darker)
+"l" = (/turf/Ground/Dirt,/turf/Trees/Pine_Tree/Tree_part_2,/area/Lights_Darkness/darker)
+"m" = (/mob/Monster/Boss/Troll,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"n" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"o" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHEAST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"p" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"q" = (/turf/Ground/Dirt,/turf/Locations/Blue,/area/Lights_Darkness/darker)
+"r" = (/turf/Ground/Dirt,/turf/Locations/Mayham_Start,/area/Lights_Darkness/darker)
+"s" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/obj/Destructable_Obj/Chainlink_Fence/EAST,/obj/Destructable_Obj/Chainlink_Fence/SOUTHWEST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"t" = (/mob/Monster/Boss/Hypnos_Tyrant,/mob/Monster/Boss/Hypnos_Tyrant,/mob/Monster/Boss/Hypnos_Tyrant,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"u" = (/mob/Monster/Boss/Tyrant,/mob/Monster/Boss/Tyrant,/mob/Monster/Boss/Tyrant,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"v" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHWEST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"w" = (/obj/Destructable_Obj/Chainlink_Fence/SOUTHEAST,/obj/Destructable_Obj/Chainlink_Fence/EAST,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"x" = (/turf/Ground/Dirt,/turf/Locations/Red,/area/Lights_Darkness/darker)
+"y" = (/obj/Zombie_Spawn,/obj/Zombie_Spawn,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"z" = (/mob/Monster/Boss/William,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"A" = (/mob/Monster/Boss/Thanatos,/mob/Monster/Boss/Thanatos,/mob/Monster/Boss/Thanatos,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+"B" = (/mob/Monster/Boss/Alexia,/mob/Monster/Boss/Alexia,/mob/Monster/Boss/Alexia,/turf/Ground/Dirt,/area/Lights_Darkness/darker)
+
+(1,1,1) = {"
+aaaaaaaabbbbbabbbbbbbbbaaaabcbbbbbaaaabbbbbbbbbaad
+aabbbbbbbefbbaabbbbbbbabbbbbbbbbbabaabbbbbbbbbbbaa
+gabbbbbbbhibbbabbbbbbbbbbjbbbjjbbbbbabbbbbbbbbbbaa
+babbbbbbbklbbabbjbbefbbbjjjjjjjbbbbbbbjjbbbbbbbbbb
+aabbbjbbbbbbbbbbbbbhibbbjjjjjjjbbbbbbbjjbbbbbbbbbb
+baabbjbbbbbbjbbbbbbklbbbbjjbbjbjbbbbbbbbbbbbbbbbbb
+abbbbjbbbbbbjbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbjbbbbbb
+bbbbbbbbjbbbbbefjbbbbbbbbbbbefbbbbbbbbbbbbbbbefbbb
+bbbbbbbbbbbbbbhibbbbbbbbbbbbhibbbbbbbbbbbjbbbhibbb
+bbjjbbbbbjjbbbklbbbbbbbbbbbbklbbbbbbbjbbbbbjbklbbb
+bbbbjbjbbbbbbjbbbbbbbbbbbbbbbbbbbbbbbbbbbbbjjbbbbb
+bbbjbbbbbbbbbbbbbbbbbbababbbbbbbbbbbbbjjjbbbjbbbbb
+bbbbbbefbbabbbbbbbbbbbbaabjbbbbbbbbbbbjjjbbbbbbbbb
+bbbbbbhijjjjjjjjjjjjjjjbajjabbbbbbbbbbbbbbbbbbbbba
+bbbbbbklbbbjjjjjjjjjjjjjjjabjjjjjjjbbbbbbbbbbbbbaa
+bbbbbbbbbbbbbjjjjjjjjmjjjjbjjjjjjjbbbbbjjbbbbbbbab
+bbjjbbbbbbbbbbjjjjjjjjjjjjjjjjjjjbjjbbbbbbbjbbbbaa
+bbjjbbbbbbbbbbbjjjjjjjjjmjmjjjjjjbbjjbbbbbbbbbbbba
+bbjjbbbbbbbbbjbjjjjjjjjjjjjjjjjjjbbbbbbbbbbbbbbbbb
+bbbbbbjbbbbbbbjjjjjjjjjjjjjjjjjjjjbbbbbbbbbbbbbbbb
+bbbbbbbbbbnoppjjjjjjjjjjjjjjjjjjjjbbbbbbjjjefbbbbb
+bbbbbbbbbbnbbjjjjjjjjjjjjjjjjjjjjjbbbbbbbbbhibbbbb
+bbefbbjbbbnbbjbbbbbbbjjjjjjjjjjjjjbbbbbbbbbklbbbbb
+bbhibbbbbbnbbbbjjjjjbbjjjjjjjjjjjjbbbbjbbbbbbjbbbb
+bbklbbbbbbnbbbjjjjjjjqjjjjjjjjjjjbjbbbbbbbbbbjbbbb
+bbbbbbbbbbnbbjbjjjjjjrjjjjjjjjjjjjbbbbefbbbbbbbbbb
+bbbjbbbbbbnbbjbjjjjjjjjjjjjjjjjjjjbbbbhibbbbbbbbbb
+bbbbbbbbbbnoooojjjjjjjjjjjjjjjjjjjbbbbklbbjbbbbbbb
+bbbbjjbbbbbbbbjjjjjjjjjjjjjjjjjjjsjjjbbbbbbbbbbbbt
+ubbbjjbbbbbbjjjjjjjjjjjjjjjjbjjjjvjjwbbbbbbbbbbbbb
+bbbjbbbbbbbbjjjjjjjjjjjjjjjbjxjjjjbbwbbbbbbbbbbbbb
+bbbbbbbbbefjjbbjjjjjjjjjjjjjjrbbbbbbwbbbbbbbbbbbbb
+bbbbbbbbbhibjbbjjjjjjjjjjjjjjjjjjjbbwbbbbbefbbbbbb
+bbbbbbbbbklbbbjjjjjjjjjjjjjjjjjjjjjjwbbjbbhibbbbbb
+bbbbbbbjbbbbjbbjjjjjjjjjjjjjjjjjjbbjjbbjbbklbbbbbb
+bbbefbjbbbbbbbbjjjjjjjjjjjjjjjjjjbbjjbbbbbbbbbbbba
+bbbhibbbbbbbbbjjjjjjjjjjjjjjjjjjjbbjjbbbbjjbbbbbab
+bbbklbbbbbbbbbjjbjjjjjbjjjbbjjbjjbjbbbbbbbbbbbbbba
+bbbbbbbbbbefbbbbjbbjjbbjjjbbbbbjjbjbbbbbbbbjbbbbbb
+bbbbbbbbbbhibbbbbbbbbbbjbbbbbbbbbbjbbbbbbbbjbbbbbb
+bbbbbjbbbbklbbefbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba
+aabbbbbbbbbbbbhibbbbbbbbbbbbbbbbbbbjbbbbbbbbbbbbbb
+aabbbbbbbjbbbbklbbbbbbbbbbbbefbbbjjbbbbjjbbbbbbbbb
+aabbjbbbbbbbbbbbjbbbbbbbbbbbhibbbjjbbbbbbjbbbbbbbb
+bybbbbbbbbbbbbbbbbbbbbbbbbbbklbbbbbbbbbbbbbbbbbbbb
+babefbbbbbbbbbbjbjbefbbbbbbbbbbbbbbbbbefbbbbbbbbba
+abbhibbbbbbefbbbbbbhibbbbbbbbbbbbbbbbbhibbbbbbbbba
+babklbbbbbbhibbbbbbklbbbbbbbbbbbbbbbbbklbbbbbbbbab
+ababbbbbbbbklbbbbbbbbbbbbbbbbababbbbbbbbbbbbbbbbaa
+azbbbbbbbbbbbbbbbbbbAbbbbbbbbaabbbbbbbbbbbbbbbbbaB
+"}

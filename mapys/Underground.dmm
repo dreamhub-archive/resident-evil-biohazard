@@ -1,0 +1,213 @@
+"aa" = (/turf/Walls/W_Density_No_Opacity/Wall_13,/area)
+"ab" = (/turf/Ground/Stairs/WEST,/area)
+"ac" = (/turf/Ground/SideWalk,/area)
+"ad" = (/turf/Walls/W_Density_Opacity/Wall_11,/area)
+"ae" = (/turf/Ground/Stairs/EAST,/area)
+"af" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Floor_7,/area)
+"ag" = (/turf/Ground/Floor_7,/area)
+"ah" = (/turf/Ground/Floor_7,/obj/Pushable_Obj/Destroyable/Barricade,/turf/Objects/KTables/KTable5,/area)
+"ai" = (/turf/Ground/Floor_7,/turf/Objects/KTables/KTable5,/area)
+"aj" = (/obj/obj_spawners/item,/turf/Ground/Stairs/WEST,/area)
+"ak" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/SideWalk,/area)
+"al" = (/turf/Objects/KTables/KTable4,/area)
+"am" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable4,/area)
+"an" = (/obj/obj_spawners/item,/turf/Ground/Stairs/EAST,/area)
+"ao" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable3,/area)
+"ap" = (/turf/Objects/KTables/KTable7,/area)
+"aq" = (/turf/Objects/KTables/KTable6,/area)
+"ar" = (/turf/Ground/Stairs/NORTH,/area)
+"as" = (/turf/Objects/KTables/KTable,/area)
+"at" = (/turf/Objects/KTables/KTable2,/area)
+"au" = (/turf/Walls/W_Density_Opacity/Wall_18,/area)
+"av" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Stairs/NORTH,/area)
+"aw" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/SideWalk,/area)
+"ax" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/SideWalk,/area)
+"ay" = (/obj/obj_spawners/item,/turf/Ground/SideWalk,/area)
+"az" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/SideWalk,/area)
+"aA" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Floor_7,/area)
+"aB" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/SideWalk,/area)
+"aC" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/SideWalk,/area)
+"aD" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/SideWalk,/area)
+"aE" = (/turf/Ground/Stairs,/area)
+"aF" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Stairs,/area)
+"aG" = (/turf/Walls/W_Density_No_Opacity/Wall_21,/turf/Objects/Computers/Computer_4,/area)
+"aH" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/SideWalk,/area)
+"aI" = (/obj/Destructable_Obj/Chainlink_Fence,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/SideWalk,/area)
+"aJ" = (/obj/Destructable_Obj/Chainlink_Fence,/turf/Ground/SideWalk,/area)
+"aK" = (/obj/Destructable_Obj/Chainlink_Fence,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/SideWalk,/area)
+"aL" = (/turf/Walls/W_Density_Opacity/Wall_17{opacity = 0; density = 0},/area)
+"aM" = (/turf/Walls/W_Density_Opacity/Wall_17{opacity = 0; density = 0},/area/Lights_Darkness/darkest{layer = 6})
+"aN" = (/turf/Ground/Stairs/NORTH,/area/Lights_Darkness/darkest{layer = 6})
+"aO" = (/turf/Walls/W_Density_No_Opacity/Wall_13,/area/Lights_Darkness/darkest{layer = 6})
+"aP" = (/turf/Ground/New_Turf69,/area)
+"aQ" = (/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"aR" = (/turf/Walls/W_Density_Opacity/Wall_16,/area/Lights_Darkness/darkest{layer = 6})
+"aS" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"aT" = (/turf/Walls/W_Density_Opacity/Wall_17,/area/Lights_Darkness/darkest{layer = 6})
+"aU" = (/obj/obj_spawners/item,/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"aV" = (/mob/player/NPC/Mob/UCM,/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"aW" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodD,/turf/Blood/Gore10,/turf/Blood/BloodI,/area/Lights_Darkness/darkest{layer = 6})
+"aX" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodI,/area/Lights_Darkness/darkest{layer = 6})
+"aY" = (/turf/Ground/New_Turf69,/turf/Blood/Gore10,/turf/Blood/BloodD,/area/Lights_Darkness/darkest{layer = 6})
+"aZ" = (/turf/Walls/Wall_Over_Layer/Wall_6,/area/Lights_Darkness/darkest{layer = 6})
+"ba" = (/turf/Ground/New_Turf69,/turf/Blood/BloodD,/area/Lights_Darkness/darkest{layer = 6})
+"bb" = (/turf/Ground/New_Turf69,/turf/Blood/BloodF,/area/Lights_Darkness/darkest{layer = 6})
+"bc" = (/turf/Ground/New_Turf69,/turf/Blood/BloodG,/turf/Blood/BloodF,/area/Lights_Darkness/darkest{layer = 6})
+"bd" = (/turf/Ground/New_Turf69,/turf/Blood/Gore6,/turf/Blood/BloodG,/area/Lights_Darkness/darkest{layer = 6})
+"be" = (/turf/Ground/New_Turf69,/turf/Blood/BloodG,/area/Lights_Darkness/darkest{layer = 6})
+"bf" = (/turf/Ground/New_Turf69,/turf/Blood/BloodI,/area/Lights_Darkness/darkest{layer = 6})
+"bg" = (/turf/Ground/New_Turf69,/turf/Blood/Gore12,/turf/Blood/BloodI,/area/Lights_Darkness/darkest{layer = 6})
+"bh" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodH,/area/Lights_Darkness/darkest{layer = 6})
+"bi" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodG,/area/Lights_Darkness/darkest{layer = 6})
+"bj" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodG,/turf/Blood/Gore12,/area/Lights_Darkness/darkest{layer = 6})
+"bk" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodC,/area/Lights_Darkness/darkest{layer = 6})
+"bl" = (/obj/Zombie_Spawn{icon_state = ""},/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"bm" = (/turf/Ground/New_Turf69,/turf/Blood/BloodF,/turf/Blood/BloodC,/area/Lights_Darkness/darkest{layer = 6})
+"bn" = (/obj/Secured_Stuff/Big_Doors/Secured_Door2,/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"bo" = (/obj/Zombie_Spawn,/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"bp" = (/turf/Walls/Wall_Over_Layer/Wall_6,/area/Block_Zone)
+"bq" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/Gore,/area/Lights_Darkness/darkest{layer = 6})
+"br" = (/turf/Ground/New_Turf69,/turf/Blood/BloodE,/area/Lights_Darkness/darkest{layer = 6})
+"bs" = (/turf/Ground/New_Turf69,/turf/Blood/Gore12,/turf/Blood/BloodE,/area/Lights_Darkness/darkest{layer = 6})
+"bt" = (/turf/Ground/New_Turf69,/turf/Blood/BloodE,/turf/Blood/Gore11,/area/Lights_Darkness/darkest{layer = 6})
+"bu" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodE,/area/Lights_Darkness/darkest{layer = 6})
+"bv" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/Gore,/turf/Blood/BloodE,/area/Lights_Darkness/darkest{layer = 6})
+"bw" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/Gore,/turf/Blood/BloodG,/area/Lights_Darkness/darkest{layer = 6})
+"bx" = (/turf/Ground/New_Turf69,/turf/Blood/BloodG,/turf/Blood/Gore12,/area/Lights_Darkness/darkest{layer = 6})
+"by" = (/turf/Ground/New_Turf69,/turf/Blood/Gore4,/turf/Blood/BloodH,/area/Lights_Darkness/darkest{layer = 6})
+"bz" = (/turf/Ground/New_Turf69,/turf/Blood/BloodH,/area/Lights_Darkness/darkest{layer = 6})
+"bA" = (/turf/Walls/W_Density_Opacity/Wall_17,/area)
+"bB" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Objects/Street_Poles/Street_Pole_8,/area)
+"bC" = (/turf/Ground/New_Turf69,/turf/Locations/Mayham_Start,/area)
+"bD" = (/turf/Walls/W_Density_Opacity/Wall_16,/area)
+"bE" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/Gore10,/turf/Blood/BloodH,/area/Lights_Darkness/darkest{layer = 6})
+"bF" = (/obj/Secured_Stuff/Big_Doors/Secured_Door2{switch_number = 1},/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"bG" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_Opacity/Wall_17,/area/Lights_Darkness/darkest{layer = 6})
+"bH" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodH,/turf/Blood/Gore10,/area/Lights_Darkness/darkest{layer = 6})
+"bI" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Blood/BloodE,/turf/Blood/Dead_Teacher,/turf/Blood/Gore,/area/Lights_Darkness/darkest{layer = 6})
+"bJ" = (/turf/Ground/New_Turf69,/turf/Blood/Gore12,/turf/Blood/BloodG,/area/Lights_Darkness/darkest{layer = 6})
+"bK" = (/turf/Ground/New_Turf69,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Blood/Blood1,/area/Lights_Darkness/darkest{layer = 6})
+"bL" = (/turf/Walls/W_Density_Opacity/Wall_16,/area/Lights_Darkness/darker{layer = 6})
+"bM" = (/turf/Walls/W_Density_Opacity/Wall_17,/turf/Objects/Street_Poles/Street_Pole_7,/area)
+"bN" = (/turf/Ground/New_Turf69,/turf/Blood/Blood1,/area/Lights_Darkness/darkest{layer = 6})
+"bO" = (/obj/obj_spawners/item,/turf/Ground/New_Turf69,/area)
+"bP" = (/turf/Walls/W_Density_Opacity/Wall_17,/area/Lights_Darkness/darker{layer = 6})
+"bQ" = (/turf/Ground/New_Turf69,/turf/Locations/Blue,/area)
+"bR" = (/turf/Ground/New_Turf69,/turf/Locations/Red,/area)
+"bS" = (/turf/Ground/New_Turf69,/area/Lights_Darkness/darker{layer = 6})
+"bT" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/New_Turf69,/area)
+"bU" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/New_Turf69,/area/Lights_Darkness/darkest{layer = 6})
+"bV" = (/turf/Ground/New_Turf69,/area/Block_Zone)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaababababacacadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadacacaeaeaeaeaaaaaaaa
+aaababababacacabababababababababafafagagagagagahafafahagagagagaiafafaeaeaeaeaeaeaeaeaeacacaeaeaeaeaaaaaaaa
+aaajabababakakaaaaaaaaaaaaaaaaaaafagalagagagagamagagamagagagagamagafaaaaaaaaaaaaaaaaaaakakaeaeaeanaaaaaaaa
+aaaaajababacacaaaaaaaaaaaaaaaaaaaoaoapafafafafaqaoaoapafafafafaqaoaoaaaaaaaaaaaaaaaaaaacacaeaeanaaaaaaaaaa
+aaaaaaajajacacaaaaaaaaaaaaaaaaaaagagagagagagagagagagagagagagagagagagaaaaaaaaaaaaaaaaaaacacananaaaaaaaaaaaa
+aaaaaaaaaaararaaaaaaaaaaaaaaaaaaasaoaoatafafasaoaoaoaoatafafasaoaoataaaaaaaaaaaaaaaaaaararaaaaaaaaaaaaaaaa
+aaaaauauauavavauauauaaaaauauauaaagagagagagagagagagagagagagagagagagagaaauauauaaaaauauauavavauauauaaaaaaaaaa
+aaaaawacacacacacacaxaaaaakakakaaagagaaagagaaagagaaaaagagaaagagaaagagaaakakakaaaaawacacacacacacaxaaaaaaaaaa
+aaaaawayazacacazayaxaaaaakakakaaaAaAadaAaAadaAaAadadaAaAadaAaAadaAaAaaakakakaaaaawayazacacazayaxaaaaaaaaaa
+auauaBaCaCaCaCaCaCaDauauakakakaaagagagagagagagagagagagagagagagagagagaaakakakauauaBaCaCaCaCaCaCaDauauaaaaaa
+acacacacacacacacacacacakakakakaaaEaEaEaEagagaEaEaEaEaEaEagagaEaEaEaEaaakakakakacacacacacacacacacacacaaaaaa
+acacacazacazazacazacacacacacacaaaaaEaEaaaaaaaaaEaEaEaEaaaaaaaaaEaEaaaaacacacacacacazacazazacazacacacaaaaaa
+acacacacacacacacacacacacacacacaaadaFaFadaaaaadaFaFaFaFadaaaaadaFaFadaaacacacacacacacacacacacacacacacaaaaaa
+ayaGayaGayaGayaGayaGayaGayaGayaaawacacaxaaaaawacacacacaxaaaaawacacaxaaayaGayaGayaGayaGayaGayaGayaGayaaaaaa
+acacaHacacacaHacacacaHacacacaHadaIaJaJaKadadaIaJakakaJaKadadaIaJaJaKadacacaHacacacaHacacacaHacacacaHaaaaaa
+aHacacacaHacacacaHacacacaHacacacacacacacacacacacacacacacacacacacacacacaHacacacaHacacacaHacacacaHacacaaaaaa
+acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacaaaaaa
+aLaLararararaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaLaMaMaMaMaMaNaNaNaNaMaMaOaMaM
+aPaPararararaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaQaQaQaQaQaNaNaNaNaQaQaOaQaQ
+aPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaPaQaQaQaQaQaQaQaQaQaQaQaRaQaQ
+aRaRaRaRaSaQaQaQaSaRaRaRaRaRaRaRaRaRaRaQaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaQaQaRaRaRaRaRaQaQ
+aRaRaRaTaQaSaQaSaRaRaRaRaRaRaRaRaRaRaRaQaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaTaSaSaSaSaSaSaTaTaRaRaOaQaQ
+aRaRaTaQaQaQaSaRaRaRaRaRaRaRaRaTaTaTaTaSaSaSaTaTaTaTaTaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaQaQaQaQaUaRaRaQaQaQ
+aRaTaQaQaQaQaRaRaTaTaTaTaRaRaTaQaQaQaQaQaQaQaQaQaQaQaQaTaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaQaQaQaQaUaRaRaQaQaQ
+aRaQaQaQaQaQaTaTaUaQaQaUaTaTaQaQaQaQaQaQaQaQaQaQaQaQaQaQaTaRaRaRaRaRaRaRaRaRaTaQaQaQaQaQaQaQaQaRaRaRaQaQaQ
+aRaQaQaQaQaQaQaQaQaVaVaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaRaQaQaQaQaQaQaQaQaQaRaRaRaQaQaQ
+aRaQaQaQaQaQaRaRaUaQaQaUaRaRaQaQaQaQaRaRaRaRaRaQaQaQaQaQaQaRaRaRaRaRaRaRaRaTaQaQaQaQaQaQaQaQaRaRaRaRaQaQaQ
+aRaQaQaQaQaQaTaRaRaUaUaRaRaTaQaQaQaQaRaRaRaRaRaRaQaQaQaQaQaTaRaRaRaRaRaRaRaQaQaQaQaQaQaQaQaRaRaRaRaRaQaQaQ
+aRaQaQaQaQaQaQaTaRaRaRaRaTaQaQaQaQaQaRaRaRaRaRaRaRaQaQaQaQaQaTaRaRaRaRaRaTaQaQaQaQaQaQaQaRaRaRaRaRaRaQaQaQ
+aRaRaRaQaQaQaQaQaTaWaXaTaQaQaQaQaQaRaRaTaTaTaTaRaRaRaQaYaYaYaQaTaRaRaRaTaQaQaQaQaQaQaQaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaUaQaQaUaZaZaZaQbababaaQaQaRaRaRaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaQaUaUaQaRaRaRaQbababaaQaQaRaRaRaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaQaQaQaQaQaQaQaQaQaQaRaRaRaRaUaQaQaUaRaRaTaQbaaQbaaQaQaRaRaRaQaRaRaSaRaRaQaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaRaRaQaQaQaQaQaQaRaRaRaRaRaRaRaRaRaRaRaTaQaQbaaQbaaQaQaRaRaRaSaTaTaUaTaTaSaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaTaQaQaQbaaQaQaQaQaRaRaRaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaTaQaQaQaQaQaQaQaQaRaRaRaRaQaQaRaRaRaQaQaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaRaRaTaTaTaTaTaRaTaTaTaTaTaTaTaTaRaQaQaQaQaQaQaQaQaRaRaRaRaRaSaSaTaTaTaSaSaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaRaTaQaQaQaQaQaRaQaQaQaQaQaQaQaUaRaQaQaQaQaQaQaQaRaRaRaRaRaTaQbbaQaQaQbbaQaTaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaRaTaQaQaRaRaQaUaRaQaRaRaQaQaQaQaRaRaQaQaQaQaQaQaRaRaRaRaRaTaQaQbcaQbdbebcaQaQaRaRaRaRaRaRaRaQaQaQ
+aRaRaRaRaTaQaQaQaTaTaQaRaRaQaTaTaQaRaRaQaTaTaQaRaRaQaQaRaRaRaRaRaTaQaQaQaQaQaQaQaQaQaQaTaRaRaRaRaRaRaQaQaQ
+aRaRaRaTaQaQaQaQaQaQaQaTaTaQaQaQaQaRaTaQaQaQaQaTaTaQaRaRaRaRaRaTaQaQaQaQaQaQaQaQaQaQaQaQaTaRaRaRaRaRaQaQaQ
+aRaRaTaQaQaQaQaQaQaQaQaQbfbfbgaQaQaRaQaQaQaQaQaQaQaQaRaRaRaRaTaQaQaQaQaQaQaQaQaQaQaQaQaQaQaTaRaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaRaRaRaRaRaQaQaQaQaQaQaQaQaRaQaQaQaQaQaQaQaTaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaRaRaRaRaRaQaQaQaQaQaQaQaRaRaRaQaQaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaRaRaRaRaTaQaQaQaQaQaQaRaRaRaRaRaQaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaRaRaRaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaRaRaRaRaQaQaQaQaQaQaRaRaRaRaRaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaSaTaTbhaSaTbibjaTaTaTaTaRaRaTaTaTaTaTaQaQaQaQaTaTaTaRaQaQaQaQaQaQaRaRaRaRaRaRaRaRaRaQaRaQaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaQaQaQaQaQaQaUaRaRaUaQaQaQaQaQaQaQaQaQaQaQaRaQaQaQaQaQaRaRaRaRaRaRaRaRaTaTaQaTaQaRaRaRaQaQaQ
+aRaRaQaUaQaQaQaQaQaQaQaQaQaUaRaRaUaQaQaQaQaRaRaRaRaQaQaQaTaQaQaQaQaQaRaRaRaRaRaRaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaRaRaRaRaRaQaQaRaRaRaRaRaRaRaRaRaQaUaRaRaRaRaUaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaTaTaTaTaRaQaQaTaTaTaTaTbkaTaTbhaQaRaRaRaRaRaRaQaQaQaQaQaQaRaRaRaTaTaTaTaTaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaRaQaQaQaQaQaQaQaQaQaQaQaQaTbkaTaTaTaTaQaQaRaQaQaRaRaRaRaQaQaQaQaQaRaRaQaRaQaRaRaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaRaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaQaRaRaRaRaRblaQblaQblaRaRaQaTaVaTaTaRaRaRaQaQaQ
+aRaRaZaRaRaRaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRbmaQaQaQaRaRaRaRaRaRaRaRaRaRaQaQaQaQaQaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRbnaTaRaTaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRbbaUaUaQaRaRaRaRaRaRaRaRaRaRaQaQaRaRaRaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQboaRaQaQaRaRaRaRaTaTaTbkaTaTaTaRaRaRbbaQaQaQaRaRaRaRaRaRaRaRaRaRaQaQaRaRaRaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaRaRaRaQaQaRaRaRaRaUaQaQaQaQaQaQaRaRaRaQaQaQaQaRaRaRaRaRaRaRaRaRaRaZaZaRaRaRaRaRaRaRaQaRaQaRaRaRaQaQaQ
+aRaRaRaRaRaQaQaRaRaRaRaQaQaQaQaQaQaQaRaRaRaQaQaQaQaRaRaRaRaTaTaTaTaTaTbpbpaTaTaTaTaTaTaTaQbqaQaRaRaRaQaQaQ
+aRaRaTaRaRaRaQaRaRaRaRaQaQaRaRaRaQaQaRaRaRaQaQaQaQaRaRaRaRaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaRaRaRaQaRaRaRaRaQaQaRaRaRaQaQaRaRaRaQaQaQaQaRaRaRaRaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQbrbrbsaRaRaRaQaQaQ
+aRaRaQaRaRaRaQbhaTaTaTaQaQaRaRaRaQaQaRaRaRaQaUaUaQaRaRaRaRaQaQaYaQaRaRaRaRaRaRaRaRaRaQaQaQaQaQaRaRaRaQaQaQ
+aRaRaQaTaTaTaVaQaQaQaQaQaQaRaRaRaQaQaRaRaRaQaQaQbtbubvbwbibxaQbaaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaQaQaQaQaQaRaRaRaRaRaRaRaRaRaQaQaRaRaRaQaQaQaQaQaQaQaQaQaQbaaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQ
+aRaRaQaQaUaQaQaRaRaRaRaRaRaRaRaRaQaQaRaRaRaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaTaTaTaTaTaTaTaTaRaQaQaQ
+aRaRaQaRaRaRaQaRaRaRaRaRaRaTaTaTaQaQaRaRaRaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaRaRaRaRaRaQaQaQaQaQaQaQaQaRaQaQaQ
+aRaRaSaTaTaTaSaRaRaRaRaRaRaUaQaQaQaQaRaRaRaQaQaQaQaRaRaRaRaQaQaQaQaRaRaRaRaRaRaRaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaQaQaUaQaQaRaRaRaRaRaRaUaUaUaQaQaRaRaRaQaQbyaQaRaRaRaRaQaQaQaQaTaRaRaRaRaRaRaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaQaRaRaRaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQbzaQaRaRaRaRaQaQaQaQaQaTaRaRaRaRaRaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaSaTaTaTaSaTaTaTaTaTaTaTaTaTaTaTaTaTbqaVaQbzaVaRaRaRaRaQaQaQaQaQaQaTaRaRaRaRaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaQaQaQaQaQaQaQaUaQaQaQaQaQaQaUaQaQaQaQaQaQaQaQaRaRaRaRaRaQaQaQaQaQaQaTaRaRaRaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaQaQaQaQaQaQaQaQaQaUaQaQaUaQbebebebeaQaQaQaQaQaRaRaRaRaRaRaQaQaQaQaQaQaTaRaRaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaUaQaQaQaQaQaQaUaQaQaQaQaQaQaUaQaQaQaQaQaQaQaQaRaRaRaRaRaRaRaQaQaVaQaQaQaTaRaRaQaVaQaRaRaQaVaQaRaQaQaQ
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaVaQaQaVaRaRaRaRaRaRaRaRaQaQaQaQaQaQaTaRaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaQaRaRaRaRaRaRaRaRaRaQaQaQaQaQaQaTaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaSaSaSaSaTaTaTaTaTaTaTaTaRaRaQaQaQaQaQaQaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaRaTaTaTaTaTaTaTaTaTaTaTaTaTaTaTaTaTaTaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaQaQaQaQaQaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaRaQaQaQaQaQaQaQaQaUaQaQaQaQaQaQaUaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaRaRaQaQaQaQaQaQaQaRaRaQaQaQaRaQaQaQ
+aRaRaRaQaQaQaQaQaQaQaQaQaQaUbrbraUaQaQaQaQaQaQaQaQaRaRaRaRaRaQaPaPbAbAbBaRaRaRaRaRaRaRaRaRaRaQaQaQaRaQaQaQ
+aRaRaRaQaRaQaQaQaQaQaQaUaQaQaQaQaQaQaUaQaQaQaQaQaQaRaRaRaRaRaQaPaPaPbCaPaRaRaRaRaRaRaRaRaRaRaQaQaQaRaQaQaQ
+aRaRaRaUaRaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaQaQaRaRaRaRaRaRaQaPaPbDaPaPaRaRaRaRaRaRaRaRaRaRaQaQaQaRaQaQaQ
+aRaRaRaRaRaZaZaRaRaRaRaRaRaRaRaRaRaRaRaRaRaZaZaZaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaZaZaZaRaQaQaQ
+aRaRaRaTbEbFbFbEaTaTaTaTaTaTaTbGaTaTaTaTbHbFbFbFbHaTaTaTaTaTaTaTbububububububububIaTaTaTaTaTbFbFbFaRaQaQaQ
+aRaRaRaUbzaQaQbzaQaQaQaQaQaQaQaQaQaQaQaQaQbzbzbzaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQbebJbzbzbzaRaQaQaQ
+aRaRaRaUaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaQaQaQ
+aRaRaRaRaRaRaRaRaRaSbKbKaSaRaRaRaRaRaSaSaSaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaRaRaRaRaRaQaQaQ
+bLbAbAbBbMbAbAbLaRaQbNbNaQaRaRaRaRaRaQaQaQaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaRaQaRaRaRaRaRaQaQaQ
+bLbOaPbObOaPbObLaRaUaQaQaUaRaRaRaRaRaUaQaUaRaRaRaRaRaRbLbLbLbLbLbLbLbLbLbLaRaRaRaRaRaRaRaQbPbPbLaRaRaQaQaQ
+bLbQbCaPaPbCbRbLaRaQaQaQaQaRaRaRaRaRaQaQaQaRaRaRaRaTaTbPbAbAbAbBbMbAbAbAbPaTaTaRaRaRaRaRaQbSaPbPbLaRaQaQaQ
+bLaPaPaPaPaPaPbLaRaQaQaVaQaRaRaRaRaRaQaVaQaRaRaRaRaUaQbSaPaPaPaPaPaPaPaPbSaQaUaRaRaRaRaRaRaRaPaPbLaRaQaQaQ
+bLbLbTbTbLbLbLbLaRaQaQaQaQaRaRaRaRaRaQaQaQaRaRaRaRaQaQbSbObQbCaPaPbCbRbObSaQaQaRbLbAbAbBbMbAaPaPbLaRaQaQaQ
+aRbLaPaPbLaRaRaRaRaUaQaQaUaRaRaRaRaRaUaQaUaRaRaRaRaQbUbSaRaRaRaRaRaRaRaRbSbUaQaRbLbQbCaPaPbCbRbObLaRaQaQaQ
+aRaRaQaQaRaRaRaRaRaQaQaQaQaRaRaRaRaRaQaQaQaRaRaRaRaQbUaQaRaRaRaRaRaRaRaRaQbUaQaRaRaRaRaRaRaRaRaRaRaRaQaQaQ
+aTaTbUbUaTaTaTaTaTaSaSaSaSaTaTbGaTaTaSaSaSaTaTaTaTaUaQaQaTaTaTaTaTaTaTaTaQaQaUaTaTaTaTaTaTaTaTaTaRaRaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaRaRaQaQaQ
+bVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbVbV
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQaQblblaQaQaQaQaQblblaQaQaQaQaQblaQaQaQaQaQblaQaQaQaQaQblaQaQaQaQaQaQblaQaQaQaQaQblaQaQaQblaQaQaQaQaQaQaQ
+aQaQblblaQaQaQaQaQblblaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQblaQaQaQaQaQaQblaQaQaQaQaQblaQaQaQblaQaQaQaQaQaQaQ
+aQaQblblaQaQaQaQaQblblaQaQaQaQaQaQaQaQblaQaQaQblaQaQaQaQblaQaQaQaQaQaQblaQaQaQaQaQblaQaQaQblaQaQaQaQaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQaQ
+aQaQboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboboaQaQaQaQaQ
+"}

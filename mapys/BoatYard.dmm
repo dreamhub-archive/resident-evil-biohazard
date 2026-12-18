@@ -1,0 +1,143 @@
+"aa" = (/obj/Zombie_Spawn,/obj/Pickup/Guns/Rocket_Launcher,/turf/Ground/Wood_Floor,/area)
+"ab" = (/obj/Zombie_Spawn,/obj/Pickup/Guns/Grenade_Launcher,/turf/Ground/Wood_Floor,/area)
+"ac" = (/obj/Zombie_Spawn,/turf/Ground/Wood_Floor,/area)
+"ad" = (/turf/Ground/Water,/area)
+"ae" = (/turf/Ground/Wood_Floor,/turf/Locations/Mayham_Start,/area)
+"af" = (/obj/Zombie_Spawn,/obj/Pickup/Guns/FiftyCaliber,/turf/Ground/Wood_Floor,/area)
+"ag" = (/turf/Ground/Wood_Floor,/area)
+"ah" = (/obj/Zombie_Spawn,/obj/Zombie_Spawn,/turf/Ground/Wood_Floor,/area)
+"ai" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Wood_Floor,/area)
+"aj" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Wood_Floor,/area)
+"ak" = (/turf/Ground/Wood_Floor,/turf/Blood/BloodD,/area)
+"al" = (/turf/Ground/Wood_Floor,/turf/Blood/BloodI,/area)
+"am" = (/turf/Ground/Wood_Floor,/turf/Objects/Junk/Paper2,/area)
+"an" = (/turf/Walls/W_Density_No_Opacity/Wall_32,/area)
+"ao" = (/turf/Ground/Wood_Floor,/turf/Blood/Gore6,/area)
+"ap" = (/turf/Ground/Wood_Floor,/turf/Blood/BloodG,/area)
+"aq" = (/turf/Ground/Wood_Floor,/turf/Objects/Junk/Paper2,/turf/Blood/BloodG,/area)
+"ar" = (/turf/Ground/Wood_Floor,/turf/Blood/Blood2,/area)
+"as" = (/turf/Ground/Wood_Floor,/turf/Blood/Blood3,/area)
+"at" = (/turf/Ground/Wood_Floor,/turf/Blood/Blood1,/area)
+"au" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/New_Turf51,/area)
+"av" = (/obj/Pickup/Items/Spray,/turf/Ground/New_Turf51,/area)
+"aw" = (/turf/Ground/Wood_Floor,/turf/Blood/Gore4,/area)
+"ax" = (/turf/Ground/New_Turf51,/area)
+"ay" = (/mob/player/NPC/Mob/UCM,/turf/Ground/New_Turf51,/area)
+"az" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Stairs/EAST,/area)
+"aA" = (/turf/Ground/Stairs/EAST,/area)
+"aB" = (/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"aC" = (/obj/Other/Spas_12_Rack,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"aD" = (/obj/Door/Door1/Vertical,/turf/Ground/New_Turf51,/area)
+"aE" = (/obj/Other/M16_Rack,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"aF" = (/obj/Other/Speed_Cola_Machine,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"aG" = (/turf/Ground/New_Turf41,/turf/Locations/Blue,/area)
+"aH" = (/turf/Ground/New_Turf41,/area)
+"aI" = (/turf/Ground/New_Turf41,/turf/Locations/Mayham_Start,/area)
+"aJ" = (/turf/Ground/Wood_Floor,/turf/Objects/Junk/Garbage_Can,/area)
+"aK" = (/obj/Windows/Window,/turf/Walls/W_Density_No_Opacity/Wall_32,/area)
+"aL" = (/obj/Pushable_Obj/Destroyable/Barricade2,/obj/obj_spawners/weapon,/turf/Ground/New_Turf41,/area)
+"aM" = (/mob/player/NPC/Mob/UCM,/turf/Ground/New_Turf41,/area)
+"aN" = (/turf/Ground/Stairs,/area)
+"aO" = (/turf/Ground/New_Turf51,/turf/Locations/Mayham_Start,/area)
+"aP" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/New_Turf74,/area)
+"aQ" = (/obj/Pickup/Items/TCure,/turf/Ground/New_Turf74,/area)
+"aR" = (/turf/Ground/New_Turf74,/area)
+"aS" = (/obj/Door/Door1/Vertical,/turf,/area)
+"aT" = (/obj/Other/Boomshine_Machine,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"aU" = (/turf/Ground/New_Turf41,/turf/Blood/Gore5,/area)
+"aV" = (/turf/Ground/New_Turf41,/turf/Objects/Junk/Paper,/area)
+"aW" = (/turf/Ground/New_Turf74,/turf/Blood/BloodF,/area)
+"aX" = (/turf/Ground/New_Turf41,/turf/Locations/Red,/area)
+"aY" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf51,/area)
+"aZ" = (/obj/Other/Candolier_Machine,/turf/Ground/New_Turf51,/area)
+"ba" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Stairs/EAST,/area)
+"bb" = (/turf/Ground/New_Turf41,/turf/Objects/Junk/Paper,/turf/Locations/Red,/area)
+"bc" = (/obj/Door/Door1/Horizontal,/turf,/area)
+"bd" = (/obj/Door/Door1/Horizontal,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"be" = (/turf/Walls/W_Density_Opacity/Wall_12,/area)
+"bf" = (/obj/Other/FN_FAL_Rack,/turf/Walls/W_Density_No_Opacity/Wall_32,/area)
+"bg" = (/obj/Windows/Window,/turf/Ground/New_Turf51,/area)
+"bh" = (/obj/Other/Broken_Butterfly_Rack,/turf/Walls/W_Density_No_Opacity/Wall_32,/area)
+"bi" = (/turf/Walls/W_Density_Opacity/Wall_12,/turf/Objects/Pipes_2,/area)
+"bj" = (/turf/Ground/New_Turf51,/obj/Pickup/Items/Spray,/turf/Locations/Blue,/area)
+"bk" = (/turf/Ground/Wood_Floor,/turf/Objects/Junk/Paper,/area)
+"bl" = (/turf/Walls/Wall_Over_Layer/Wall_6,/area)
+"bm" = (/obj/Other/AK_74u_Rack,/turf/Objects/KTables/KTable3,/area)
+"bn" = (/turf/Objects/KTables/KTable3,/area)
+"bo" = (/turf/Walls/W_Density_Opacity/Wall_12,/turf/Objects/Pipes_1,/area)
+"bp" = (/turf/Ground/New_Turf51,/turf/Locations/Blue,/area)
+"bq" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable4,/area)
+"br" = (/obj/Door/Door2,/turf/Ground/New_Turf51,/area)
+"bs" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/New_Turf51,/area)
+"bt" = (/turf/Ground/New_Turf41,/turf/Objects/Junk/Paper2,/area)
+"bu" = (/turf/Ground/New_Turf51,/turf/Objects/Lab/Barrel_1,/area)
+"bv" = (/turf/Ground/New_Turf74,/turf/Blood/BloodD,/area)
+"bw" = (/turf/Ground/New_Turf51,/turf/Objects/Lab/Barrel_2,/area)
+"bx" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/New_Turf41,/area)
+"by" = (/turf/Ground/Wood_Floor,/turf/Objects/Benchs/Bench_3,/area)
+"bz" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/New_Turf51,/area)
+"bA" = (/turf/Ground/Wood_Floor,/turf/Objects/Benchs/Bench_4,/area)
+"bB" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf74,/area)
+"bC" = (/obj/Pushable_Obj/Destroyable/Barricade2,/mob/player/NPC/Obj/sentry_turret,/turf/Ground/New_Turf74,/area)
+"bD" = (/turf/Ground/Wood_Floor,/obj/Windows/Window3,/turf/Blood/Blood2,/area)
+"bE" = (/obj/Windows/Window3,/turf/Ground/Wood_Floor,/area)
+"bF" = (/obj/Other/Juggernog_Machine,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"bG" = (/obj/Zombie_Spawn,/turf/Ground/Wood_Floor,/area/Lights_Darkness/darkest)
+"bH" = (/obj/Other/Stakeout_Rack,/turf/Walls/W_Density_Opacity/Wall_19,/area)
+"bI" = (/obj/Zombie_Spawn,/obj/Zombie_Spawn,/turf/Ground/Wood_Floor,/area/Lights_Darkness/darkest)
+"bJ" = (/turf/Ground/Wood_Floor,/turf/Blood/Gore10,/area)
+"bK" = (/turf/Ground/Wood_Floor,/turf/Blood/Gore11,/area)
+"bL" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Wood_Floor,/area)
+
+(1,1,1) = {"
+aaabacacacadadadadadadadadadadadaeadadadadadadaeadadadadadadaeadadadadadadadadadadadadadadadadadadad
+afacacacagadadadadadadadadadadadagadadadadadadagadadadadadadagadadadadadadadadadadadadadadadadadadad
+acacacagagadadadadadadadadadadadagadadadadadadagadadadadadadagadadadadadadadadadadadadadadadadadadad
+acahagagagadadadadadadadadadadadagadadadadadadagadadadadadadagadadadadadadadadadadadadadadadadadadad
+acagagagagagaiagagagagagajakalalalalalajagagagagagamagagagagagagagagagagagadadadadadanananadadadadad
+aoagagagagagaiapapapaqapapapagajagagarasasasasatagagagagagagagagagagagagagadadadadanauavauanadadadad
+agagagagagagaiagajagagagagagagagagagajagagajagawagagagagagagagagagagagagagadadadanaxaxaxaxaxanadadad
+agagagagagadadadadadadadadadadadadadadadadadadadadadadadadadadadadadajajajadadanauaxaxaxaxaxauanadad
+agagagagaoadadadadadadadadadadadadadadadadadadadadadadadadadadadadadajajajadadanaxaxayaxayaxaxanadad
+agagagagagadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadanaxaxaxaxaxaxaxanadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagazaAaAaAaxaxayaxayaxaxanadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadanauaxaxaxaxaxaxanadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadanaxaxaxaxaxaxaxanadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadajajajadadaBaBaBaCaDaEaBaFaBadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadajajajadadaBaGaHaHaIaHaHaGaBadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadaJagagadadaKaGaHaLaLaLaHaGaBadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadaBaGaHaHaMaHaHaGaBadad
+axaNaxaNaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadaBaBaBaBaBaBaBaBaBadad
+adaNadaNadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadadadadadadadadadadadad
+axaNaxaNaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadadadadadadadadadadadad
+axaxaOaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadadadadadadadadadadadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadagagagadadadadadadadadadadadadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadadadadadadadadadadadamagagadadadadadadadadadadadadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadadananadadadadadadadadagagagadadadadadadadadadadadadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadadanaPaPanadadadadadadadagagagadadadadadadadadadadadadad
+axaxaxaxaxadadadadadadadadadadadadadadadadadanaQaRaRaQanadadadadadadagagagadadadadadadadadadadadadad
+axaxaxaxaxadadadadadadadadadadadadadadadadanaRaRaRaRaRaRanadadadadadagagagadadadadadadadadadadadadad
+agagagagagadadadadadadadadadaeagaJadadadanaRaRaRaRaRaRaRaRanadadadadagagagadadadadadadadadadadadadad
+agagagagagadadadadadadadadadagagagadadadanaRaBaBaSaSaTaBaRanadadadadagagagadadadadadadadadadadadadad
+agagagagagadadadadadadadadadagagagadadadanaRaBaUaHaHaVaBaRanadadadadagagagadadadadadadadadadadadadad
+agagagagagadadadadadadadadadagagagadadadanaRaBaHaHaHaHaBaWanadadadadagagagadadananananadananananadad
+agagagagagadadadadadadadadadagagagadadadanaRaBaHaXaXaHaBaWanadadadadagagagadadanaYaZanadanaYaxanadad
+agagagagagadadadadadadadadadagagaAbaaAaAazaRaBaHbbaXaHaBaWanadadadadagagagadadanaxaxanadanaxaxanadad
+agagagagagadadadadadadadadadagagagadadadanaRbcaHaHaHaHbdaWanadadadadagagagadadanaxbebfbgbhbeaxanadad
+agagagagagadadadadadadadadadajajajadadadanaRaBaHaHaHaHaBaWanadadadadagagagadadanaxbibjaObjbeaxanadad
+agagagbkagadadadadadadadadadajajajadadadanblaBbmbnaHaHaBblanadadadadagagagadadanaxbobpbpbpbiaxanadad
+agagagagagadadadadadadadadadagagagadadadanblaBaMbqaHaHaBblanadadadadagagagadadanaYbebebrbeboaxanadad
+agaragagagadadadadadadadadadagagagadadadanblaBaHbqaHaHaBblanadadadadagagagadadanaxaxbsaxaxbsaxanadad
+agaragagagadadadadadadadadadagagagadadadanblaBaMbqaHbtaBblanadadadadagagagadadanaxaYaxaxaxbuaYanadad
+agaragagagadadadadadadadadadagagagadadadanaRaBaHbqaHaHaBbvanadadadadagagagadadanbwaxaxaxaYaxbwanadad
+agaragagagagadadadadadadadadagagagadadadanaRaBbxbqaHaHaBbvanadadadadagagagadadanaxaxaxaxaxaxaYanadad
+agaragagagagagadadadadadadadbyagagadadadanaRaBaHaHaHaHaBaRanadadadadagagaAaAaAaAaxaxaYaxaxaYbzanadad
+agaragagagagagagadadadadadadbAagagadadadanbBaBaBaBaBaBaBbBanadadadadagagagadadanbzaYbubwbubzbzanadad
+agaragagagagbkagagadadadadadagagagadadadanbCbBaQaRaRaQbBbCanadadadadagagagadadanananananananananadad
+aBbDbEbEbFagagagagagadadadadagagagadadadananananananananananadadadadagagagadadadadadadadadadadadadad
+bGbGbGbGbHagagagagagagadadadagagagadadadadadadadadadadadadadadadadadagagagadadadadadadadadadadadadad
+bGbIbGbGbEagagagagagagajajajagagagagagagagagagagagagagagagagagagajajagagagagagagagagagagagagagagagag
+bGbGbGbGbEbJagagagagagajajajagagagagbKapapapapapapapapagagagagagajajagagagagagagagagagamagagagagagag
+bGbGbGbGbEakalagagagagajajajagagagagagagagagagbkagagagagagagagagajajagagagagagagagagagagagagagagagae
+bGbIbIbGaBagagagagagagajajajagagagagagagagagagagagagagagagagagagajajagagagagagagagagagagagagbLbLbLbL
+"}

@@ -1,0 +1,65 @@
+"a" = (/obj/Zombie_Spawn{layer = 1},/obj/Zombie_Spawn{layer = 1},/turf/Ground/Grass,/area)
+"b" = (/obj/Zombie_Spawn{layer = 1},/turf/Ground/Grass,/area)
+"c" = (/obj/Zombie_Spawn{layer = 1},/obj/Zombie_Spawn{layer = 1},/obj/Zombie_Spawn{layer = 1},/turf/Ground/Grass,/area)
+"d" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Grass,/area)
+"e" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Grass,/area)
+"f" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Grass,/area)
+"g" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Grass,/area)
+"h" = (/turf/Ground/Grass,/area)
+"i" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Grass,/area)
+"j" = (/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"k" = (/obj/Pickup/Guns/FiftyCaliber,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"l" = (/obj/Pushable_Obj/Destroyable/Barricade2,/mob/player/NPC/Mob/UCM,/turf/Ground/Grass,/area)
+"m" = (/turf/Ground/Grass,/turf/Locations/Blue,/area)
+"n" = (/turf/Ground/Grass,/turf/Locations/Red,/area)
+"o" = (/obj/Pushable_Obj/Pushable/GarbageBox,/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Grass,/area)
+"p" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Grass,/area)
+"q" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/Grass,/area)
+"r" = (/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/obj/Pickup/Items/Ammo_Sniper2,/turf/Ground/Grass,/area)
+"s" = (/turf/Ground/Grass,/obj/Pushable_Obj/Pushable/GarbageBox,/mob/player/NPC/Obj/sentry_turret,/turf/Locations,/area)
+"t" = (/turf/Ground/Grass,/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Locations,/area)
+"u" = (/turf/Ground/Grass,/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Locations,/area)
+"v" = (/turf/Ground/Grass,/turf/Locations/Mayham_Start,/area)
+
+(1,1,1) = {"
+aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbca
+aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaa
+aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaa
+bbbdeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeefbb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhjjjjjjjjjjjjjjjjjjhhhhhhhhibb
+bbbghhhhhhhjjjjjjjjjjjjjjjjjjhhhhhhhhibb
+bbbghhhhhhhjjjjjjjjjjjjjjjjjjhhhhhhhhibb
+bbbghhhhhhhjjjkkkkkkkkkkkkjjjhhhhhhhhibb
+bbbghhhhhhhjjjklhhhhhhhhlkjjjhhhhhhhhibb
+bbbghhhhhhhjjjkhhhhhhhhhhkjjjhhhhhhhhibb
+bbbghhhhhhhjjjkhhmhhhhnhhkjjjhhhhhhhhibb
+bbbghhhhhhhjjjkhhhhhhhhhhkjjjhhhhhhhhibb
+bbbghhhhhhhopqqhhhrrrrhhhstuuhhhhhhhhibb
+bbbghhhhhhhopqqlhhrrrrhhlstuuhhhhhhhhibb
+bbbghhhhhhhopqqhvhrrrrhvhstuuhhhhhhhhibb
+bbbghhhhhhhjjjkhhhrrrrhhhkjjjhhhhhhhhibb
+bbbghhhhhhhjjjkhhhhhhhhhhkjjjhhhhhhhhibb
+bbbghhhhhhhjjjkhhhhhhhhhhkjjjhhhhhhhhibb
+bbbghhhhhhhjjjklhhhhhhhhlkjjjhhhhhhhhibb
+bbbghhhhhhhjjjkkkkkkkkkkkkjjjhhhhhhhhibb
+bbbghhhhhhhjjjjjjjjjjjjjjjjjjhhhhhhhhibb
+bbbghhhhhhhjjjjjjjjjjjjjjjjjjhhhhhhhhibb
+bbbghhhhhhhjjjjjjjjjjjjjjjjjjhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbghhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhibb
+bbbdeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeefbb
+aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+aaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+acabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+"}

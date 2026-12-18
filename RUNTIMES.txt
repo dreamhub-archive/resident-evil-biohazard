@@ -1,0 +1,1912 @@
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+Warning: type read from file (/obj/Pickup/Guns/Shotgun) is not defined
+Warning: type read from file (/obj/Pickup/Guns/M93R) is not defined
+runtime error: cannot append to list
+proc name: load game (/mob/player/client/proc/load_game)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): load game()
+Ss4gogeta0 (/mob/player/client): Login()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Zombie_Spawn,/mob/Monster...", 36, 87, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Tricell.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=103&di...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Zombie_Spawn,/mob/Monster...", 39, 87, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Tricell.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=103&di...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Zombie_Spawn,/mob/Monster...", 42, 87, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Tricell.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=103&di...", /list (/list))
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Zombie_Spawn,/mob/Monster...", 36, 87, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Tricell.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=103&di...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Zombie_Spawn,/mob/Monster...", 39, 87, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Tricell.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=103&di...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Zombie_Spawn,/mob/Monster...", 42, 87, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Tricell.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=103&di...", /list (/list))
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: list index out of bounds
+proc name: Shop (/obj/NPC/Merchant/verb/Shop)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Merchant (/obj/NPC/Merchant)
+  call stack:
+Merchant (/obj/NPC/Merchant): Shop()
+runtime error: Maximum recursion level reached (perhaps there is an infinite loop)
+To avoid this safety check, set world.loop_checks=0.
+proc name: level up (/proc/level_up)
+  usr: DevilJester (/mob/Monster/Boss/DevilJester)
+  src: null
+  call stack:
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+...
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Maximum recursion level reached (perhaps there is an infinite loop)
+To avoid this safety check, set world.loop_checks=0.
+proc name: level up (/proc/level_up)
+  usr: Wesker (/mob/Monster/Boss/Wesker)
+  src: null
+  call stack:
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+...
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Maximum recursion level reached (perhaps there is an infinite loop)
+To avoid this safety check, set world.loop_checks=0.
+proc name: level up (/proc/level_up)
+  usr: Zombie (/mob/Monster/Zombie)
+  src: null
+  call stack:
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+...
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Maximum recursion level reached (perhaps there is an infinite loop)
+To avoid this safety check, set world.loop_checks=0.
+proc name: level up (/proc/level_up)
+  usr: Zombie (/mob/Monster/Zombie)
+  src: null
+  call stack:
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+...
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+level up()
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: list index out of bounds
+proc name: Change Perks (/obj/NPC/Perk_Changer/verb/Change_Perks)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Specialist (/obj/NPC/Perk_Changer)
+  call stack:
+Specialist (/obj/NPC/Perk_Changer): Change Perks()
+runtime error: Cannot read null.address
+proc name: Ban (/mob/Admin/verb/Ban)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Ban(Solid Snake (/mob/player/NPC/Mob/Solid_Snake))
+Undefined variable /mob/player/NPC/Mob/Alex_Shepherd/var/weapon
+proc name: Force Suicide (/mob/Admin/verb/Force_Suicide)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Force Suicide(Alex Shepherd (/mob/player/NPC/Mob/Alex_Shepherd))
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+Undefined variable /mob/player/NPC/Mob/UCM/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(U.C.M (/mob/player/NPC/Mob/UCM), 'Rei.dmi')
+Undefined variable /mob/player/NPC/Mob/UCM/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(U.C.M (/mob/player/NPC/Mob/UCM), 'Shinji.dmi')
+Undefined variable /mob/player/NPC/Mob/UCM/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(U.C.M (/mob/player/NPC/Mob/UCM), 'Asuka.dmi')
+Undefined variable /mob/player/NPC/Mob/Master_Chief/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Master Chief (/mob/player/NPC/Mob/Master_Chief), 'Asuka.dmi')
+Undefined variable /mob/player/NPC/Mob/UCM/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(U.C.M (/mob/player/NPC/Mob/UCM), 'Rei.dmi')
+Undefined variable /mob/player/NPC/Mob/Army/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Army Soldier (/mob/player/NPC/Mob/Army), 'Shinji.dmi')
+Undefined variable /mob/player/NPC/Mob/Clone_Trooper/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Clone Trooper (/mob/player/NPC/Mob/Clone_Trooper), 'G.dmi')
+Undefined variable /mob/player/NPC/Mob/UCM/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(U.C.M (/mob/player/NPC/Mob/UCM), 'G.dmi')
+Undefined variable /mob/player/NPC/Mob/Army/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Army Soldier (/mob/player/NPC/Mob/Army), 'Henry Townshend.dmi')
+Undefined variable /mob/player/NPC/Mob/Army/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Army Soldier (/mob/player/NPC/Mob/Army), 'icons/Custom/Jordan harris.dmi')
+Undefined variable /mob/player/NPC/Mob/Army_Winter/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Winter Army Soldier (/mob/player/NPC/Mob/Army_Winter), 'Henry Townshend.dmi')
+Undefined variable /mob/player/NPC/Mob/Mercinary/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Mercinary (/mob/player/NPC/Mob/Mercinary), 'Deputy Wheeler.dmi')
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+Undefined variable /mob/player/NPC/Mob/Master_Chief/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Master Chief (/mob/player/NPC/Mob/Master_Chief), 'icons/Custom/SevClone_Trooper....')
+Undefined variable /mob/player/NPC/Mob/Master_Chief/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Master Chief (/mob/player/NPC/Mob/Master_Chief), 'icons/Custom/Clone_CommandoSco...')
+Undefined variable /mob/player/NPC/Mob/Master_Chief/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Master Chief (/mob/player/NPC/Mob/Master_Chief), 'icons/Custom/Clone_CommandoBos...')
+Undefined variable /mob/player/NPC/Mob/Master_Chief/var/ini_hicon
+proc name: Change Player Icon (/mob/Admin/verb/Seticon)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Change Player Icon(Master Chief (/mob/player/NPC/Mob/Master_Chief), 'icons/Custom/Clone_CommandoFix...')
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot modify null.loc.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (41,44,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Road...", 41, 44, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Old Army Base.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=31&dif...", /list (/list))
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.driver
+proc name: Get In (/obj/Tank/tr/verb/Get_In)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tr)
+  call stack:
+Tank (/obj/Tank/tr): Get In()
+runtime error: Cannot read null.driver
+proc name: Get In (/obj/Tank/br/verb/Get_In)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/br)
+  call stack:
+Tank (/obj/Tank/br): Get In()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (41,44,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Road...", 41, 44, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Old Army Base.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=31&dif...", /list (/list))
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.driver
+proc name: Get In (/obj/Tank/tr/verb/Get_In)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tr)
+  call stack:
+Tank (/obj/Tank/tr): Get In()
+runtime error: Cannot read null.driver
+proc name: Get In (/obj/Tank/tr/verb/Get_In)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tr)
+  call stack:
+Tank (/obj/Tank/tr): Get In()
+runtime error: Cannot read null.driver
+proc name: Get In (/obj/Tank/tr/verb/Get_In)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tr)
+  call stack:
+Tank (/obj/Tank/tr): Get In()
+runtime error: Cannot read null.driver
+proc name: Get In (/obj/Tank/tr/verb/Get_In)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tr)
+  call stack:
+Tank (/obj/Tank/tr): Get In()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (1,59,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 1, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (55,59,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 55, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (40,58,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 40, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (73,58,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 73, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (19,57,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 19, 57, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (95,56,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 95, 56, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (1,59,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 1, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (55,59,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 55, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (40,58,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 40, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (73,58,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 73, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (19,57,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 19, 57, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot modify null.main.
+proc name: New (/obj/Tank/tl/New)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): New(---- (95,56,3) (/turf))
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 95, 56, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot read null.middleleft
+proc name: Drive (/obj/Tank/tl/verb/Drive)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Tank (/obj/Tank/tl)
+  call stack:
+Tank (/obj/Tank/tl): Drive()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 1, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 55, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 40, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 73, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 19, 57, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 95, 56, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (51,60,2) (/turf/Ground/Wood_Floor), "mapwindow.map", "icon-x=15;icon-y=15;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (51,60,2) (/turf/Ground/Wood_Floor), "mapwindow.map", "icon-x=21;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (51,60,2) (/turf/Ground/Wood_Floor), "mapwindow.map", "icon-x=21;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (51,60,2) (/turf/Ground/Wood_Floor), "mapwindow.map", "icon-x=11;icon-y=10;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Ss4gogeta0 (/mob/player/client): Specific Create()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 1, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 55, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 40, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 73, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 19, 57, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 95, 56, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 1, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 55, 59, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 40, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 73, 58, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 19, 57, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Tank/tl,/turf/Ground/Ston...", 95, 56, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Airport.dmm')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=1&diff...", /list (/list))
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=14;icon-y=9;left=1;scre...")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (28,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=25;icon-y=7;left=1;scre...")
+World no longer opened to new users.
+World opened on network port 1030.
+World opened on network port 1030.
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Guest-208490691 (/client)
+  call stack:
+Guest-208490691 (/client): isSBan()
+Guest-208490691 (/client): New()
+runtime error: pick() from empty list
+proc name: Login (/mob/player/client/Login)
+  usr: Guest-208490691 (/mob/player/client)
+  src: Guest-208490691 (/mob/player/client)
+  call stack:
+Guest-208490691 (/mob/player/client): Login()
+Guest-208490691 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Guest-208490691 (/client)
+  call stack:
+Guest-208490691 (/client): isSBan()
+Guest-208490691 (/client): New()
+runtime error: pick() from empty list
+proc name: Login (/mob/player/client/Login)
+  usr: Guest-208490691 (/mob/player/client)
+  src: Guest-208490691 (/mob/player/client)
+  call stack:
+Guest-208490691 (/mob/player/client): Login()
+Guest-208490691 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: pick() from empty list
+proc name: Login (/mob/player/client/Login)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Login()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: pick() from empty list
+proc name: Login (/mob/player/client/Login)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): Login()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=19;icon-y=9;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=16;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=18;icon-y=11;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=21;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=15;icon-y=7;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=23;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=13;icon-y=10;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=17;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (16,6,2) (/turf/Ground/New_Turf50), "mapwindow.map", "icon-x=17;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=18;icon-y=10;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=10;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=10;icon-y=12;left=1;scr...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=25;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=24;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=24;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=24;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=24;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider)
+  call stack:
+MP115 Kollider (/obj/Pickup/Guns/MP115_Kollider): ()
+Pack-a-Punch Machine (/obj/Other/RandomBox3): Roll(Ss4gogeta0 (/mob/player/client))
+Pack-a-Punch Machine (/obj/Other/RandomBox3): DblClick(---- (18,16,2) (/turf/Ground/CheckeredFloor), "mapwindow.map", "icon-x=24;icon-y=8;left=1;scre...")
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: list index out of bounds
+proc name: 
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+runtime error: list index out of bounds
+proc name: DblClick (/obj/NPC/Merchant/DblClick)
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Pickup/Items/BH_Backup,/t...", 55, 13, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Midwich Elementary Schoo...')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=122&di...", /list (/list))
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: NotebookKitty (/client)
+  call stack:
+NotebookKitty (/client): isSBan()
+NotebookKitty (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot read null.contents
+proc name: reset guns (/mob/player/client/proc/reset_guns)
+  usr: null
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): reset guns()
+clean up()
+boot up(60)
+check r("")
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: Cannot create objects of type null.
+proc name: parse grid (/dmp_reader/proc/parse_grid)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: /dmp_reader (/dmp_reader)
+  call stack:
+/dmp_reader (/dmp_reader): parse grid("/obj/Pickup/Items/BH_Backup,/t...", 55, 13, 3)
+/dmp_reader (/dmp_reader): load map('mapys/Alternate Midwich Elemen...')
+Ss4gogeta0 (/mob/player/client): Topic("src=%5B0x3000000%5D&map=121&di...", /list (/list))
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Funkyman (/client)
+  call stack:
+Funkyman (/client): isSBan()
+Funkyman (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+Sat Mar 10 04:19:46 2012
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Synister Gates (/client)
+  call stack:
+Synister Gates (/client): isSBan()
+Synister Gates (/client): New()
+Sat Mar 10 13:04:30 2012
+World opened on network port 1688.
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+World opened on network port 1455.
+Mon Mar 12 00:38:12 2012
+runtime error: Cannot execute null.save().
+proc name: Del (/client/Del)
+  usr: null
+  src: Roggerman1 (/client)
+  call stack:
+Roggerman1 (/client): Del()
+Mon Mar 12 01:47:22 2012
+runtime error: Cannot execute null.save().
+proc name: Del (/client/Del)
+  usr: null
+  src: BoomBamBow (/client)
+  call stack:
+BoomBamBow (/client): Del()
+runtime error: Cannot execute null.save().
+proc name: Del (/client/Del)
+  usr: null
+  src: Ben20 (/client)
+  call stack:
+Ben20 (/client): Del()
+Mon Mar 12 05:58:09 2012
+runtime error: Cannot execute null.save().
+proc name: Del (/client/Del)
+  usr: null
+  src: Image (/client)
+  call stack:
+Image (/client): Del()
+World opened on network port 2866.
+World opened on network port 2866.
+Sun Mar 18 16:18:59 2012
+World opened on network port 2866.
+runtime error: Cannot read null.def
+proc name: Bump (/mob/Zombie/Bump)
+  usr: Zombie (/mob/Zombie/Zombie)
+  src: Zombie (/mob/Zombie/Zombie)
+  call stack:
+Zombie (/mob/Zombie/Zombie): Bump(null)
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Ss4gogeta0 (/client)
+  call stack:
+Ss4gogeta0 (/client): isSBan()
+Ss4gogeta0 (/client): New()
+runtime error: cannot append to list
+proc name: load game (/mob/player/client/proc/load_game)
+  usr: Ss4gogeta0 (/mob/player/client)
+  src: Ss4gogeta0 (/mob/player/client)
+  call stack:
+Ss4gogeta0 (/mob/player/client): load game()
+Ss4gogeta0 (/mob/player/client): Login()
+runtime error: bad index
+proc name: isSBan (/client/proc/isSBan)
+  usr: null
+  src: Guest-2456672540 (/client)
+  call stack:
+Guest-2456672540 (/client): isSBan()
+Guest-2456672540 (/client): New()

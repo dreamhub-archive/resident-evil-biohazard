@@ -1,0 +1,103 @@
+"a" = (/turf/Walls/W_Density_Opacity/Wall_3,/area)
+"b" = (/turf/Ground/Stairs/EAST,/area)
+"c" = (/turf/Ground/Dirt,/area)
+"d" = (/turf/Ground/Stairs/NORTH,/area)
+"e" = (/turf/Walls/W_Density_No_Opacity/Wall_6,/area)
+"f" = (/turf/Ground/Stairs/WEST,/area)
+"g" = (/turf/Ground/Grass,/area)
+"h" = (/turf/Ground/Grass,/area/Block_Zone)
+"i" = (/obj/Zombie_Spawn,/turf/Ground/Grass,/area/Block_Zone)
+"j" = (/turf/Ground/Grass,/turf/Trees/Tree/Tree5,/area)
+"k" = (/turf/Ground/Grass,/turf/Trees/Tree/Tree6,/area)
+"l" = (/turf/Ground/Grass,/turf/Trees/Tree/Tree3,/area)
+"m" = (/turf/Ground/Grass,/turf/Trees/Tree/Tree4,/area)
+"n" = (/turf/Ground/Grass,/turf/Trees/Tree/Tree,/area)
+"o" = (/turf/Ground/Grass,/turf/Trees/Tree/Tree2,/area)
+"p" = (/turf/Ground/Grass,/area/Block_Blockades)
+"q" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Grass,/area)
+"r" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Grass,/area)
+"s" = (/turf/Walls/W_Density_Opacity/Wall_9,/area)
+"t" = (/obj/obj_spawners/item,/turf/Ground/New_Turf72,/area/Lights_Darkness/darker)
+"u" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Ground/New_Turf72,/area/Lights_Darkness/darker)
+"v" = (/turf/Ground/New_Turf72,/area/Lights_Darkness/darker)
+"w" = (/turf/Walls/Wall_Over_Layer/Wall_6,/area)
+"x" = (/turf/Ground/Blue_Tiled_Floor,/area/Lights_Darkness/darker)
+"y" = (/obj/obj_spawners/item,/obj/obj_spawners/item,/turf/Ground/Blue_Tiled_Floor,/area/Lights_Darkness/darker)
+"z" = (/obj/obj_spawners/item,/turf/Ground/Blue_Tiled_Floor,/area/Lights_Darkness/darker)
+"A" = (/obj/Pushable_Obj/Destroyable/Barricade2,/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Grass,/area)
+"B" = (/turf/Walls/W_Density_Opacity/Wall_2,/area)
+"C" = (/turf/Ground/Stairs/EAST,/area/Lights_Darkness/darker)
+"D" = (/turf/Ground/Stairs/WEST,/area/Lights_Darkness/dark)
+"E" = (/obj/obj_spawners/weapon,/turf/Ground/New_Turf72,/area)
+"F" = (/obj/obj_spawners/item,/turf/Ground/New_Turf72,/area)
+"G" = (/turf/Walls/W_Density_No_Opacity/Wall_4,/area)
+"H" = (/obj/obj_spawners/item,/turf/Ground/Blue_Tiled_Floor,/area)
+"I" = (/obj/obj_spawners/weapon,/turf/Ground/Blue_Tiled_Floor,/area)
+"J" = (/turf/Ground/Stairs/WEST,/area/Lights_Darkness/darker)
+"K" = (/turf/Walls/W_Density_Opacity/Wall_2,/area/Lights_Darkness/darker)
+"L" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/New_Turf72,/area/Lights_Darkness/darker)
+"M" = (/turf/Walls/W_Density_No_Opacity/Wall_5,/area)
+"N" = (/turf/Ground/New_Turf72,/turf/Locations/Red,/area)
+"O" = (/turf/Ground/Grass,/turf/Locations/Mayham_Start,/area)
+"P" = (/turf/Ground/Grass,/turf/Locations/Mayham_Start,/area/Block_Blockades)
+"Q" = (/turf/Ground/Sand,/area)
+"R" = (/turf/Ground/Blue_Tiled_Floor,/turf/Locations/Blue,/area)
+"S" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Blue_Tiled_Floor,/area/Lights_Darkness/darker)
+"T" = (/obj/obj_spawners/item,/turf/Objects/KTables/KTable4,/area/Lights_Darkness/darker)
+"U" = (/turf/Ground/Sand,/area/Block_Blockades)
+"V" = (/obj/Door/Door1/Horizontal,/turf/Ground/New_Turf72,/area)
+"W" = (/turf/Ground/Grass,/mob/player/NPC/Mob/Master_Chief,/turf/Locations/Mayham_Start,/area/Block_Blockades)
+"X" = (/obj/Door/Door1/Horizontal,/turf/Ground/Blue_Tiled_Floor,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaabbcccccaaaaaaaaaaaccccaccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccccccaacccaaacccaaaaaaaaaaaaa
+aaaaaabbbdeeeeeccccccccccccceeccceeeeccccccccccccccccccccccccccccccceeeeeeecccceccccceccffffffaaaaaa
+aaaaaadeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeedaaaaaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihgggggggggggggggggggggggggggggeeeegggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aagggggjkgggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggglmgggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aagggggnogggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggpppppgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggpppppggggggggggggggaa
+aagggaaaaaaaaaaaaqqqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprrrssssssssssssgggaa
+aagggatttuvvvvvvwppqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprppwxxxxyzzzxxsgggaa
+aagggavvvvvvvvvvagpqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprpgsxxxxxxxxxxsgggaa
+aagggavvaaaaaaaaagpApgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprpgsBBBBBBBBxxsgggaa
+aagggavvavvvCDEFegpqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprpgGHIDJxxxKxxsgggaa
+aagggavvavLvvMENeOPqpgggggggggggggggQQQQQQggggghihgggggggggggggggggggggggggggggprPOGRIBxxSxKxxsgggaa
+aagggavvvvTvvMENeOPqpgggggggggggggggQQQQQQggggghhhgggggggggggQQQQQQQQggggggggQQUrPOGRIBxxTxxxxsgggaa
+aagggVvvvvTvvMENeOWqUQQQQgggggggggggQQggQQQQQQQQQQQQgggggggggQQQQQQQQggQQQQQQQQUrWOGRIBxxTxxxyXgggaa
+aagggauvvvTvvMENeOPqUQQQQgggQQQQQQQQQQggQQQQQQQQQQQQggQQQQQggQQggggQQQQQQQQQQQQprPOGRIBxxTxxxzsgggaa
+aagggatvavLvvMENeOPqpggQQgggQQQQQQQQQQggggggggghhhQQQQQQQQQggQQggggQQQQQQggggggprPOGRIBxxSxKxzsgggaa
+aagggatvavvvCDEFegpqpggQQQQQQQggggggggggggggggghihQQQQQggQQQQQQggggggggggggggggprpgGHIDJxxxKxzsgggaa
+aagggatvaaaaaaaaagpqpggQQQQQQQggggggggggggggggghihgggggggQQQQQQggggggggggggggggprpgsBBBBBBBBxxsgggaa
+aagggavvvvvvvvvvagpqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprpgsxxxxxxxxxxsgggaa
+aagggavvvvtttuvvwppqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprppwxxzzzzxxxxsgggaa
+aagggaaaaaaaaaaaaqqqpgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggprrrssssssssssssgggaa
+aaggggggggggggggpppppgggggggggggggggggggggggggghihgggggggggggggggggggggggggggggpppppggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihgggggggggggggggggggggggggggggggggggggggjkgggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggglmgggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihgggggggggggggggggggggggggggggggggggggggnogggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaggggggggggggggggggggggggggggggggggggggggggggghihggggggggggggggggggggggggggggggggggggggggggggggggaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}

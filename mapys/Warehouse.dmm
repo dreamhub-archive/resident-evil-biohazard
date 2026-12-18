@@ -1,0 +1,124 @@
+"aa" = (/obj/Zombie_Spawn,/turf/Ground/Grass,/area)
+"ab" = (/turf/Ground/Grass,/area)
+"ac" = (/turf/Ground/Grass,/area/Block_Zone)
+"ad" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Cement_Floor,/area)
+"ae" = (/turf/Ground/Cement_Floor,/area)
+"af" = (/turf/Walls/W_Density_Opacity/Wall,/area)
+"ag" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Cement_Floor,/area)
+"ah" = (/turf/Walls/W_Density_Opacity/Wall_18,/area)
+"ai" = (/turf/Objects/House_Props/Shelfs/Box,/area)
+"aj" = (/turf/Objects/House_Props/Shelfs/Box,/turf/Objects/Lab/Barrel_2,/area)
+"ak" = (/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Cement_Floor,/area/Block_Blockades)
+"al" = (/turf/Ground/Cement_Floor,/area/Block_Blockades)
+"am" = (/turf/Ground/Cement_Floor,/turf/Objects/House_Props/Shelfs/Box2,/area/Block_Blockades)
+"an" = (/turf/Ground/Cement_Floor,/turf/Objects/House_Props/Shelfs/Box2,/area)
+"ao" = (/obj/Pushable_Obj/Destroyable/Barricade2,/turf/Ground/Cement_Floor,/area)
+"ap" = (/obj/Pushable_Obj/Pushable/GarbageBox,/turf/Ground/Cement_Floor,/area)
+"aq" = (/turf/Ground/Cement_Floor,/turf/Objects/Junk/Paper2,/area)
+"ar" = (/turf/Ground/Cement_Floor,/turf/Locations/Mayham_Start,/area)
+"as" = (/obj/Windows/Window,/turf/Ground/Cement_Floor,/area/Block_Blockades)
+"at" = (/obj/obj_spawners/item,/turf/Ground/Cement_Floor,/area)
+"au" = (/turf/Ground/Cement_Floor,/turf/Objects/Lab/Container/CN4,/area)
+"av" = (/turf/Objects/Lab/Container/CN2,/area)
+"aw" = (/turf/Ground/Cement_Floor,/turf/Objects/Lab/Container/CN6,/area)
+"ax" = (/obj/obj_spawners/weapon,/turf/Ground/Cement_Floor,/area)
+"ay" = (/turf/Ground/Cement_Floor,/turf/Objects/Lab/Container/CN3,/area)
+"az" = (/turf/Ground/Cement_Floor,/turf/Objects/Lab/Container/CN,/turf/Objects/Computers/Computer_5,/area)
+"aA" = (/turf/Ground/Cement_Floor,/turf/Objects/Lab/Container/CN5,/area)
+"aB" = (/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Cement_Floor,/area/Block_Blockades)
+"aC" = (/obj/Pushable_Obj/Destroyable/Barricade,/turf/Ground/Cement_Floor,/area)
+"aD" = (/turf/Objects/House_Props/Shelfs/BlackShelf,/area)
+"aE" = (/turf/Objects/House_Props/Shelfs/Box,/turf/Objects/Lab/Containers/Container_3,/area)
+"aF" = (/turf/Walls/W_Density_Opacity/Wall,/turf/Objects/Lab/Container/CN4,/area)
+"aG" = (/obj/Pickup/Guns/Grenade_Launcher,/turf/Ground/Grass,/area)
+"aH" = (/turf/Walls/W_Density_Opacity/Wall,/turf/Objects/Lab/Container/CN3,/area)
+"aI" = (/turf/Ground/Cement_Floor,/turf/Locations/Red,/area)
+"aJ" = (/turf/Ground/Cement_Floor,/turf/Objects/Junk/Paper,/area)
+"aK" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Junk/Paper,/area)
+"aL" = (/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"aM" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Lab/Barrel_1,/area)
+"aN" = (/obj/Pushable_Obj/Pushable/GarbageBox2,/turf/Ground/Cement_Floor,/area)
+"aO" = (/turf/Objects/House_Props/Fan,/area)
+"aP" = (/turf/Ground/Cement_Floor,/turf/Locations/Blue,/area)
+"aQ" = (/obj/obj_spawners/item,/obj/obj_spawners/weapon,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"aR" = (/obj/obj_spawners/item,/obj/obj_spawners/weapon,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/item,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/obj/obj_spawners/weapon,/turf/Objects/House_Props/Shelfs/Shelf,/area)
+"aS" = (/turf/Objects/House_Props/Shelfs/Shelf,/turf/Objects/Tags/Gsighn,/area)
+"aT" = (/turf/Ground/Stairs/NORTH,/area)
+"aU" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Stairs/NORTH,/area)
+"aV" = (/obj/Windows/Window3,/turf/Ground/Cement_Floor,/area)
+"aW" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_Opacity/Wall,/area)
+"aX" = (/turf/Walls/W_Density_No_Opacity/Wall_2,/area)
+"aY" = (/turf/Walls/W_Density_Opacity/Wall_18,/turf/Objects/Pipes_2,/area)
+"aZ" = (/obj/Door/Door1/Horizontal,/turf/Ground/Cement_Floor,/area/Block_Blockades)
+"ba" = (/turf/Walls/W_Density_Opacity/Wall_18,/turf/Objects/Pipes_1,/area)
+"bb" = (/obj/Secured_Stuff/Switch{switch_number = 1},/turf/Walls/W_Density_Opacity/Wall_18,/area)
+"bc" = (/obj/Secured_Stuff/Big_Doors/Secured_Door{switch_number = 1},/turf/Ground/Cement_Floor,/area)
+"bd" = (/mob/player/NPC/Mob/UCM,/turf/Ground/Cement_Floor,/area)
+"be" = (/mob/player/NPC/Obj/sentry_turret,/turf/Ground/Cement_Floor,/area)
+"bf" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/WEST,/turf/Ground/Cement_Floor,/area)
+"bg" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/turf/Ground/Cement_Floor,/area)
+"bh" = (/obj/Destructable_Obj/Chainlink_Fence/NORTH,/obj/Destructable_Obj/Chainlink_Fence/EAST,/turf/Ground/Cement_Floor,/area)
+"bi" = (/obj/Pickup/Guns/Rocket_Launcher,/turf/Ground/Grass,/area)
+
+(1,1,1) = {"
+aaabababababababacabababadaeafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaeagabababacabababaa
+aaabababababababacabababadaeafahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahahafaeagabababacabababaa
+aaabababababababacabababadaeafaiaiaiaiaiaiaiajaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiafaeagabababacabababaa
+aaabababababababacabababakalafamamananananananananananananananananananananananananananananananananafaeagabababacabababaa
+aaabababababababacabababakaoafapalaeaeaeaeaeaqaeaeaqaraeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeafaeagabababacabababaa
+aaabababababababacabababakaoasapalaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeataeauavawaeaeaeaeaeaeaeaeaeafaeagabababacabababaa
+aaabababababababacabababakaoafapalaeaeaeaeaeaeaeaeaeaeaeaeaxaeaeaeaeaeaeaeayazaAaeaeaearaeaeaealalafalaBabababacabababaa
+aaabababababababacabababakalafalalaeaeaeaeaeaiaiaiaiaiaiaiaiaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaealapafaCaBabababacabababaa
+aaabababababababacabababadaeafaeaeaeaeaeaeaeaiaiaDaEaiaiaiaiaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaealapasaCaBabababacabababaa
+aaabababababababacabababadaeaFavawaeaeaeaeaeaiaiaiaiaiaEaiaiaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaealapasaCaBabababacabababaa
+aaabababababaGabacabababadaeaHazaAaeaqaeaeaeaiaEaiaDaiaiaDaiaeaeaIaeaeaeaeaeaeaeaJaeaeaeaeaeaealapafaCaBabababacabababaa
+aaabababababababacabababadaeafaeaeaeaeaeaeaeaiaiaiaiaiaiaiaEaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaealalafalaBabababacabababaa
+aaabababababababacabababakalafalalaeaeaeaeaeananananananananaeaeaeaeaeaeaKaLaLaLaLaLaLaMaLaeaeaeaeafaeagabababacabababaa
+aaabababababababacabababakaoafaNalaeaeaeaeaeaqaqaeaeaeaeaeaeaeaeaeaeaeaeaLaLaMaLaLaLaLaLaLaeaeaeaeaOaeagabababacabababaa
+aaabababababababacabababakaoasaNalaeaeaeaeaPaeaeaeaeaeaeaeaeaeaPaeaeaeaeaLaLaLaLaLaMaMaLaLaeaeaeaeafaeagabababacabababaa
+aaabababababababacabababakaoafaNalaeaeaeaeaeaeaeaeaearaeaeaeaeaeataeaeaeaLaMaQaRaRaRaRaRaSaeaealalafalaBabababacabababaa
+aaabababababababacabababakalafalalaJaeaeaeaeaeataeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaealaNafaCaBabababacabababaa
+aaabababababababacabababadaeafaiaiaiaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaealaNasaCaBabababacabababaa
+aaabababababababacabababadaeafaiaiaiaeaeaeaeaeaeaeaeaeaIaeaeaeaeaeaeaearaeaeaeaeaeaeaeaeaeaeaJalaNafaCaBabababacabababaa
+aaabababababababacabababadaeafaiaiaiaJaTaeaeaeaeaeaeaeaeaeaeaeataeaeaeaeaeaeaeaeaeaTaeaeaeaeaealalafalaBabababacabababaa
+aaabababababababacabababadaeafaiaiaiaeaTaeaeaeaxaeaeaeaeaeaeaeaeaJaeaeaeaeaeaeaeaeaTaeaeaeaeaeaeaeafaeagabababacabababaa
+aaabababababababacabababadaeafaiaiaiaeaUaeaeaeaeaeaeaeaealalalalalalaeaeaeaeaeaeaeaUaeaeaeaeaeaeaeafaeagabababacabababaa
+aaabababababababacabababadaeafafafafafaVafafafafafafafafafaCaCaCaCaWafafafafafafafaVafafafafaOafafafaeagabababacabababaa
+aaabababababababacabababadaeahahahahaXaXaXahahahahaYahahahaZaZaZaZahahahaYahahahaXaXaXahahahahahahahaeagabababacabababaa
+aaabababababababacabababadaeahahahahaXaXaXahahahahbaahahbbbcbcbcbcahahahbaahahahaXaXaXahahahahahahahaeagabababacabababaa
+aaabababababababacabababadaeaeaeaeaeaeaeaeaeaeaeaeaebdbeaeaeaeaeaebdbeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeagabababacabababaa
+aaabababababababacabababadaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeagabababacabababaa
+aaabababababababacabababbfbgbgbgbgbgbgbgbgbgbgbgbgbgbgbgbgaeaeaeaebgbgbgbgbgbgbgbgbgbgbgbgbgbgbgbgbgbgbhabababacabababaa
+ababababababababacababababababababababababababababababababababababababababababababababababababababababababababacabababab
+ababababababababacababababababababababababababababababababababababababababababababababababababababababababababacabababab
+ababababababababacababababababababababababababababababababababababababababababababababababababababababababababacabababab
+ababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacabababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+ababababababababababababababababababababababababababababababbiababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+"}
