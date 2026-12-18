@@ -24,4 +24,6 @@ https://archive.atomixentertainment.org/resident-evil-biohazard
 
 The preserved folder carries a second world definition naming "Nazi Zombies - Ss4gogeta0's Version" alongside LSSJChris's own, so two games appear to be layered in one tree. The credit above is the one the main environment declares.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
