@@ -20,7 +20,7 @@ Guns are the busiest system in the source, upgraded across magazine size and rat
 | **Contents** | 77 source files · 155 maps · 364 icon sheets · 104 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/resident-evil-biohazard
+https://atomixentertainment.org/resident-evil-biohazard
 
 The preserved folder carries a second world definition naming "Nazi Zombies - Ss4gogeta0's Version" alongside LSSJChris's own, so two games appear to be layered in one tree. The credit above is the one the main environment declares.
 
